@@ -388,6 +388,9 @@ One Nomad is a comprehensive digital wiki that serves as a dynamic platform offe
 - [AI4Bharat Arena](https://arena.ai4bharat.org/#/chat) - Indian AI research lab's chatbot arena for evaluating language models
 - [Accio](https://www.accio.com/)
 - [Skills.sh](https://www.skills.sh/)
+- [Inference Directory](https://inferencedirectory.xyz/) - Independent directory of AI inference providers with ownership, hosting, models, pricing, and compliance, covering cybersecurity/abliterated, Indian, and EU markets
+- [Free Claude Code](https://github.com/alishahryar1/free-claude-code) - Local proxy that routes Claude Code, Codex, and Pi requests to 25 other cloud and local model providers such as NVIDIA NIM, OpenRouter, Groq, and Ollama
+- [WorkBuddy](https://www.workbuddy.ai/) - Tencent's desktop AI agent workspace that turns one request into finished files, reports, decks, and spreadsheets (Windows and macOS, closed source)
 - [Qdrant](https://github.com/qdrant/qdrant)
 - [Langfuse](https://github.com/langfuse/langfuse)
 - [Agent Reach](https://github.com/Panniantong/agent-reach)
@@ -957,6 +960,7 @@ One Nomad is a comprehensive digital wiki that serves as a dynamic platform offe
 - [Topographic Map Export and Download Tool](Vector Maps & 3D Terrain Models — Architecture & Planning | TopoExport
 https://topoexport.com/)
 - [React Development Tips and Code Snippets](https://reactbits.dev/)
+- [MarsWork](https://www.marswork3d.com/) - 3D printer filament seller (PLA Basic, Matte, Silk) with reusable quick-swap spools, tuned for Bambu Lab printers
 - [Land-book — Website Design Inspiration Gallery](https://land-book.com/)
 - [Lapa Ninja — Landing Page Design Inspiration](https://www.lapa.ninja/)
 - [Photopea — Free Online Photo Editor](https://www.photopea.com/)
@@ -1084,6 +1088,7 @@ https://topoexport.com/)
 - [Paperless-ngx](https://docs.paperless-ngx.com/) - Open-source document management system that transforms physical documents into a searchable online archive with OCR
 - [Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) - Self-hosted PDF manipulation tool with merge, split, convert, and OCR
 - [Zotero](https://www.zotero.org/)
+- [SiYuan](https://github.com/siyuan-note/siyuan) - Privacy-first, open-source personal knowledge management system with block-level references and Markdown editing, self-hostable
 - [Papra](https://papra.app/en/) - Document management and organization tool
 
 
@@ -1340,6 +1345,7 @@ https://topoexport.com/)
 **Other**
 - [mpactbeverage](https://www.mpactbeverage.com/) - the ultimate craft cocktail
 - [f'real — Frozen Blended Beverages](https://www.freal.com/)
+- [Penzeys Spices](https://www.penzeys.com/) - US spice, herb, and seasoning blend retailer
 - [Smoodi — Commercial Smoothie Machine](https://www.getsmoodi.com/)
 
 
@@ -1682,6 +1688,8 @@ https://topoexport.com/)
 - [Manyavar](http://manyavar.com/)  
 - [Tirumala Designers](https://tirumaladesigners.in)
 - [shobitam](https://shobitam.com/)
+- [Vvani by Vani Vats](https://www.vvanivats.com/) - New Delhi couture label for lehengas, sarees, anarkalis, and kurta sets, with ships-worldwide pricing in USD or INR
+- [Mahima Mahajan](https://www.mahimamahajan.in/) - Indian designer label known for floral-print bridal lehengas, sarees, and menswear that blend Indian and Western silhouettes
 - [g3fashion](https://g3fashion.com/en-us)
 - [samyakk](https://www.samyakk.com/)
 - [koranm](https://koranm.com/)
@@ -1905,6 +1913,7 @@ https://topoexport.com/)
 - [OsmAnd](https://osmand.net/) - offline maps and navigation  
 - [OpenStreetMap](https://www.openstreetmap.org/) - map of the world  
 - [Magic Earth](https://www.magicearth.com/) - free maps & navigation
+- [Protomaps](https://protomaps.com/) - Open-source map tiles built from OpenStreetMap and distributed as single-file PMTiles archives you can self-host
 - [Earth](https://earth.nullschool.net/#current/wind/surface/level/overlay=temp/orthographic=-80.18,29.85,714/loc=85.612,30.115) - a global map of wind, weather, and ocean conditions
 - [True Size](https://www.thetruesize.com/) - find the true size of your country
 - [city roads](https://anvaka.github.io/city-roads/) - website renders every single road within a city
