@@ -96,6 +96,21 @@ One Nomad is a comprehensive digital wiki that serves as a dynamic platform offe
 
 
 
+## 📊 Accounting and Budget
+
+### Personal Finance & Budgeting
+- [Empower](https://www.empower.com/) — Free personal wealth management and net worth tracking *(formerly Personal Capital)*.
+- [Monarch Money](https://www.monarchmoney.com/) — Modern personal budgeting and financial tracking app.
+- [Quicken](https://www.quicken.com/) — Personal finance, budgeting, and bill management software.
+- [Budget Tracking Spreadsheet Tool](https://themeasureofaplan.com/budget-tracking-tool/)       
+
+### Business Accounting
+- [Wave](https://www.waveapps.com/) — Free starter accounting and invoicing software for small businesses.
+- [QuickBooks](https://quickbooks.intuit.com/) — Small business accounting, invoicing, and payroll software.
+- [NetSuite](https://www.netsuite.com/) — Cloud ERP and enterprise accounting platform by Oracle.
+
+[↑ Back to Top](#one-nomad)
+
 ## Accounting and Budget
 - [WaveApps](https://www.waveapps.com/) - Free alternative to QuickBooks  
 - [Mint](https://mint.intuit.com/) - Personal financial management website  
