@@ -109,17 +109,7 @@ One Nomad is a comprehensive digital wiki that serves as a dynamic platform offe
 - [QuickBooks](https://quickbooks.intuit.com/) — Small business accounting, invoicing, and payroll software.
 - [NetSuite](https://www.netsuite.com/) — Cloud ERP and enterprise accounting platform by Oracle.
 
-[↑ Back to Top](#one-nomad)
-
-## Accounting and Budget
-- [WaveApps](https://www.waveapps.com/) - Free alternative to QuickBooks  
-- [Mint](https://mint.intuit.com/) - Personal financial management website  
-- [QuickBooks](https://quickbooks.intuit.com/) - Accounting software  
-- [Personal Capital](https://www.personalcapital.com/) - Online financial advisor and personal wealth management company  
-- [Monarch Money](https://www.monarchmoney.com/) - The modern way to manage money  
-- [Quicken](https://www.quicken.com/)  
-- [NetSuite](https://www.netsuite.com/portal/home.shtml?noredirect=T)
-- [Budget Tracking Spreadsheet Tool](https://themeasureofaplan.com/budget-tracking-tool/)        
+[↑ Back to Top](#one-nomad)        
 
 ## Africa      
 - [jumia](https://group.jumia.com/) - The Leading E-commerce Platform in Africa    
