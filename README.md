@@ -76,7 +76,7 @@ One Nomad is a comprehensive digital wiki that serves as a dynamic platform offe
 - [🏠 Real Estate](#real-estate) 
 - [🍽️ Recipes](#recipes)
 - [📦Shipping](#shipping)  
-- [🛍️ Shopping and s](#shopping-and-s)  
+- [🛍️ Shopping and Products](#shopping-and-products)  
 - [🏠 Smart Home](#smart-home)
 - [🔴 Social](#social) 
 - [⚽ Sports](#sports)  
