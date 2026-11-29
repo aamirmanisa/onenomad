@@ -547,7 +547,8 @@ One Nomad is a comprehensive digital wiki that serves as a dynamic platform offe
 
 ## Audio and Music          
 
-- [acestudio](https://acestudio.ai/)  
+- [acestudio](https://acestudio.ai/)
+- [Ghost Downloader 3](https://github.com/XiaoYouChR/Ghost-Downloader-3) - Open-source cross-platform multithreaded downloader supporting HTTP, BitTorrent, FTP, M3U8, and MPEG-DASH, with YouTube and Bilibili parsers       
 
 **Download Audio**
 - [lucida](https://lucida.to/)
@@ -599,7 +600,8 @@ One Nomad is a comprehensive digital wiki that serves as a dynamic platform offe
 - [sheamoisture](http://www.sheamoisture.com/)  
 - [villagenaturalstherapy](http://www.villagenaturalstherapy.com/)  
 - [native](https://www.nativecos.com/)  
-- [hello](https://www.hello-products.com/)  
+- [hello](https://www.hello-products.com/)
+- [Ortahaus](https://ortahaus.com/) - Men's hair products and grooming kits (styling powder, clay, curl cream) from a Houston, Texas barbershop brand     
 - [myro](https://www.mymyro.com/)  
 - [flamingo](https://www.shopflamingo.com/en/us)  
 - [rawsugarliving](https://rawsugarliving.com/)  
@@ -1347,6 +1349,7 @@ https://topoexport.com/)
 - [f'real — Frozen Blended Beverages](https://www.freal.com/)
 - [Penzeys Spices](https://www.penzeys.com/) - US spice, herb, and seasoning blend retailer
 - [Smoodi — Commercial Smoothie Machine](https://www.getsmoodi.com/)
+- [TWG Tea](https://twgtea.com/) - Singapore luxury tea brand with 1,000+ loose-leaf teas, tea accessories, and gift sets, shipping to the US      
 
 
 
@@ -1833,6 +1836,7 @@ https://topoexport.com/)
 - [corsflix](https://watch.corsflix.net/)
 - [aether](https://aether.mom/)
 - [veloratv](https://veloratv.ru/)
+- [framextv](https://framextv.cc/)***
 - [456movie](https://456movie.net/)
 - [flickystream](https://flickystream.ru/)
 - [cinemora](https://cinemora.ru/)
@@ -2127,6 +2131,7 @@ https://topoexport.com/)
 - [champagne](https://champagne.pages.dev/)
 - [awesome-piracy](https://github.com/Igglybuff/awesome-piracy)
 - [download pirate](https://www.downloadpirate.com/)
+- [AhoyList](https://ahoylist.net/) - Link directory indexing streaming, anime, torrent, and other piracy resources   
 - [FMHY — Free Media Heck Yeah Wiki](https://fmhy.net/)
 - [Freek.to — Free Content Aggregator](https://freek.to/)
 - [Champagne — Media Streaming Index](https://champagne.pages.dev/)
