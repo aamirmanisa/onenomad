@@ -70,7 +70,7 @@ One Nomad is a comprehensive digital wiki that serves as a dynamic platform offe
 - [🎙️ Podcasts and Software](#podcasts-and-software)  
 - [🔒 Privacy](#privacy)
 - [💻 Piracy](#Piracy)
-- [📅 ivity](#ivity)  
+- [📅 Productivity](#Productivity)  
 - [🎲 Random](#random)  
 - [📖 Read it Later](#read-it-later)
 - [🏠 Real Estate](#real-estate) 
