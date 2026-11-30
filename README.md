@@ -1776,87 +1776,94 @@ One Nomad is a comprehensive digital wiki that serves as a dynamic platform offe
 [↑ Back to Top](#one-nomad)
 
 
-**Fragrances**
-- [Kelkar](https://kffindia.com/)
 
-**Other**
-- [Glare](https://www.glareindia.com/)      
+## International Companies
 
-## International Companies  
+### Germany
+- [ART+COM Studios](https://artcom.de/en/) — Berlin-based studio for kinetic sculptures, spatial installations, and media design *(notable work: [Terravision](https://artcom.de/en/?project=terravision))*.
 
-**Germany**  
-- [**ART+COM Studios**](https://artcom.de/en/)  
-  Notable Works - [Terravision](https://artcom.de/en/?project=terravision)
+### United States
+- **George Hotz** — Hacker and entrepreneur behind [blackra1n](https://blackra1n.com/), [comma.ai](https://comma.ai/) (open-source driver assistance), and [tinygrad](https://tinygrad.org/) (minimalist deep learning framework).
 
-**United States**  
-- George Hotz  
-  Notable Works - [blackra1n](https://blackra1n.com/), [comma.ai](https://comma.ai/), [tinygrad](https://tinygrad.org/)  
+[↑ Back to Top](#one-nomad)
 
-## Jewelry  
-- [brilliantearth](https://www.brilliantearth.com/)  
-- [vrai](https://www.vrai.com/)  
-- [ross-simons](https://www.ross-simons.com/)  
-- [bluenile](https://www.bluenile.com/)  
-- [gabrielny](https://www.gabrielny.com/)  
-- [swarovski](https://www.swarovski.com/en-US/)
-- [TraxNYC — Diamond and Gold Jewelry](https://traxnyc.com/?srsltid=AfmBOork8VPN37zKF9BvqQdKLNzl8zFPPqOMqYD0HXbH4PpZsxlXtMNZ)
-- [beadsmith](https://www.beadsmith.com/) - products needed to make jewelry 
 
-## Kitchen  
+## Jewelry
 
-**Tools & Gadgets**  
-- [homewild](https://homewild.shop/)  
-- [babi.sh](https://www.babi.sh/)  
-- [natashaskitchen](https://www.amazon.com/shop/natashaskitchen/list/1IPEJWJ6FO7MD?ref_=aip_sf_list_spv_ofs_mixed_d)  
-- [shopstcg](https://shopstcg.com/)  
-- [lifebymikeg](https://www.amazon.com/shop/lifebymikeg)  
-- [cookwell](https://www.cookwell.com/shop)
-- [ankarsrum](https://www.ankarsrum.com/us/) - The ultimate stand mixer for your home
-- [dualit](https://www.dualit.com/)
-- [Victorinox](https://www.victorinox.com/en-US/)
-- [La Marzocco USA](https://lamarzoccousa.com/)
-- [mrmixer](https://www.mrmixer.store/parts) - One Stop Shop for All of Your KitchenAid Mixer Needs 
-- [Corelle](https://corelle.com/) - drink & dinnerware
+- [Brilliant Earth](https://www.brilliantearth.com/) — Ethically sourced fine jewelry, lab-grown diamonds, and engagement rings.
+- [Blue Nile](https://www.bluenile.com/) — Major online retailer for GIA-certified diamonds and engagement rings.
+- [VRAI](https://www.vrai.com/) — Direct-to-consumer sustainable lab-grown diamond jewelry.
+- [Gabriel & Co.](https://www.gabrielny.com/) — New York fine jewelry house for bridal and fashion pieces.
+- [Ross-Simons](https://www.ross-simons.com/) — Fine jewelry, gold, pearls, and estate pieces.
+- [Swarovski](https://www.swarovski.com/en-US/) — Austrian precision-cut crystal jewelry, watches, and figurines.
+- [TraxNYC](https://traxnyc.com/) — New York Diamond District retailer for custom gold and diamond jewelry.
+- [The Beadsmith](https://www.beadsmith.com/) — Wholesale beads, findings, and tools for jewelry making.
 
-**BBQ**
-- [Atbbq](https://www.atbbq.com/)    
-- [bbqguys](https://www.bbqguys.com/)   
+[↑ Back to Top](#one-nomad)
 
-**Resources**  
-- [supercook](https://www.supercook.com/#/desktop) - find a recipe with the ingredients you have  
 
-**Ingredients**  
-- [King Arthur Flour](https://www.kingarthurbaking.com/)  
-- [Saltverk Salt](https://saltverk.com/)  
-- [Celtic Sea Salt](https://www.celticseasalt.com/)  
-- [Enjoy Life Chocolate](https://enjoylifefoods.com/collections/chocolate?gclid=Cj0KCQjwmuiTBhDoARIsAPiv6L_5tYehkhcYSBPc1LqCMeEvR64yuDSnCWphQ9gGk6EuFWoeNE6hXWsaAhV8EALw_wcB)  
-- [Bragg Apple Cider Vinegar](https://www.bragg.com/collections/apple-cider-vinegar)  
-- [bobsredmill](https://www.bobsredmill.com/)  
-- [foodforlife](https://www.foodforlife.com/)  
-- [frontiercoop](https://www.frontiercoop.com/)
+## Kitchen
 
-**Superfood**  
-- [navitasorganics](https://navitasorganics.com/)  
-- [selinanaturally](https://www.selinanaturally.com/)  
-- [bigtreefarms](https://bigtreefarms.com/)  
-- [vivapura](https://www.vivapura.com/)  
-- [aduna](https://aduna.com/)  
-- [barukas](https://barukas.com/)
+### Tools, Gadgets & Creator Shops
+- [Victorinox](https://www.victorinox.com/en-US/) — Swiss-made chef's knives, kitchen cutlery, and multi-tools.
+- [Corelle](https://corelle.com/) — Lightweight, break- and chip-resistant Vitrelle glass dinnerware.
+- [Mr. Mixer](https://www.mrmixer.store/parts) — Replacement parts, upgrades, and repair guides for KitchenAid stand mixers.
+- [Babish Cookware](https://www.babi.sh/) — Cookware, knives, and kitchen essentials by Binging with Babish.
+- [Cook Well](https://www.cookwell.com/shop) — Kitchen tools and cookware curated by Ethan Chlebowski.
+- [Sam the Cooking Guy (STCG)](https://shopstcg.com/) — Knives, cookware, and kitchen gear by Sam the Cooking Guy.
+- [Natasha's Kitchen (Amazon)](https://www.amazon.com/shop/natashaskitchen/list/1IPEJWJ6FO7MD) — Curated Amazon storefront of recommended kitchen tools.
+- [Life by Mike G (Amazon)](https://www.amazon.com/shop/lifebymikeg) — Curated kitchen gear from Pro Home Cooks.
+- [HomeWild](https://homewild.shop/) — Modern kitchen tools and home goods.
 
-**Appliances**  
-- [vitamix](https://www.vitamix.com/us/en_us)  
-- [kitchenaid](https://www.kitchenaid.com/)  
-- [ninjakitchen](https://www.ninjakitchen.com/)  
-- [Miele](https://www.mieleusa.com/)  
+### Appliances
+- [Vitamix](https://www.vitamix.com/us/en_us) — Commercial-grade high-performance home blenders.
+- [KitchenAid](https://www.kitchenaid.com/) — Iconic stand mixers and countertop kitchen appliances.
+- [Ankarsrum](https://www.ankarsrum.com/us/) — Heavy-duty Swedish stand mixer built for bread dough and baking.
+- [La Marzocco USA](https://lamarzoccousa.com/) — Italian commercial and prosumer home espresso machines.
+- [Dualit](https://www.dualit.com/) — Classic British heavy-duty toasters, kettles, and coffee machines.
+- [Ninja Kitchen](https://www.ninjakitchen.com/) — Blenders, air fryers, CREAMi ice cream makers, and countertop appliances.
+- [Miele](https://www.mieleusa.com/) — High-end German kitchen appliances, dishwashers, and coffee systems.
+
+### BBQ & Grilling
+- [All Things Barbecue (ATBBQ)](https://www.atbbq.com/) — Smokers, grills, rubs, sauces, and barbecue accessories.
+- [BBQGuys](https://www.bbqguys.com/) — Outdoor kitchens, grills, smokers, and patio appliances.
+
+### Pantry Ingredients
+- [King Arthur Baking](https://www.kingarthurbaking.com/) — Premium baking flours, mixes, ingredients, and recipes.
+- [Bob's Red Mill](https://www.bobsredmill.com/) — Whole-grain flours, oats, baking mixes, and gluten-free staples.
+- [Frontier Co-op](https://www.frontiercoop.com/) — Bulk organic herbs, spices, and culinary seasonings.
+- [Saltverk](https://saltverk.com/) — Geothermally produced flaky Icelandic sea salt.
+- [Celtic Sea Salt](https://www.celticseasalt.com/) — Unrefined, mineral-rich whole sea salt.
+- [Bragg](https://www.bragg.com/collections/apple-cider-vinegar) — Raw, unfiltered organic apple cider vinegar and liquid aminos.
+- [Enjoy Life Chocolate](https://enjoylifefoods.com/collections/chocolate) — Allergy-friendly, dairy-free and nut-free baking chocolates.
+- [Food for Life](https://www.foodforlife.com/) — Sprouted grain breads (Ezekiel 4:9) and tortillas.
+
+### Superfoods
+- [Navitas Organics](https://navitasorganics.com/) — Organic cacao, maca, chia, matcha, and plant-based superfood powders.
+- [Selina Naturally](https://www.selinanaturally.com/) — Home of Celtic Sea Salt and natural whole-food pantry products.
+- [Big Tree Farms](https://bigtreefarms.com/) — Organic coconut sugar, coconut aminos, and sustainable sweeteners.
+- [VivaPura](https://www.vivapura.com/) — Raw, organic superfoods, cacao, nuts, and seeds.
+- [Aduna](https://aduna.com/) — African-sourced baobab, moringa, and superfood powders.
+- [Barukas](https://barukas.com/) — Nutrient-dense wild Brazilian barù nuts.
+
+### Resources
+- [SuperCook](https://www.supercook.com/#/desktop) — Zero-waste recipe search engine based on the ingredients you already have.
+
+[↑ Back to Top](#one-nomad)
+
 
 ## Linux
-- [the book of secret knowledge](https://github.com/trimstray/the-book-of-secret-knowledge)
-- [bottles](https://usebottles.com/) - Your favorite Windows software on Linux
-- [nicotine](https://nicotine-plus.org/) - file sharing app
-- [hyprland](https://hypr.land/) - window manager
-- [niri](https://github.com/niri-wm/niri) - window manager
-- [spotify adblocker](https://github.com/SpotX-Official/SpotX-Bash)
-- [dank linux](https://danklinux.com/) - modern desktop   
+
+- [The Book of Secret Knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) — Massive curated collection of CLI tools, cheat sheets, and sysadmin/security guides.
+- [Bottles](https://usebottles.com/) — Run Windows software and games on Linux using managed Wine environments.
+- [Hyprland](https://hypr.land/) — Dynamic tiling Wayland compositor known for smooth animations and customization.
+- [Niri](https://github.com/niri-wm/niri) — Scrollable-tiling Wayland compositor for Linux.
+- [Dank Linux](https://danklinux.com/) — Modern Linux desktop project and dotfiles setup.
+- [Nicotine+](https://nicotine-plus.org/) — Open-source graphical client for the Soulseek peer-to-peer file sharing network.
+- [SpotX-Bash](https://github.com/SpotX-Official/SpotX-Bash) — Ad-blocker and customization patch for the Spotify Linux desktop client.
+
+[↑ Back to Top](#one-nomad)
+   
 
 ## Local  
 - [booksalefinder](https://www.booksalefinder.com/) - find a book sale near you  
