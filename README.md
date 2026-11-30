@@ -1995,423 +1995,474 @@ One Nomad is a comprehensive digital wiki that serves as a dynamic platform offe
 [↑ Back to Top](#one-nomad)
 
 
-## Navigation and Maps  
-- [Maps](https://www.loc.gov/maps/collections) - check old maps with the Library of Congress  
-- [OsmAnd](https://osmand.net/) - offline maps and navigation  
-- [OpenStreetMap](https://www.openstreetmap.org/) - map of the world  
-- [Magic Earth](https://www.magicearth.com/) - free maps & navigation
-- [Protomaps](https://protomaps.com/) - Open-source map tiles built from OpenStreetMap and distributed as single-file PMTiles archives you can self-host
-- [Earth](https://earth.nullschool.net/#current/wind/surface/level/overlay=temp/orthographic=-80.18,29.85,714/loc=85.612,30.115) - a global map of wind, weather, and ocean conditions
-- [True Size](https://www.thetruesize.com/) - find the true size of your country
-- [city roads](https://anvaka.github.io/city-roads/) - website renders every single road within a city
-- [soar](https://soaratlas.com/discover) - highlighting new discoveries, creative works, and the world as it’s being mapped today
-- [Tactacam](https://www.tactacam.com/)  
-- [TopoExport — Vector Maps and 3D Terrain Models](https://topoexport.com/)
-- [ArcGIS](https://www.arcgis.com/index.html) - Esri's comprehensive GIS mapping and spatial analytics platform for creating maps, analyzing geographic data, and building location-based apps    
-- [MapCN — Beautiful Maps Made Simple](https://mapcn.dev/)    
+## Navigation and Maps
 
-## Networking and Storage  
+### Navigation & Open Maps
+- [OpenStreetMap](https://www.openstreetmap.org/) — Free, editable community-built map of the world.
+- [OsmAnd](https://osmand.net/) — Open-source offline maps and GPS navigation app powered by OpenStreetMap.
+- [Magic Earth](https://www.magicearth.com/) — Privacy-focused free maps and turn-by-turn navigation.
 
-- [kismet](https://www.kismetwireless.net/)
-- [blackhat](https://blackhat.com/) - internationally recognized cybersecurity event series
-- [mariushosting](https://mariushosting.com/)
-- [using-cloudflare](https://corcoran.medium.com/using-cloudflare-for-ddns-and-tls-certificates-on-synology-dsm6-1549e55d557f)
-- [Byteport](https://byteport.com/)
-- [Infinite Cables](https://us.infinitecables.com)
-- [Dockhand](https://dockhand.pro/#features) - Modern Docker container management with Compose stack support
-- [Termix](https://termix.site/) - Self-hosted web-based server management platform with SSH terminal  
-- [wigle](https://wigle.net/) - all the networks
-- [ezeefiber](https://ezeefiber.com/) - Award-Winning High-Speed Fiber Internet
-- [beszel](https://beszel.dev/) - Simple, lightweight server monitoring
-- [uptimekuma](https://uptimekuma.org/) - Fancy Self-Hosted Monitoring Tool
-- [Twingate](https://www.twingate.com/) - Go beyond VPN
-- [Darling](https://www.darlinghq.org/) - Open-source macOS compatibility layer for Linux, similar to Wine
-- [JuiceFS](https://juicefs.com/en/product/community-edition) - Open-source cloud-native distributed POSIX file system built on object storage
-- [Bvckup 2](https://bvckup2.com/) - Fast, reliable Windows backup software using delta copying
-- [Localhost Status Check Endpoint](https://localhost:6547/status)
-- [Twingate YouTube Channel](https://www.youtube.com/@Twingate/videos) - Video content from Twingate, the zero-trust network access platform
-- [Hetzner Cloud](https://www.hetzner.com/cloud) - Affordable European cloud hosting with VPS servers, block storage, and GDPR-compliant data centers in Germany, Finland, USA, and Singapore
-- [Dockhand](https://dockhand.pro/#features) - Modern Docker container management GUI with Compose stack support
-- [Termix](https://termix.site/) - Self-hosted web-based server management platform with SSH terminal
-- [Reddit Ubiquiti Networking Community](https://www.reddit.com/r/Ubiquiti/)
+### GIS & Developer Mapping
+- [ArcGIS](https://www.arcgis.com/index.html) — Esri's GIS mapping and spatial analytics platform.
+- [Protomaps](https://protomaps.com/) — Open-source map tiles built from OpenStreetMap as single-file self-hostable PMTiles archives.
+- [TopoExport](https://topoexport.com/) — Export vector maps and 3D terrain models for architecture and planning.
+- [MapCN](https://mapcn.dev/) — Interactive map components for React and Next.js developers.
 
-**Storage**  
-- [Western Digital](https://www.westerndigital.com/)  
-- [Samsung](https://www.samsung.com/us/memory-storage/)  
-- [Sandisk](https://shop.sandisk.com/)  
-- [Seagate](https://seagate.com/)  
-- [Lexar](https://americas.lexar.com/)  
+### Interactive, Historical & Visual Maps
+- [Earth Nullschool](https://earth.nullschool.net/) — Interactive global map of live wind, weather, and ocean conditions.
+- [The True Size Of](https://www.thetruesize.com/) — Compare the true geographic size of countries without Mercator projection distortion.
+- [City Roads](https://anvaka.github.io/city-roads/) — Renders every single road within any city in the world.
+- [Soar](https://soaratlas.com/discover) — Global digital atlas of satellite imagery, drone maps, and cartography.
+- [Library of Congress Maps](https://www.loc.gov/maps/collections) — Digitized historical map collections from the Library of Congress.
 
-**Backup and NAS**  
-- [Synology](https://www.synology.com/en-us)      
-- [QNAP](https://www.qnap.com/en-us/)
-- [Terramaster](https://www.terra-master.com/us/) 
-- [unraid](https://unraid.net/) - operating system for servers and NAS     
-- [truenas](https://www.truenas.com/) - open source NAS software
-- [torbox](https://torbox.app/) - The premium seedbox
+[↑ Back to Top](#one-nomad)
 
-**Blog**
-- [nascompares](https://nascompares.com/) 
+
+## Networking and Storage
+
+### Self-Hosting, Servers & Monitoring
+- [Hetzner Cloud](https://www.hetzner.com/cloud) — Affordable European cloud hosting with VPS servers and block storage.
+- [Dockhand](https://dockhand.pro/#features) — Modern Docker container management GUI with Compose stack support.
+- [Termix](https://termix.site/) — Self-hosted web-based server management platform with an SSH terminal.
+- [Beszel](https://beszel.dev/) — Lightweight, self-hosted server and Docker resource monitoring hub.
+- [Uptime Kuma](https://uptimekuma.org/) — Self-hosted uptime monitoring tool with alerts and status pages.
+- [JuiceFS](https://juicefs.com/en/product/community-edition) — Open-source cloud-native distributed POSIX file system built on object storage.
+- [TorBox](https://torbox.app/) — Cloud seedbox and debrid service for torrents and Usenet.
+
+### Networking, Wireless & ISPs
+- [Twingate](https://www.twingate.com/) — Zero-trust network access platform and modern VPN alternative *([YouTube Channel](https://www.youtube.com/@Twingate/videos))*.
+- [Kismet](https://www.kismetwireless.net/) — Open-source wireless network detector, packet sniffer, and IDS.
+- [WiGLE](https://wigle.net/) — Crowdsourced global map and database of wireless networks.
+- [Ezee Fiber](https://ezeefiber.com/) — High-speed multi-gigabit fiber internet provider.
+- [Infinite Cables](https://us.infinitecables.com/) — Bulk Ethernet cables, fiber optics, racks, and networking hardware.
+- [Byteport](https://byteport.com/) — IoT and network infrastructure platform.
+
+### Storage Hardware
+- [Western Digital](https://www.westerndigital.com/) — Internal/external hard drives (WD Red, Black) and SSDs.
+- [Samsung Memory & Storage](https://www.samsung.com/us/memory-storage/) — NVMe SSDs, portable SSDs, and microSD cards.
+- [SanDisk](https://shop.sandisk.com/) — Flash drives, SD cards, and portable SSD storage.
+- [Seagate](https://seagate.com/) — Hard drives (IronWolf NAS, Exos enterprise) and external storage.
+- [Lexar](https://americas.lexar.com/) — Memory cards, SSDs, and DRAM for creators and gamers.
+
+### NAS & Backup
+- [Synology](https://www.synology.com/en-us) — Consumer and business NAS appliances powered by DSM.
+- [QNAP](https://www.qnap.com/en-us/) — Network-attached storage (NAS) and networking hardware.
+- [TerraMaster](https://www.terra-master.com/us/) — Budget-friendly NAS and DAS storage enclosures.
+- [Unraid](https://unraid.net/) — Flexible OS for home NAS servers, Docker containers, and VMs.
+- [TrueNAS](https://www.truenas.com/) — Open-source ZFS-based NAS operating system.
+- [Bvckup 2](https://bvckup2.com/) — Fast, lightweight Windows backup software using delta copying.
+
+### Guides, Blogs & Communities
+- [Marius Hosting](https://mariushosting.com/) — Step-by-step Docker and self-hosting guides for Synology NAS.
+- [NASCompares](https://nascompares.com/) — In-depth NAS hardware reviews, benchmarks, and buyer's guides.
+- [Cloudflare DDNS & TLS on Synology](https://corcoran.medium.com/using-cloudflare-for-ddns-and-tls-certificates-on-synology-dsm6-1549e55d557f) — Guide to configuring Cloudflare DDNS and SSL certificates on Synology DSM.
+- [r/Ubiquiti](https://www.reddit.com/r/Ubiquiti/) — Reddit community for Ubiquiti UniFi networking and homelab setups.
+
+[↑ Back to Top](#one-nomad)
+
 
 ## News and Articles
-- [zerohedge](https://www.zerohedge.com/)  
-- [nytimes](https://www.nytimes.com/)  
-- [guardian](https://www.theguardian.com/us)  
-- [rt](https://www.rt.com/)  
-- [economist](https://www.economist.com/)  
-- [reuters](https://www.reuters.com/)  
-- [wsj](https://www.wsj.com/)  
-- [ft](https://www.ft.com/)  
-- [aljazeera](https://www.aljazeera.com/)  
-- [washingtonpost](https://www.washingtonpost.com/)  
-- [apnews](https://apnews.com/)
-- [news minimalist](https://www.newsminimalist.com/)      
-- [slowernews](https://www.slowernews.com/)
-- [eventlist](https://rsoe-edis.org/eventList)     
-- [Current_events](https://en.m.wikipedia.org/wiki/Portal:Current_events)  
-- [hacker news](https://news.ycombinator.com/) - tech  
-- [Lifehacker](https://lifehacker.com/) - do everything better
-- [Read Something Interesting](https://readsomethinginteresting.com/)
-- [harpers index](https://harpers.org/harpers-index/)
-- [all you can read](https://www.allyoucanread.com/)
-- [spike](https://spike.news/)
-- [ICIJ Panama Papers Investigation](https://www.icij.org/investigations/panama-papers/)
-- [Freedium — Medium Article Paywall Bypass](https://freedium-mirror.cfd/)
-- [Wikipedia — Portal of Current Events](https://en.m.wikipedia.org/wiki/Portal:Current_events)
-- [ProPublica — Investigative Journalism Nonprofit](https://www.propublica.org/)
 
-**Bypass News Sites' Paywalls**  
-- [archive](https://archive.is/) - time capsule for web pages  
-- [bypass-paywalls](https://gitflic.ru/project/magnolia1234/bypass-paywalls-chrome-clean#installation) - bypass paywalls
-- [burles](http://burles.co/en/) - Read news without subscribing, bypass the paywall
-- [archivebuttons](https://www.archivebuttons.com/) - Free Paywall Remover
-- [removepaywall](https://www.removepaywall.com/)
-- [smry](https://www.smry.ai/)    
+### Major News & Investigative Journalism
+- [Reuters](https://www.reuters.com/) — Global wire service known for fast, neutral breaking news and financial reporting.
+- [Associated Press (AP News)](https://apnews.com/) — Independent global news agency covering breaking world and US news.
+- [The New York Times](https://www.nytimes.com/) — Major US newspaper covering global news, politics, and culture.
+- [The Wall Street Journal](https://www.wsj.com/) — Business, markets, and international economic journalism.
+- [Financial Times](https://www.ft.com/) — Global business, finance, and geopolitical reporting.
+- [The Economist](https://www.economist.com/) — Weekly international news, economics, and global affairs analysis.
+- [The Washington Post](https://www.washingtonpost.com/) — US politics, national security, and investigative journalism.
+- [The Guardian](https://www.theguardian.com/us) — Independent British and US news, opinion, and long-form journalism.
+- [Al Jazeera](https://www.aljazeera.com/) — International news network with extensive Middle East and global coverage.
+- [ProPublica](https://www.propublica.org/) — Nonprofit newsroom producing in-depth investigative journalism.
+- [ICIJ — Panama Papers](https://www.icij.org/investigations/panama-papers/) — International Consortium of Investigative Journalists' offshore finance investigation.
+- [ZeroHedge](https://www.zerohedge.com/) — Contrarian financial, macro, and geopolitical news blog.
+- [RT](https://www.rt.com/) — Russian state-funded international news network.
 
-**Bypass Medium's Paywall**
-- [medium-parser](https://github.com/Xatta-Trone/medium-parser-extension?tab=readme-ov-file) - allows you to read members-only articles on medium  
-- [freedium](https://freedium.cfd/) - bypass Medium’s paywall     
+### Aggregators, Tech & Long-Form Reading
+- [Hacker News](https://news.ycombinator.com/) — Y Combinator's social news aggregator for tech, startups, and computer science.
+- [Wikipedia: Current Events](https://en.wikipedia.org/wiki/Portal:Current_events) — Daily crowdsourced summary of major world events.
+- [News Minimalist](https://www.newsminimalist.com/) — AI-ranked daily news filtered by significance to cut out noise.
+- [Slower News](https://www.slowernews.com/) — Weekly digest of major world stories without the 24/7 news cycle.
+- [Spike News](https://spike.news/) — Clean, minimalist news aggregator.
+- [RSOE EDIS](https://rsoe-edis.org/eventList) — Real-time global emergency and disaster information tracker.
+- [AllYouCanRead](https://www.allyoucanread.com/) — Global directory of newspapers and magazines by country.
+- [Lifehacker](https://lifehacker.com/) — Practical tips on tech, productivity, and everyday problem-solving.
+- [Read Something Interesting](https://readsomethinginteresting.com/) — Curated discovery feed of thought-provoking essays and articles.
+- [Harper's Index](https://harpers.org/harpers-index/) — Curated monthly statistical snapshots of world trends and anomalies.
+- [Medium](https://medium.com/) — Open publishing and blogging platform for essays and tech writing.
+
+### Paywall Bypasses & Web Archives
+- [Archive.today](https://archive.is/) — On-demand web page snapshots and article archiving.
+- [SMRY](https://www.smry.ai/) — Instant article reader, summarizer, and paywall cleaner.
+- [RemovePaywall](https://www.removepaywall.com/) — Multi-method article paywall bypass tool.
+- [Archive Buttons](https://www.archivebuttons.com/) — Quick links to check archived versions of paywalled URLs.
+- [12ft](https://12ft.io/) — Web page cleaner for bypassing popups and paywalls.
+- [Bypass Paywalls Clean](https://gitflic.ru/project/magnolia1234/bypass-paywalls-chrome-clean#installation) — Open-source browser extension for reading paywalled news sites.
+- [Burlesco](http://burles.co/en/) — Browser tool for bypassing news site paywalls.
+- [Freedium](https://freedium.cfd/) — Web mirror for reading paywalled Medium articles.
+- [Medium Parser Extension](https://github.com/Xatta-Trone/medium-parser-extension?tab=readme-ov-file) — Browser extension to read members-only Medium articles.
+
+[↑ Back to Top](#one-nomad)
+
 
 
 ## Newsletters
-- [digest](https://www.usedigest.com/) - personalized newsletter  
-- [morningbrew](https://www.morningbrew.com/) - tech  
-- [qz](https://qz.com/emails/daily-brief) - daily briefing on the economy  
-- [12ft](https://12ft.io/) - bypass ads & popups  
-- [microsaasidea](https://microsaasidea.com/)
-- [TLDR](https://tldr.tech/) - Daily technology, startup, and programming newsletter
-- [alphasignal](https://alphasignal.ai/) - stay on top of the latest in AI
-- [rundown](https://www.therundown.ai/) - AI news
-- [superhuman](https://www.superhuman.ai/subscribe?rdt_cid=4805499825531898028&utm_medium=Misc&utm_source=redditads) - Master AI Tools, Tutorials & News  
-- [allthehacks](https://allthehacks.kit.com/newslettersub?redirect_from=podpage) - Weekly hacks to help you spend less, save more, and upgrade your life  
-- [sahilbloom](https://www.sahilbloom.com/#Newsletter) - for growth minded individuals  
+
+- [TLDR](https://tldr.tech/) — Concise daily newsletter covering tech, startups, and programming.
+- [Morning Brew](https://www.morningbrew.com/) — Daily business, finance, and tech news digest.
+- [Quartz Daily Brief](https://qz.com/emails/daily-brief) — Morning briefing on the global economy and business.
+- [The Rundown AI](https://www.therundown.ai/) — Daily newsletter covering the latest AI news and tools.
+- [AlphaSignal](https://alphasignal.ai/) — Curated newsletter highlighting top AI research papers and repositories.
+- [Superhuman AI](https://www.superhuman.ai/) — Practical AI tools, tutorials, and productivity news.
+- [Micro SaaS Idea](https://microsaasidea.com/) — Research and niches for building micro-SaaS businesses.
+- [All the Hacks](https://allthehacks.kit.com/newslettersub) — Weekly tips on personal finance, travel points, and life optimization.
+- [The Curiosity Chronicle (Sahil Bloom)](https://www.sahilbloom.com/#Newsletter) — Twice-weekly essays on personal growth, business, and mental models.
+- [UseDigest](https://www.usedigest.com/) — Build your own personalized daily email digest from RSS, Reddit, and newsletters.
+
+[↑ Back to Top](#one-nomad)
+
 
 ## Open Source
 
-**Resources**  
-- [opensourcealternative](https://www.opensourcealternative.to/)
-- [Audiobookshelf — Self-Hosted Audiobook Server](https://github.com/advplyr/audiobookshelf)
-- [Glance — Self-Hosted Dashboard for Feeds](https://github.com/glanceapp/glance?tab=readme-ov-file)
-- [Linkding — Self-Hosted Bookmark Manager](https://github.com/sissbruecker/linkding)
-- [Awesome Self-Hosted Software Directory](https://awesome-selfhosted.net/)
-- [Glance — Self-Hosted Feed Dashboard](https://github.com/glanceapp/glance)
-- [Open Source Projects](https://opensourceprojects.dev) - Open-source project discovery and showcase platform
+### Directories & Discovery
+- [Awesome Self-Hosted](https://awesome-selfhosted.net/) — Comprehensive community directory of free, self-hostable software.
+- [OpenSourceAlternative.to](https://www.opensourcealternative.to/) — Discover open-source alternatives to popular SaaS tools.
+- [Open Source Projects](https://opensourceprojects.dev/) — Platform for discovering and showcasing open-source projects.
 
-**Sites**   
-- [Docuseal](https://www.docuseal.com/) - Document Signing  
-- [OpenProject](https://www.openproject.org/) - project management software  
-- [Nextcloud](https://nextcloud.com/) - content collaboration platform  
-- [Appflowy](https://appflowy.com/) - AI collaborative workspace
-- [documenso](https://documenso.com/) - Enterprise-Grade E-Signatures For Everyone   
-- [Coolify](https://coolify.io/) - Self-hosting with superpowers
-- [Supabase](https://supabase.com/) - Open Sourced Firebase Alternative
-- [NocoDB](https://nocodb.com/) - Build Databases - Alternative to Airtable     
-- [Apitable](https://github.com/apitable/apitable) - Alternative to Airtable    
+### Self-Hosted & Open-Source Apps
+- [Coolify](https://coolify.io/) — Open-source, self-hostable Heroku/Netlify/Vercel alternative.
+- [Supabase](https://supabase.com/) — Open-source Postgres backend and Firebase alternative.
+- [Nextcloud](https://nextcloud.com/) — Self-hosted cloud storage, calendar, and collaboration suite.
+- [AppFlowy](https://appflowy.com/) — Open-source, privacy-first Notion alternative.
+- [OpenProject](https://www.openproject.org/) — Open-source project management and agile planning software.
+- [NocoDB](https://nocodb.com/) — Open-source no-code database and Airtable alternative.
+- [APITable](https://github.com/apitable/apitable) — Open-source API-oriented spreadsheet-database alternative to Airtable.
+- [DocuSeal](https://www.docuseal.com/) — Open-source, self-hosted alternative to DocuSign for document signing.
+- [Documenso](https://documenso.com/) — Open-source e-signature platform.
+- [Glance](https://github.com/glanceapp/glance) — Fast, self-hosted personal dashboard for RSS, weather, stocks, and feeds.
+- [Linkding](https://github.com/sissbruecker/linkding) — Lightweight, self-hosted bookmark manager.
+- [Audiobookshelf](https://github.com/advplyr/audiobookshelf) — Self-hosted audiobook and podcast server with mobile apps.
+
+[↑ Back to Top](#one-nomad)
+
 
 ## Pakistan
 
-**Real Estate**  
-- [bahriatown](https://bahriatown.com/)  
+### Apparel & Textile Brands
+- [Khaadi](https://us.khaadi.com/) — Iconic Pakistani fashion and home lifestyle brand known for handwoven fabrics.
+- [Sapphire](https://sapphire-online.com/) — High-street Pakistani apparel, lawn, and ready-to-wear fashion.
+- [Gul Ahmed](https://www.gulahmedshop.com/) — Major Pakistani textile house for lawn, unstitched fabrics, and home linens.
+- [J. (Junaid Jamshed)](https://www.junaidjamshed.com/) — Popular Pakistani menswear, womenswear, and fragrance brand.
+- [Alkaram Studio](https://us.alkaramstudio.com/) — Pakistani textile and ready-to-wear fashion brand.
+- [Bonanza Satrangi](https://bonanzasatrangi.com/) — Ready-to-wear, unstitched fabrics, and fragrances.
+- [Edenrobe](https://edenrobe.com/) — Family apparel brand offering ethnic and Western wear.
+- [Limelight](https://www.limelight.pk/) — Contemporary ready-to-wear women's clothing and accessories.
+- [Outfitters](https://outfitters.com.pk/) — Western casualwear, denim, and streetwear for men, women, and kids.
+- [Generation](https://generation.pk/) — Classic Pakistani women's ready-to-wear and heritage prints.
+- [Agha Noor](https://aghanoorofficial.com/) — Luxury prêt and embroidered formal women's wear.
+- [Beechtree](https://beechtree.pk/) — Modern women's prêt, unstitched collections, and accessories.
+- [Cross Stitch](https://www.crossstitch.pk/) — Embroidered unstitched and ready-to-wear women's fashion.
+- [Threads & Motifs](https://www.threadsandmotifs.com/) — Designer formal and festive Pakistani women's wear.
+- [Saya](https://saya.pk/) — Everyday unstitched and ready-to-wear textiles.
+- [Almirah](https://almirah.com.pk/) — Traditional Eastern wear for men, women, and kids.
+- [Diners](https://diners.com.pk/) — Men's formalwear, suiting, and Eastern apparel.
+- [Cambridge](https://thecambridgeshop.com/) — Classic Pakistani menswear, dress shirts, and trousers.
+- [Chinyere](https://www.chinyere.pk/) — Contemporary Pakistani women's ethnic and formal wear.
+- [Ego](https://wearego.com/) — Modern women's fusion and casual ready-to-wear.
+- [Dhanak](https://dhanak.com.pk/) — Festive and everyday Pakistani women's apparel.
+- [Orient Textiles](https://www.shopatorient.com/) — Unstitched lawn, winter fabrics, and ready-to-wear collections.
 
-**Apparel & Accessories**  
-- [bata](https://www.bata.com.pk/?srsltid=AfmBOooGiD63P59drO9KAC0g8-ldULwGKQN7naWWNd-9xugnE3Rme4DQ)  
-- [stylo](https://stylo.pk/)  
-- [unze](https://unze.com.pk/)  
-- [saeedghani](https://saeedghani.pk/)  
-- [jafferjees](https://jafferjees.com/pages/pk)  
-- [generation](https://generation.pk/)  
-- [outfitters](https://outfitters.com.pk/)  
-- [diners](https://diners.com.pk/)  
-- [cambridge](https://thecambridgeshop.com/)  
-- [almirah](https://almirah.com.pk/)  
-- [saya](https://saya.pk/)  
-- [bonanzasatrangi](https://bonanzasatrangi.com/)  
-- [junaidjamshed](https://www.junaidjamshed.com/)  
-- [beechtree](https://beechtree.pk/)  
-- [khaadi](https://us.khaadi.com/)  
-- [dhanak](https://dhanak.com.pk/)  
-- [crossstitch](https://www.crossstitch.pk/)  
-- [chinyere](https://www.chinyere.pk/)  
-- [limelight](https://www.limelight.pk/)  
-- [gulahmedshop](https://www.gulahmedshop.com/)  
-- [sapphire](https://sapphire-online.com/)  
-- [edenrobe](https://edenrobe.com/)  
-- [threadsandmotifs](https://www.threadsandmotifs.com/)  
-- [ego](https://wearego.com/)  
-- [aghanoor](https://aghanoorofficial.com/)  
-- [alkaramstudio](https://us.alkaramstudio.com/)  
-- [almas](https://www.almas.pk/)  
-- [orient](https://www.shopatorient.com/)  
+### Footwear & Leather Goods
+- [Jafferjees](https://jafferjees.com/pages/pk) — Heritage luxury leather wallets, bags, and accessories since 1880.
+- [Bata Pakistan](https://www.bata.com.pk/) — Everyday footwear for men, women, and kids.
+- [Stylo](https://stylo.pk/) — Women's footwear, handbags, and accessories.
+- [Unze London](https://unze.com.pk/) — Footwear and bags retailer in Pakistan and the UK.
+- [Almas](https://www.almas.pk/) — Shoes, handbags, and leather accessories.
 
-**Fragrances**    
-- [scentnstories](https://scentsnstories.pk/)
-- [saeedgaani](https://saeedghani.pk/)     
-   
+### Fragrances & Personal Care
+- [Scents N Stories](https://scentsnstories.pk/) — Pakistani fragrance house known for affordable inspired and original perfumes.
+- [Saeed Ghani](https://saeedghani.pk/) — Heritage Pakistani brand for attars, perfumes, and herbal skincare since 1888.
+
+### Real Estate
+- [Bahria Town](https://bahriatown.com/) — Major privately developed gated residential communities across Pakistan.
+
+[↑ Back to Top](#one-nomad)
+
+
 ## Podcasts and Software
 
-**Podcast Softwares**  
-- [podcastle](https://podcastle.ai/)  
-- [creators](https://creators.spotify.com/)  
+### Podcast Creation & Discovery Tools
+- [Podcastle](https://podcastle.ai/) — AI-powered podcast recording, editing, and audio enhancement studio.
+- [Spotify for Creators](https://creators.spotify.com/) — Free podcast hosting, analytics, and distribution platform by Spotify.
+- [Snipd](https://www.snipd.com/) — AI podcast player for saving highlights, transcripts, and notes.
+- [Hark](https://harkaudio.com/) — Curated short-form podcast clips and handpicked audio moments.
 
-**Platforms**  
-- [Hark](https://harkaudio.com/) - handpicked amazing podcast moments  
-- [snipd](https://www.snipd.com/) - Discover and save highlights in podcasts  
+### Recommended Podcasts
+- [Acquired](https://www.acquired.fm/) — Deep-dive business histories and playbooks of the world's greatest companies *(also hosts sister show ACQ2)*.
+- [Founders](https://founderspodcast.com/) — Lessons from biographies of history's greatest entrepreneurs by David Senra.
+- [How I Built This](https://www.npr.org/sections/how-i-built-this/) — Interviews with founders and innovators behind iconic brands.
+- [Y Combinator Podcast](https://www.ycombinator.com/podcast/) — Startup advice, founder interviews, and tech insights from YC.
+- [Power Law with John Coogan](https://www.powerlawpodcast.com/) — Conversations on startups, venture capital, and technology.
+- [The Best One Yet (TBOY)](https://www.thebestoneyet.com/) — Daily 20-minute pop-business news podcast.
+- [Morning Brew Daily](https://www.morningbrew.com/daily) — Daily business, economy, and news podcast.
+- [Discover Daily by Perplexity](https://www.perplexity.com/) — Daily AI-curated tech, science, and culture news briefing.
+- [Rethink Retail](https://www.rethink.industries/) — Retail industry trends, leadership interviews, and commerce innovation.
+- [Onward (A Fundrise Production)](https://www.fundrise.com/onward) — Discussions on real estate, macroeconomics, and private markets.
+- [All the Hacks](https://www.allthehacks.com/) — Strategies for optimizing money, travel points, and everyday life.
+- [Frequent Miler on the Air](https://www.frequentmiler.com/) — Weekly deep dives on credit card rewards, miles, and points.
+- [The Colin and Samir Show](https://www.colinandsamir.com/) — Creator economy news, business breakdowns, and creator interviews.
+- [Huberman Lab](https://www.hubermanlab.com/) — Science-based tools for health, sleep, focus, and performance by Dr. Andrew Huberman.
+- [SuperLife with Darin Olien](https://superlifepodcast.com/) — Health, nutrition, and longevity discussions.
+- [The Darin Olien Show](https://darinolien.com/podcast/) — Deep dives on wellness, sustainability, and exposing hidden toxins.
+- [The Wim Hof Podcast](https://www.wimhofmethod.com/podcast) — Breathwork, cold exposure, and mindset conversations.
+- [Jocko Podcast](https://www.jockopodcast.com/) — Leadership, discipline, and military history with Jocko Willink.
+- [The Daily Stoic](https://dailystoic.com/podcast/) — Daily Stoic philosophy lessons and interviews by Ryan Holiday.
+- [On Purpose with Jay Shetty](https://jayshetty.me/podcast/) — Conversations on mindfulness, relationships, and personal growth.
+- [Lex Fridman Podcast](https://lexfridman.com/podcast/) — Long-form conversations on AI, science, history, and technology.
+- [The Joe Rogan Experience](https://www.joerogan.com/) — Long-form interviews spanning comedy, science, sports, and culture.
+- [Flagrant](https://www.fla-grant.com/) — Comedy and culture podcast hosted by Andrew Schulz and Akaash Singh.
+- [The Tucker Carlson Show](https://tuckercarlson.com/) — Political commentary and long-form interviews.
+- [The Rest Is History](https://www.restishistorypod.com/) — Deep, entertaining explorations of major historical events and figures.
+- [Empire](https://www.empireonline.com/podcast/) — Film news, reviews, and interviews from Empire Magazine.
+- [Conspiracy Theories](https://www.iheart.com/podcast/282-conspiracy-theories-30209045/) — Deep dives into famous historical and modern conspiracy theories.
 
-### Podcasts
+[↑ Back to Top](#one-nomad)
 
-**Podcast List**  
-- [ACQ2 by Acquired](https://www.acquired.fm/)  
-- [Acquired](https://www.acquired.fm/)  
-- [All The Hacks](https://www.allthehacks.com/)  
-- [Conspiracy Theories](https://www.iheart.com/podcast/282-conspiracy-theories-30209045/)  
-- [Discover Daily By Perplexity](https://www.perplexity.com/)  
-- [Empire](https://www.empireonline.com/podcast/)  
-- [Frequent Miler On The Air](https://www.frequentmiler.com/)  
-- [Flagrant](https://www.fla-grant.com/)  
-- [Founders](https://founderspodcast.com/)  
-- [How I Built This](https://www.npr.org/sections/how-i-built-this/)  
-- [Huberman Lab](https://www.hubermanlab.com/)  
-- [Jocko Podcast](https://www.jockopodcast.com/)  
-- [Lex Fridman Podcast](https://lexfridman.com/podcast/)  
-- [Morning Brew Daily](https://www.morningbrew.com/daily)  
-- [On Purpose With Jay Shetty](https://jayshetty.me/podcast/)  
-- [Onward, A Fundrise Production](https://www.fundrise.com/onward)  
-- [Power Law with John Coogan](https://www.powerlawpodcast.com/)  
-- [Rethink Retail](https://www.rethink.industries/)  
-- [Superlife with Darin Olien](https://superlifepodcast.com/)  
-- [The Best One Yet](https://www.thebestoneyet.com/)  
-- [The Colin and Samir Show](https://www.colinandsamir.com/)  
-- [The Daily Stoic](https://dailystoic.com/podcast/)  
-- [The Darin Olien Show](https://darinolien.com/podcast/)  
-- [The Joe Rogan Experience](https://www.joerogan.com/)  
-- [The Rest Is History](https://www.restishistorypod.com/)  
-- [The Tucker Carlson Show](https://www.tuckercarson.com/)  
-- [The Wim Hof Podcast](https://www.wimhofmethod.com/podcast)  
-- [Y Combinator](https://www.ycombinator.com/podcast/)  
 
 ## Piracy
 
-- [champagne](https://champagne.pages.dev/)
-- [awesome-piracy](https://github.com/Igglybuff/awesome-piracy)
-- [download pirate](https://www.downloadpirate.com/)
-- [AhoyList](https://ahoylist.net/) - Link directory indexing streaming, anime, torrent, and other piracy resources   
-- [FMHY — Free Media Heck Yeah Wiki](https://fmhy.net/)
-- [Freek.to — Free Content Aggregator](https://freek.to/)
-- [Champagne — Media Streaming Index](https://champagne.pages.dev/)
-- [Virgil](https://virgil.samidy.com/Mobile/#gsc.tab=0&gsc.q=spotify&gsc.sort=) - Search engine for games, APKs, and software            
+- [FMHY (Free Media Heck Yeah)](https://fmhy.net/) — Largest community-maintained wiki indexing free media, tools, and streaming resources.
+- [Awesome Piracy](https://github.com/Igglybuff/awesome-piracy) — Curated GitHub list of piracy guides, trackers, and tools.
+- [Champagne](https://champagne.pages.dev/) — Curated index of free media streaming and download sites.
+- [AhoyList](https://ahoylist.net/) — Link directory indexing streaming, anime, torrent, and piracy resources.
+- [Freek.to](https://freek.to/) — Free content and streaming aggregator.
+- [DownloadPirate](https://www.downloadpirate.com/) — Directory for video editing plugins, templates, and creative software.
+- [Virgil](https://virgil.samidy.com/Mobile/) — Custom search engine for games, APKs, and software.
+
+[↑ Back to Top](#one-nomad)
 
 
 ## Privacy
 
-**Messaging**  
-- [keybase](https://keybase.io/)  
-- [signal](https://signal.org/)  
+### Email, Messaging & Notes
+- [Signal](https://signal.org/) — Open-source, end-to-end encrypted private messaging and calling app.
+- [Proton](https://proton.me/) — Privacy-first Swiss suite for encrypted email, drive, calendar, and VPN.
+- [Proton Lumo](https://lumo.proton.me/) — Privacy-focused AI assistant by Proton.
+- [Standard Notes](https://standardnotes.com/) — End-to-end encrypted, cross-platform private notes app.
+- [Keybase](https://keybase.io/) — Encrypted chat, file sharing, and cryptographic identity verification.
 
-**Cloud Storage**  
-- [ente](https://ente.io/)
-- [filen](https://filen.io/about/) 
-- [crypt.ee](https://crypt.ee/)
-- [Seafile](https://www.seafile.com/en/home/) - Open-source file syncing and sharing platform with end-to-end encryption, self-hosted or cloud   
+### Encrypted Cloud Storage, Sync & Encryption
+- [Ente](https://ente.io/) — Open-source, end-to-end encrypted cloud photo and 2FA authenticator storage.
+- [Filen](https://filen.io/about/) — Zero-knowledge, end-to-end encrypted cloud storage based in Germany.
+- [Cryptee](https://crypt.ee/) — Encrypted private storage for documents, notes, and photos.
+- [Seafile](https://www.seafile.com/en/home/) — Open-source file syncing and sharing platform with end-to-end encryption.
+- [Syncthing](https://syncthing.net/) — Open-source, continuous peer-to-peer file synchronization without cloud servers.
+- [Cryptomator](https://cryptomator.org/) — Free, open-source client-side encryption for any cloud storage provider.
+- [Hat.sh](https://hat.sh/) — Free, serverless browser-based client-side file encryption tool.
+- [E2ECP](https://schollz.com/docs/software/e2ecp/) — End-to-end encrypted command-line file copy tool.
+- [Sia](https://sia.tech/) — Decentralized, encrypted peer-to-peer cloud storage network.
+- [IPFS](https://ipfs.io/) — InterPlanetary File System; peer-to-peer hypermedia and distributed storage protocol.
 
+### Password Managers
+- [Bitwarden](https://bitwarden.com/) — Open-source, cross-platform password manager with free cloud sync.
+- [Vaultwarden](https://github.com/dani-garcia/vaultwarden) — Lightweight, self-hosted Rust server compatible with Bitwarden clients.
+- [KeePassXC](https://keepassxc.org/) — Free, open-source offline password manager with local encrypted vaults.
 
-**Encryption**  
-- [cryptomator](https://cryptomator.org/)  
-- [hat.sh](https://hat.sh/)  
-- [sia.tech](https://sia.tech/)  
+### VPNs & Mesh Networking
+- [WireGuard](https://www.wireguard.com/) — Fast, modern, lightweight open-source VPN protocol.
+- [Tailscale](https://tailscale.com/) — Zero-config mesh VPN built on WireGuard for connecting devices securely.
+- [OpenVPN](https://openvpn.net/) — Mature, widely supported open-source VPN protocol and server software.
+- [Twingate](https://www.twingate.com/) — Zero-trust network access platform and modern VPN alternative.
+- [Obscura VPN](https://obscura.com/) — Privacy-focused VPN designed around multi-hop routing and anonymity.
 
-**Apps**  
-- [priductive](https://priductive.com/) - search for an app that has your privacy in mind  
-- [prism break](https://prism-break.org/en/) - Opt out of global data surveillance programs  
+### OSINT, Security & Tracking Inspection
+- [Blacklight](https://themarkup.org/series/blacklight) — Real-time website privacy inspector showing ad trackers and session recorders.
+- [DeFlock](https://deflock.me/) — Crowdsourced map of automated license plate reader (ALPR) surveillance cameras.
+- [Eyes on Flock](https://eyesonflock.com/) — Aggregator of Flock Safety transparency portal data.
+- [Sherlock](https://sherlockproject.xyz/) — Open-source OSINT tool to hunt usernames across hundreds of social networks.
+- [Holehe](https://github.com/megadose/holehe) — OSINT tool that checks which websites an email address is registered on.
+- [OSINT Search](https://osintsearch.org/) — Open-source intelligence search platform.
+- [Maltego](https://www.maltego.com/) — Link-analysis and graphical OSINT investigation platform.
+- [Strix](https://www.strix.ai/) — AI-powered autonomous penetration testing platform.
+- [vx-underground](https://vx-underground.org/) — Large public malware research archive and security library.
 
-**Password Managers**  
-- [keepassxc](https://keepassxc.org/)  
-- [bitwarden](https://bitwarden.com/)  
+### Privacy Directories, Hardware & News
+- [PrivacyTools](https://www.privacytools.io/) — Curated guides and privacy-respecting software recommendations.
+- [PRISM Break](https://prism-break.org/en/) — Directory of open-source alternatives to opt out of global data surveillance.
+- [Awesome Privacy](https://github.com/pluja/awesome-privacy) — Curated GitHub list of privacy-respecting apps and services.
+- [Privacy-Respecting](https://github.com/nikitavoloboev/privacy-respecting) — Curated list of privacy-first software and services.
+- [Priductive](https://priductive.com/) — Directory for discovering privacy-focused apps.
+- [Purism](https://puri.sm/) — Privacy-focused Linux laptops, smartphones (Librem), and open hardware.
+- [The Hacker News](https://thehackernews.com/) — Leading cybersecurity news publication covering breaches and vulnerabilities.
 
-**Feeds and News**  
-- [privacytools](https://www.privacytools.io/)  
-- [awesome-privacy](https://github.com/pluja/awesome-privacy)  
-- [privacy-respecting](https://github.com/nikitavoloboev/privacy-respecting)  
-- [thehackernews](https://thehackernews.com/) - #1 Trusted Source for Cybersecurity News
-
-**VPN Server**     
-- [wireguard](https://www.wireguard.com/)
-- [tailscale](https://tailscale.com/)
-- [openvpn](https://openvpn.net/)
-- [twingate](https://www.twingate.com/)  
-
-**Other Tools & Devices**    
-- [ipfs](https://ipfs.io/)
-- [Holehe](https://github.com/megadose/holehe) - Checks which sites an email address is registered on
-- [Sherlock Project](https://sherlockproject.xyz/) - Hunts down social media accounts by username across hundreds of sites
-- [OSINT Search](https://osintsearch.org/) - OSINT search platform
-- [Maltego](https://www.maltego.com/) - Link-analysis and OSINT investigation platform
-- [syncthing](https://syncthing.net/)  
-- [puri.sm](https://puri.sm/)
-- [Obscura VPN](https://obscura.com/)
-- [Strix](https://www.strix.ai/) - AI-powered autonomous penetration testing
-- [Blacklight](https://themarkup.org/series/blacklight) - real-time website privacy inspector
-- [deflock](https://deflock.me/) - you're being tracked
-- [eyesonflock](https://eyesonflock.com/) - Aggregating Flock Safety Transparency Portal Data
-- [Vaultwarden — Lightweight Bitwarden Server](https://github.com/dani-garcia/vaultwarden)
-- [Proton Lumo — Guest Access](https://lumo.proton.me/guest)
-- [Proton Lumo — Guest Projects](https://lumo.proton.me/guest/projects)
-- [Proton — Privacy-First Email and Services](https://proton.me/)
-- [Standard Notes — Encrypted Notes App](https://standardnotes.com/)
-- [Vx Underground — Malware Research Archive](https://vx-underground.org/)
-- [E2ECP — End-to-End Encrypted Copy](https://schollz.com/docs/software/e2ecp/)    
-
-## Productivity       
-
-**Remote Support and Other**    
-- [helpwire](https://www.helpwire.app/)
-- [realvnc](https://www.realvnc.com/en/?lai_vid=qqAqp9zDKudj&lai_sr=0-4&lai_sl=l)
-- [Cap — Screen Recording and Sharing Tool](https://cap.so/?ref=toolfinder.co&via=francesco-d-alessio&dub_id=zNm9uA6ydZqNKqcz)
-- [Ioun.it — Sign In Portal](https://ioun.it/signin?redirect_url=https://ioun.it/)    
-- [Kite — Screen Recorder for Demo Videos](https://kite.video/)
-- [Airpoint](https://www.airpoint.app/) - Presentation and meeting remote control app   
+[↑ Back to Top](#one-nomad)
 
 
-**Productivity Apps**  
-- [notion](https://www.notion.com/product)  
-- [flylighter](https://flylighter.com/) - Capture articles, highlights, and notes to Notion.  
-- [evernote](https://evernote.com/)  
-- [notes](https://www.icloud.com/notes/)  
-- [tana](https://tana.inc/)  
-- [clickup](https://clickup.com/)  
-- [todoist](https://www.todoist.com/)  
-- [kortex](https://www.kortex.co/)  
-- [mymind](https://mymind.com/)
-- [lifestack](https://lifestack.ai/)
-- [tolaria](https://tolaria.md/) 
-- [audionotes](https://www.audionotes.app/)  
-- [kosmik](https://www.kosmik.app/) - full visual research platform  
-- [superhuman](https://superhuman.com/) - email app  
-- [motion](https://www.usemotion.com/)  
-- [lunatask](https://lunatask.app/)
-- [octarine](https://octarine.app/) 
-- [fabric](https://fabric.so/)  
-- [kortex](https://www.kortex.co/)  
-- [bydesign](https://www.bydesign.io/)  
-- [saga](https://saga.so/)  
 
-**Feeds and Resources**  
-- [Awesome Productivity](https://github.com/BlaiseLabs/awesome-productivity?tab=readme-ov-file#tools-and-apps)  
-- [Tool Finder](https://toolfinder.co/)
-- [Toolsofthetrade](https://github.com/cjbarber/ToolsOfTheTrade)  
+## Productivity
+
+### Notes, PKM & Workspaces
+- [Notion](https://www.notion.com/product) — All-in-one workspace for notes, wikis, databases, and project tracking.
+- [Flylighter](https://flylighter.com/) — Web clipper for capturing articles, highlights, and notes directly into Notion.
+- [Tana](https://tana.inc/) — AI-native outliner and knowledge workspace powered by supertags.
+- [Kortex](https://www.kortex.co/) — Second-brain note-taking and writing workspace for creators.
+- [mymind](https://mymind.com/) — Private visual bookmarking and note-taking space with AI auto-tagging.
+- [Kosmik](https://www.kosmik.app/) — Visual research canvas combining web browsing, PDFs, and mind maps.
+- [Fabric](https://fabric.so/) — AI-powered workspace for organizing files, links, and notes.
+- [Octarine](https://octarine.app/) — Local-first, clean Markdown note-taking app.
+- [Tolaria](https://tolaria.md/) — Minimalist Markdown writing and note-taking workspace.
+- [Saga](https://saga.so/) — Fast connected workspace for notes, tasks, and team knowledge.
+- [Evernote](https://evernote.com/) — Cross-platform note-taking, web clipping, and document organization app.
+- [Apple Notes (iCloud)](https://www.icloud.com/notes/) — Web access to Apple's native Notes app.
+- [AudioNotes](https://www.audionotes.app/) — Voice-to-text note-taking and AI summarization app.
+
+### Tasks, Scheduling & Email
+- [Todoist](https://www.todoist.com/) — Clean, cross-platform task manager and to-do list app.
+- [ClickUp](https://clickup.com/) — All-in-one project management, docs, and team task platform.
+- [Motion](https://www.usemotion.com/) — AI calendar that automatically schedules tasks and projects around meetings.
+- [Lifestack](https://lifestack.ai/) — Calendar and task planner that syncs with wearables to schedule around energy levels.
+- [Lunatask](https://lunatask.app/) — Encrypted all-in-one ADHD-friendly to-do list, habit tracker, and notes app.
+- [ByDesign](https://www.bydesign.io/) — Visual daily planner combining calendar, tasks, and notes.
+- [Superhuman](https://superhuman.com/) — High-speed, keyboard-first email client with AI features.
+
+### Screen Recording, Demos & Remote Control
+- [Cap](https://cap.so/) — Open-source, lightweight screen recording and sharing alternative to Loom.
+- [Kite](https://kite.video/) — Screen recorder built for polished product demo videos.
+- [Airpoint](https://www.airpoint.app/) — Presentation and meeting remote control app.
+- [RealVNC](https://www.realvnc.com/en/) — Cross-platform remote desktop access software.
+- [Ioun](https://ioun.it/) — Productivity web workspace.
+
+### Directories & Curated Lists
+- [Tool Finder](https://toolfinder.co/) — Curated directory and reviews of productivity apps and software.
+- [Awesome Productivity](https://github.com/BlaiseLabs/awesome-productivity#tools-and-apps) — Curated GitHub list of productivity tools and frameworks.
+- [Tools of the Trade](https://github.com/cjbarber/ToolsOfTheTrade) — Classic GitHub directory of tools for software engineers and startups.
+
+[↑ Back to Top](#one-nomad)
+
+
 
 ## Random
 
-**Search Arrest Records**  
-- [mugshots.zone](https://mugshots.zone/)  
-- [arrests](http://arrests.org/)  
+### Careers, Resumes & Productivity Utilities
+- [Reactive Resume](https://rxresu.me/) — Free, open-source, privacy-first resume builder.
+- [FlowCV](https://app.flowcv.com/) — Clean, modern online resume and cover letter builder.
+- [Remote OK](https://remoteok.com/) — Major job board for remote tech, design, and marketing roles.
+- [Workona](https://workona.com/) — Browser workspace and tab manager for organizing projects.
+- [Station](https://www.getstation.com/) — Open-source smart browser for uniting web apps in one desktop workstation.
+- [Neverinstall](https://neverinstall.com/) — Cloud workspace for running desktop Linux and Windows apps in your browser.
 
-**Other Sites**    
-- [crystalage](https://www.crystalage.com/online_store/stone_type/) - find info on crystals, fossils, gemstones, and other minerals  
-- [getstation](http://www.getstation.com/)  
-- [workona](https://workona.com/)  
-- [gethuman](https://gethuman.com/) - Get a rep on the phone faster  
-- [protector](https://apps.apple.com/us/app/protector-book-armed-agents/id6739101704) - Book Armed Agents  
-- [filecr](https://filecr.com/en/?id=95360682816) - the biggest software store  
-- [Manual](https://www.manualslib.com/) - the ultimate manual library  
-- [flowcv](https://app.flowcv.com/) - resume builder  
-- [Rxresume](https://rxresu.me/) - free and open source resume builder  
-- [remoteok](https://remoteok.com/) - remote jobs  
-- [neverinstall](https://neverinstall.com/)
-- [ASCII Art Archive — Home of ASCII Art](https://www.asciiart.eu/)    
-- [pov.camera](https://pov.camera/) - A camera to capture every perspective  
-- [fmhy](https://fmhy.net/) - The largest collection of free stuff on the internet!
+### Public Records, Manuals & Consumer Help
+- [ManualsLib](https://www.manualslib.com/) — Massive free searchable library of product and appliance user manuals.
+- [GetHuman](https://gethuman.com/) — Shortcuts and direct numbers to reach a live customer service representative faster.
+- [Arrests.org](https://arrests.org/) — Public US arrest records and mugshot search.
+- [Mugshots.zone](https://mugshots.zone/) — Public mugshot and booking record search.
+
+### Niche & Miscellaneous
+- [Crystal Age](https://www.crystalage.com/online_store/stone_type/) — Visual encyclopedia and store for crystals, minerals, gemstones, and fossils.
+- [ASCII Art Archive](https://www.asciiart.eu/) — Large searchable collection of classic and modern ASCII art.
+- [POV Camera](https://pov.camera/) — Disposable-style collaborative event camera app.
+- [Protector (iOS App)](https://apps.apple.com/us/app/protector-book-armed-agents/id6739101704) — On-demand private security and armed executive protection booking app.
+- [FileCR](https://filecr.com/en/) — Large software download directory *(use caution with unofficial installers)*.
+
+[↑ Back to Top](#one-nomad)
+
+
+
 
 ## Read it Later
 
-- [pocket](https://getpocket.com/en/)  
-- [matter](https://hq.getmatter.com/)  
-- [instapaper](https://www.instapaper.com/)  
-- [readwise](https://readwise.io/read)
+- [Readwise Reader](https://readwise.io/read) — All-in-one read-it-later app for articles, newsletters, PDFs, EPUBs, and RSS feeds with highlighting.
+- [Matter](https://hq.getmatter.com/) — Modern reading app for saving articles, newsletters, and threads with audio playback.
+- [Instapaper](https://www.instapaper.com/) — Clean, distraction-free bookmarking and offline reading app.
+
+[↑ Back to Top](#one-nomad)
+
+
 
 ## Real Estate
 
-**Platforms**
-- [MLS](https://www.mls.com/)
-- [trulia](https://www.trulia.com/)
-- [realtor](https://www.realtor.com/)
-- [zillow](https://www.zillow.com/)
-- [redfin](https://www.redfin.com/)
+### Residential Platforms
+- [Zillow](https://www.zillow.com/) — Leading US real estate marketplace for homes for sale, rentals, and Zestimate valuations.
+- [Redfin](https://www.redfin.com/) — Tech-powered residential real estate brokerage and MLS listing search.
+- [Realtor.com](https://www.realtor.com/) — Official residential property search powered by the National Association of Realtors.
+- [Trulia](https://www.trulia.com/) — Home and rental search with neighborhood maps, crime data, and local reviews.
+- [MLS.com](https://www.mls.com/) — Public search portal for Multiple Listing Service (MLS) real estate listings.
 
-**Commercial**
-- [propertyshark](https://www.propertyshark.com/mason/)
-- [loopnet](https://www.loopnet.com/)
-- [crexi](https://www.crexi.com/)
+### Commercial Real Estate
+- [LoopNet](https://www.loopnet.com/) — Largest online marketplace for commercial real estate for lease and sale.
+- [Crexi](https://www.crexi.com/) — Commercial real estate marketplace, analytics, and auction platform.
+- [PropertyShark](https://www.propertyshark.com/) — Deep property research reports, ownership records, comps, and foreclosure data.
 
-**Land**
-- [landandfarm](https://www.landandfarm.com/)
-- [landwatch](https://www.landwatch.com/)
+### Land & Rural Property
+- [LandWatch](https://www.landwatch.com/) — Online marketplace for rural land, ranches, farms, and hunting properties.
+- [Land And Farm](https://www.landandfarm.com/) — Marketplace for rural land, farms, and country estates.
 
-**Blog**
-- [therealdeal](https://therealdeal.com/) - realestate news
-  
+### News & Industry Coverage
+- [The Real Deal](https://therealdeal.com/) — Real estate news covering commercial, residential, and development markets.
+
+[↑ Back to Top](#one-nomad)
+
+
+
 ## Recipes
 
-- [paprika](https://www.paprikaapp.com/) - recipe manager  
-- [cliprecipe](https://cliprecipe.com/) - pull recipes from any site  
-- [noods](https://noods.io/) - Your Recipe Collection, Reimagined  
-- [Vidcook](https://vidcook.net/) - stop wasting time watching cooking videos  
-- [Recipescal](https://recipescal.com/) - random recipe generator
-- [Mealie — Self-Hosted Recipe Manager](https://github.com/mealie-recipes/mealie)     
+- [Paprika](https://www.paprikaapp.com/) — Cross-platform recipe manager, meal planner, and grocery list app.
+- [Mealie](https://github.com/mealie-recipes/mealie) — Self-hosted, open-source recipe manager and meal planner.
+- [Noods](https://noods.io/) — Modern digital recipe collection and organization app.
+- [ClipRecipe](https://cliprecipe.com/) — Strips clutter to pull clean recipes from any website.
+- [Vidcook](https://vidcook.net/) — Extracts written recipes and steps from cooking videos.
+- [Recipescal](https://recipescal.com/) — Random recipe generator for quick meal inspiration.
+
+[↑ Back to Top](#one-nomad)
+
+
 
 ## Shipping
 
-- [Freightos](https://www.freightos.com/)  
-- [pirateship](https://www.pirateship.com/)  
-- [shipping station](https://www.shipstation.com)    
-- [forestshipping](https://forestshipping.com/)  
-- [crossborderpickups](https://www.crossborderpickups.ca/) - Affordable USA to Canada Shipping  
-- [veeqo](https://www.veeqo.com/)  
-- [cns](https://reg.usps.com/entreg/LoginAction_input?app=GSS&appURL=https://cns.usps.com/) - USPS  
-- [UPS](https://www.ups.com/us/en/home)  
-- [FedEx](https://www.fedex.com/en-us/home.html)  
-- [USPS](https://www.usps.com/)
-- [shipveho](https://www.shipveho.com/)  
-- [DHL](https://www.dhl.com/us-en/home.html)  
-- [OnTrac](https://www.ontrac.com/)  
+### Major Carriers
+- [USPS](https://www.usps.com/) — United States Postal Service for domestic and international mail and parcels.
+- [USPS Click-N-Ship](https://cns.usps.com/) — Official USPS online portal for printing shipping labels and scheduling pickups.
+- [UPS](https://www.ups.com/us/en/home) — Global package delivery, ground shipping, and freight logistics.
+- [FedEx](https://www.fedex.com/en-us/home.html) — Express, ground, and international parcel and freight carrier.
+- [DHL](https://www.dhl.com/us-en/home.html) — Global leader in international express shipping and logistics.
+- [OnTrac](https://www.ontrac.com/) — Regional parcel carrier specializing in fast e-commerce delivery across the US.
+- [Veho](https://www.shipveho.com/) — Next-day e-commerce parcel delivery and returns logistics.
+
+### Discount Postage, Freight & Fulfillment
+- [Pirate Ship](https://www.pirateship.com/) — Free web software for buying deeply discounted USPS and UPS commercial shipping labels.
+- [ShipStation](https://www.shipstation.com/) — Multi-carrier e-commerce shipping, order management, and label automation platform.
+- [Veeqo](https://www.veeqo.com/) — Free Amazon-owned multi-channel shipping and inventory management software.
+- [Freightos](https://www.freightos.com/) — Online marketplace for comparing and booking international air, ocean, and trucking freight.
+- [Forest Shipping](https://forestshipping.com/) — International freight forwarding and Amazon FBA logistics from China.
+- [CrossBorder Pickups](https://www.crossborderpickups.ca/) — Affordable US-to-Canada parcel forwarding and cross-border shipping.
+
+[↑ Back to Top](#one-nomad)
+
+
 
 ## Shopping and Products
 
-- [shopgoodwill](https://shopgoodwill.com/home) - Shop Goodwill online  
-- [jomashop](https://www.jomashop.com/)
-- [honestbrandreviews](https://www.honestbrandreviews.com/)
-- [faire](https://www.faire.com/) - wholesale prices 
-- [looria](https://www.looria.com/) - The Internet's Favorite Products In One Place
-- [ledger.worseonpurpose.com](https://ledger.worseonpurpose.com/?utm_source=substack&utm_medium=email)   
-- [kleen](https://www.kleen-ritecorp.com/default.aspx) - car wash supplies
-- [Personal BIFL Bible](https://docs.google.com/document/d/18mNjTbQo2lAsooXA022Qwe60rrBn41IuwAsaUGqc2HM/edit?pli=1&tab=t.0#heading=h.67m41mp1yhzi) - Personal Purchasing Bible
-- [americanfloormats](https://www.americanfloormats.com/) - the most comprehensive selection of high quality floor mats
-- [ballmasonjars](https://www.ballmasonjars.com/)
-- [onewheel](https://onewheel.com/) 
-- [dorcousa](https://dorcousa.com/)
-- [La Marzocco](https://lamarzoccousa.com/)    
-- [vetted](https://vetted.ai/) - AI shopping research agent
-- [Amazon — Futura Steel](https://www.amazon.com/stores/page/4145F9A8-961B-4BF9-8488-A6CAA68F76D4?ingress=2&lp_context_asin=B00F3EC5E2&lp_context_query=futura%20steel&visitId=2a967856-a3c5-4047-9a90-8c1d2a697f25&store_ref=bl_ast_dp_brandLogo_sto&ref_=ast_bln) - Amazon storefront for Futura brand steel products
-- [bugaboo](https://www.bugaboo.com/us-en) - strollers & more
+### Product Research, Reviews & BIFL
+- [Looria](https://www.looria.com/) — Aggregates Reddit and expert reviews to surface the internet's highest-rated products.
+- [Vetted](https://vetted.ai/) — AI shopping research assistant that summarizes product reviews and tracks prices.
+- [Honest Brand Reviews](https://www.honestbrandreviews.com/) — In-depth reviews of direct-to-consumer (DTC) brands and products.
+- [The Brand Ledger](https://ledger.worseonpurpose.com/) — Tracks consumer brands whose product quality has declined over time.
+- [Personal BIFL Bible (Google Docs)](https://docs.google.com/document/d/18mNjTbQo2lAsooXA022Qwe60rrBn41IuwAsaUGqc2HM/edit?pli=1&tab=t.0#heading=h.67m41mp1yhzi) — Curated Buy-It-For-Life (BIFL) personal purchasing guide.
+
+### Marketplaces & Specialty Brands
+- [ShopGoodwill](https://shopgoodwill.com/home) — Official online thrift auction site for Goodwill stores across the US.
+- [Jomashop](https://www.jomashop.com/) — Discounted luxury watches, sunglasses, fragrances, and handbags.
+- [Faire](https://www.faire.com/) — Online B2B wholesale marketplace for independent retailers.
+- [Onewheel](https://onewheel.com/) — Self-balancing electric single-wheel boardsports.
+- [Bugaboo](https://www.bugaboo.com/us-en) — Premium Dutch-designed strollers, car seats, and baby gear.
+- [Ball Mason Jars](https://www.ballmasonjars.com/) — Classic glass canning jars, food preservation supplies, and storage.
+- [Dorco USA](https://dorcousa.com/) — Affordable direct-to-consumer razors and replacement blade cartridges.
+- [American Floor Mats](https://www.americanfloormats.com/) — Extensive catalog of commercial, residential, and gym floor mats.
+- [Kleen-Rite](https://www.kleen-ritecorp.com/default.aspx) — Wholesale car wash supplies, soaps, and commercial cleaning equipment.
+- [Futura Steel (Amazon)](https://www.amazon.com/stores/page/4145F9A8-961B-4BF9-8488-A6CAA68F76D4) — Amazon storefront for Futura brand steel products.
+
+[↑ Back to Top](#one-nomad)
+
 
 ## Smart Home     
 - [Home Assistant](https://www.home-assistant.io/) - open source home automation with many integrations
