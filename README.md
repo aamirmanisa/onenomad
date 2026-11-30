@@ -1744,30 +1744,37 @@ One Nomad is a comprehensive digital wiki that serves as a dynamic platform offe
 
 [↑ Back to Top](#one-nomad)
 
-## India  
+## India
 
-**Indian Clothing**  
-- [Roopkalsarees](http://roopkalsarees.com/)  
-- [Seasonsindia](http://seasonsindia.com/)  
-- [Manyavar](http://manyavar.com/)  
-- [Tirumala Designers](https://tirumaladesigners.in)
-- [shobitam](https://shobitam.com/)
-- [Vvani by Vani Vats](https://www.vvanivats.com/) - New Delhi couture label for lehengas, sarees, anarkalis, and kurta sets, with ships-worldwide pricing in USD or INR
-- [Mahima Mahajan](https://www.mahimamahajan.in/) - Indian designer label known for floral-print bridal lehengas, sarees, and menswear that blend Indian and Western silhouettes
-- [g3fashion](https://g3fashion.com/en-us)
-- [samyakk](https://www.samyakk.com/)
-- [koranm](https://koranm.com/)
-- [seema gujral](https://seemagujral.com/)
-- [aari](https://aariindia.com/store/)
-- [Raymond](https://rr.myraymond.com/) - suits & formal wear
-- [LaPink Fashion Online Store](https://lapinkfashion.co.in/)     
+### Indian Clothing & Ethnic Wear
+- [Manyavar](https://www.manyavar.com/) — Leading Indian ethnic and wedding wear brand for men and women.
+- [Raymond](https://rr.myraymond.com/) — Iconic Indian textile, suiting, and formal menswear brand.
+- [Samyakk](https://www.samyakk.com/) — Luxury Indian ethnic wear, bridal sarees, lehengas, and sherwanis.
+- [Seema Gujral](https://seemagujral.com/) — Luxury Indian bridal and occasion couture designer.
+- [Vvani by Vani Vats](https://www.vvanivats.com/) — New Delhi couture label for lehengas, sarees, anarkalis, and kurta sets with worldwide shipping.
+- [Mahima Mahajan](https://www.mahimamahajan.in/) — Indian designer label known for floral bridal lehengas, sarees, and menswear.
+- [Roopkala Sarees](https://roopkalsarees.com/) — Heritage Mumbai boutique for silk sarees and bridal wear.
+- [Seasons India](https://seasonsindia.com/) — Designer Indian bridal, festive, and ethnic wear.
+- [Tirumala Designers](https://tirumaladesigners.in/) — Indian designer sarees, lehengas, and ethnic couture.
+- [Shobitam](https://shobitam.com/) — Global online store for handloom silk sarees and ethnic wear.
+- [G3+ Fashion](https://g3fashion.com/en-us) — Indian ethnic wear and bridal shopping with video shopping support.
+- [Kora by N&M](https://koranm.com/) — Men's designer ethnic, wedding, and Indo-Western wear.
+- [Aari India](https://aariindia.com/store/) — Handcrafted Indian ethnic wear and embroidered garments.
+- [LaPink Fashion](https://lapinkfashion.co.in/) — Contemporary Indian fashion and ethnic wear storefront.
 
-**Indian Construction Companies**  
-- [Oberoi](https://www.oberoirealty.com/)  
-- [Hiranandani](https://www.houseofhiranandani.com/)  
-- [Rustomjee](https://www.rustomjee.com/)  
-- [K raheja corp](https://www.krahejacorp.com/)  
-- [L&T realty](https://www.lntrealty.com/)
+### Real Estate & Construction
+- [Oberoi Realty](https://www.oberoirealty.com/) — Luxury residential, commercial, and hospitality real estate developer in Mumbai.
+- [House of Hiranandani](https://www.houseofhiranandani.com/) — Major Indian real estate developer known for integrated townships.
+- [Rustomjee](https://www.rustomjee.com/) — Prominent Mumbai residential and commercial real estate developer.
+- [K Raheja Corp](https://www.krahejacorp.com/) — Indian real estate conglomerate spanning residences, commercial parks, and retail.
+- [L&T Realty](https://www.lntrealty.com/) — Real estate development arm of Larsen & Toubro.
+
+### Fragrances & Other
+- [S H Kelkar (Keva)](https://kffindia.com/) — Leading Indian fragrance, flavor, and aroma ingredients manufacturer.
+- [Glare](https://www.glareindia.com/) — Indian consumer electronics and accessories brand.
+
+[↑ Back to Top](#one-nomad)
+
 
 **Fragrances**
 - [Kelkar](https://kffindia.com/)
