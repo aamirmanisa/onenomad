@@ -1604,128 +1604,145 @@ One Nomad is a comprehensive digital wiki that serves as a dynamic platform offe
 
 ## Grocery
 
-- [flipp](https://flipp.com/home) - weekly flyers for grocery stores & other stores
-- [Wildgrain](https://wildgrain.com/)   
+### Deals, Flyers & Specialty
+- [Flipp](https://flipp.com/home) — Digital weekly grocery flyers, circulars, and local store coupons.
+- [Too Good To Go](https://www.toogoodtogo.com/en-us) — App for buying discounted surplus food and groceries from local shops and bakeries.
+- [Wildgrain](https://wildgrain.com/) — Bake-from-frozen subscription box for sourdough breads, fresh pasta, and pastries.
 
-**Grocery Delivery Services**  
-- [Whole Foods](https://www.wholefoodsmarket.com/) - delivered through Amazon Prime  
-- [Walmart Grocery](https://www.walmart.com/) - delivered through Walmart Plus  
-- [Target](https://www.target.com/) - delivered through Shipt  
-- [Thrive Market](https://thrivemarket.com/)  
-- [Instacart](https://www.instacart.com/)  
-- [Shipt](https://www.shipt.com/)
-- [Too Good To Go](https://www.toogoodtogo.com/en-us)   
-- [Boxed](https://www.boxed.com/)  
-- [Misfits Market](https://www.misfitsmarket.com/)  
-- [Gopuff](https://gopuff.com/)
+### Grocery Delivery Services
+- [Whole Foods Market](https://www.wholefoodsmarket.com/) — Organic and specialty groceries delivered through Amazon Prime.
+- [Walmart Grocery](https://www.walmart.com/) — Everyday groceries with pickup and delivery via Walmart+.
+- [Target](https://www.target.com/) — Same-day grocery and household delivery powered by Shipt.
+- [Instacart](https://www.instacart.com/) — On-demand grocery delivery and pickup from local supermarkets.
+- [Shipt](https://www.shipt.com/) — Same-day grocery and retail delivery membership service.
+- [Thrive Market](https://thrivemarket.com/) — Members-only online marketplace for organic and healthy pantry staples.
+- [Misfits Market](https://www.misfitsmarket.com/) — Discounted online grocer rescuing surplus and imperfect produce and pantry goods.
+- [Gopuff](https://gopuff.com/) — Fast delivery of convenience store essentials, snacks, and drinks.
+- [Boxed](https://www.boxed.com/) — Bulk pantry and household essentials delivered without a warehouse club membership.
+
+[↑ Back to Top](#one-nomad)
 
 ## Health and Medicine
 
-**Health Resources**  
-- [healthline](https://www.healthline.com/)  
-- [ada health](https://ada.com/)
-- [myaccesshealth](https://www.myaccesshealth.org/) 
+### Health Resources
+- [Healthline](https://www.healthline.com/) — Medically reviewed health, nutrition, and wellness articles.
+- [Ada Health](https://ada.com/) — AI-powered symptom assessment and personal health guide app.
+- [MyAccessHealth](https://www.myaccesshealth.org/) — Health education and patient access resources.
 
-**Medicine**  
-- [costplusdrugs](https://costplusdrugs.com/)  
-- [goodrx](https://www.goodrx.com/)  
-- [nowrx](https://nowrx.com/)  
-- [Amazon Pharmacy](https://www.amazon.com/b?node=23435487011)  
-- [pillpack](https://www.pillpack.com/)  
-- [blinkhealth](https://www.blinkhealth.com/)
+### Pharmacy & Prescription Savings
+- [Mark Cuban Cost Plus Drugs](https://costplusdrugs.com/) — Transparent, low-cost online pharmacy pricing generic medications at cost plus a flat markup.
+- [GoodRx](https://www.goodrx.com/) — Free prescription price comparison tool and pharmacy discount coupons.
+- [Blink Health](https://www.blinkhealth.com/) — Online prescription discounts with home delivery or local pharmacy pickup.
+- [Amazon Pharmacy](https://www.amazon.com/b?node=23435487011) — Full-service online prescription delivery with Prime savings.
+- [PillPack](https://www.pillpack.com/) — Amazon Pharmacy service that pre-sorts daily medications into labeled packets.
 
-**Vitamins**  
-- [ritual](https://ritual.com/)  
-- [personanutrition](https://www.personanutrition.com/)  
-- [lovewellness](https://lovewellness.com/)  
-- [humnutrition](https://www.humnutrition.com/)  
-- [bluebonnetnutrition](https://bluebonnetnutrition.com/)  
-- [newchapter](https://newchapter.com/)  
-- [ancientnutrition](https://ancientnutrition.com/)
-- [Manna Vitality](https://mannavitality.com/)
-- [ATLAS X 10-in-1 Masculinity Maximiser](https://www.amazon.com/ATLAS-10-Masculinity-Maximiser-Supplement/dp/B0DNRLSJGQ?ref_=ast_sto_dp&th=1&psc=1) - Supplement with Shilajit, Tongkat Ali, Ashwagandha
+### Vitamins & Supplements
+- [Ritual](https://ritual.com/) — Traceable, subscription-based daily multivitamins and synbiotics.
+- [Persona Nutrition](https://www.personanutrition.com/) — Personalized daily vitamin packs built from a health assessment.
+- [HUM Nutrition](https://www.humnutrition.com/) — Dietitian-formulated supplements for skin, hair, gut, and mood.
+- [Love Wellness](https://lovewellness.com/) — Doctor-developed women's probiotics, gut health, and wellness supplements.
+- [New Chapter](https://newchapter.com/) — Fermented whole-food vitamins, herbals, and fish oils.
+- [Ancient Nutrition](https://ancientnutrition.com/) — Collagen, bone broth protein, and regenerative-sourced supplements.
+- [Bluebonnet Nutrition](https://bluebonnetnutrition.com/) — Whole-food-based vitamins, minerals, and amino acids.
+- [Manna Vitality](https://mannavitality.com/) — Liposomal shilajit, ocean minerals, and natural wellness supplements.
+- [ATLAS X 10-in-1 Supplement](https://www.amazon.com/ATLAS-10-Masculinity-Maximiser-Supplement/dp/B0DNRLSJGQ) — Supplement blend with Shilajit, Tongkat Ali, and Ashwagandha.
+
+[↑ Back to Top](#one-nomad)
 
 ## History
 
-- [britishpathe](https://www.britishpathe.com/) - Explore the world's finest newsreel archives.  
-- [archive](https://archive.org/) - search the digital archive  
-- [archives](https://www.archives.gov/) - search the national digital archive & records
-- [funes](https://funes.world/) - Preserve Our Physical World Together    
+- [British Pathé](https://www.britishpathe.com/) — Historic archive of 20th-century newsreels, documentaries, and historical footage.
+- [Internet Archive](https://archive.org/) — Non-profit digital library of books, websites (Wayback Machine), audio, and historical media.
+- [U.S. National Archives](https://www.archives.gov/) — Official digital archive of United States federal records and historical documents.
+- [Funes](https://funes.world/) — Open-source 3D archive preserving physical architecture and cultural landmarks worldwide.
+
+[↑ Back to Top](#one-nomad)
 
 ## Home
 
-**Security Cameras**
-- [reolink](https://reolink.com/)
-- [amcrest](https://amcrest.com/)
-- [hikvision](https://www.hikvision.com/en/)
-- [lorex](https://www.lorex.com/)
-- [eufy](https://www.eufy.com/?ref=logo)
-- [ui](https://ui.com/us/en) 
+### Security Cameras
+- [Ubiquiti UniFi Protect](https://ui.com/us/en) — Local-storage, subscription-free prosumer security cameras and NVR systems.
+- [Reolink](https://reolink.com/) — PoE, Wi-Fi, and solar security cameras with local recording.
+- [Amcrest](https://amcrest.com/) — IP security cameras, NVRs, and video doorbells.
+- [Lorex](https://www.lorex.com/) — Wired and wireless 4K security camera systems with no monthly fees.
+- [eufy Security](https://www.eufy.com/) — Wire-free smart cameras and video doorbells with local HomeBase storage.
+- [Hikvision](https://www.hikvision.com/en/) — Commercial and residential video surveillance hardware.
 
-**Products for Home**
-- [Prowood](https://www.prowood.com/) - Treated lumber
-- [Deckorators](https://www.deckorators.com/) - For Decks
-- [goliathtechpiles](https://www.goliathtechpiles.com/) - screw pile system
-- [techo-bloc](https://www.techo-bloc.com/) - landscape products
-- [hideawayscreen](https://hideawayscreen.com/) - privacy screens & gates
-- [ufpedge](https://www.ufpedge.com/) - wood
-- [ownwell](https://www.ownwell.com/) - reduce your property taxes  
-- [bldr](https://www.bldr.com/)
-- [WLED Knowledge Base](https://kno.wled.ge/)
-- [Sta-Green](https://www.lowes.com/search?searchTerm=sta+green)
-- [Tomcat Rat](https://www.google.com/search?q=tomcat+rat&sca_esv=02e44e6244e6e13f&rlz=1C1HKFL_enUS1197US1197&ei=tmGkatuFDMCxqtsPi_a2-Qs&biw=1920&bih=911&ved=2ahUKEwjbuNmfrOeWAxXAmGoFHQu7Lb8Q4dUDegQIBhAM&uact=5&oq=tomcat+rat&gs_lp=Egxnd3Mtd2l6LXNlcnAiCnRvbWNhdCByYXQyCxAAGIAEGIoFGJECMgUQABiABDIFEAAYgAQyCBAAGIAEGLQHMggQABiABBi0BzIIEC4YgAQY5QQyCBAAGIAEGLQHMggQLhiABBjlBDIFEAAYgAQyBRAAGIAESNMOULQFWOwLcAB4ApABAJgBOaABvgGqAQE0uAEDyAEA-AEBmAIFoALTAcICBBAAGEfCAgoQABiABBiKBRhDwgIOEAAYgAQYigUYsQMYgwHCAgsQLhiABBjlBBi0B5gDAOIDBRIBMSBAiAYBkAYIkgcBNaAHiSOyBwE0uAfOAcIHBTAuNC4xyAcNgAgB&sclient=gws-wiz-serp)
-*
-- [Living Earth Tech](https://www.livingearthtechnology.com/)
-- [TOTO Store](https://www.amazon.com/stores/TOTO/page/81EFEFBD-555C-463D-A8AD-60974A483576)
-- [SUPERthrive](https://www.amazon.com/SUPERthrive-VI30148-Plant-Vitamin-Solution/dp/B000OM82J0) - Original plant vitamin solution with kelp and Vitamin B1 since 1940
-- [Hommey](https://us.gethommey.com/)
-- [The Brand Ledger](https://ledger.worseonpurpose.com/)   
-- [SCP Distributors](https://www.scppool.com/) - World's largest wholesale swimming pool supplies distributor
-- [Texas Pressure Washing Store](https://www.texaspressurewashingstore.com/shop/) - Pressure washing equipment and supplies
-- [Unger Global — Professional Cleaning Tools](https://usa.ungerglobal.com/)   
-- [Ewing Outdoor Supply](https://www.ewingoutdoorsupply.com/) - supplier of landscape and irrigation products  
-- [Vornado](https://www.vornado.com/) - revolutionizing home comfort  
-- [doitbest](https://www.doitbest.com/) - local hardware store
-- [tuolife](https://www.thetuolife.com/) - Circadian Healthy Light
-- [singer](https://www.singer.com/) - sewing equipment     
+### Home Alarm & Security Systems
+- [SimpliSafe](https://simplisafe.com/) — DIY wireless home security system with optional professional monitoring.
+- [Ring Alarm](https://ring.com/security-system) — DIY smart home alarm integrated with Ring cameras and Alexa.
+- [Abode](https://goabode.com/) — Smart DIY home security with strong Apple HomeKit and Home Assistant support.
+- [Cove](https://www.covesmart.com/) — Affordable, easy-to-install DIY monitored home security.
+- [Frontpoint](https://www.frontpointsecurity.com/) — DIY monitored home security systems and sensors.
+- [ADT](https://www.adt.com/) — Major professionally installed and monitored home security provider.
+- [Vivint](https://www.vivint.com/) — Professionally installed smart home automation and security.
+- [Brinks Home](https://brinkshome.com/) — Monitored home security and smart home alarm systems.
+- [Xfinity Home](https://www.xfinity.com/learn/home-security) — Professionally monitored home security bundled with Xfinity services.
 
-**Alarm**    
-- [cove](https://www.covesmart.com/)  
-- [Xfinity Home](https://www.xfinity.com/learn/home-security)  
-- [ring](https://ring.com/security-system)  
-- [simplisafe](https://simplisafe.com/)  
-- [goabode](https://goabode.com/)  
-- [vivint](https://www.vivint.com/)  
-- [adt](https://www.adt.com/)  
-- [brinks](https://brinkshome.com/)  
-- [frontpoint](https://www.frontpointsecurity.com/)  
+### Building, Decking & Landscaping
+- [Builders FirstSource](https://www.bldr.com/) — Major US supplier of structural building materials, trusses, and millwork.
+- [ProWood](https://www.prowood.com/) — Pressure-treated lumber for decks, fences, and outdoor construction.
+- [Deckorators](https://www.deckorators.com/) — Composite decking, railings, and outdoor building materials.
+- [UFP-Edge](https://www.ufpedge.com/) — Interior and exterior wood siding, shiplap, and trim.
+- [Techo-Bloc](https://www.techo-bloc.com/) — Concrete pavers, retaining walls, and hardscape products.
+- [GoliathTech](https://www.goliathtechpiles.com/) — Helical screw pile foundation systems for decks and structures.
+- [Hideaway Screens](https://hideawayscreen.com/) — Decorative metal privacy screens, fencing, and gates.
+- [Ewing Outdoor Supply](https://www.ewingoutdoorsupply.com/) — Wholesale landscape, turf, and irrigation supplies.
+- [Living Earth](https://www.livingearthtechnology.com/) — Mulch, soil, compost, and bulk landscaping materials.
+- [Sta-Green (Lowe's)](https://www.lowes.com/search?searchTerm=sta+green) — Lawn fertilizers, grass seed, and garden soils.
+- [SUPERthrive](https://www.amazon.com/SUPERthrive-VI30148-Plant-Vitamin-Solution/dp/B000OM82J0) — Original plant vitamin solution with kelp and Vitamin B1 since 1940.
+- [SCP Distributors](https://www.scppool.com/) — World's largest wholesale swimming pool supplies distributor.
 
-**Solar**      
-- [elevation](https://www.poweredbyelevation.com/)  
-- [sunlux](https://sunlux.com/)  
-- [tesla](https://www.tesla.com/energy)  
-- [zenernet](https://zenernet.com/)  
-- [sunpower](https://us.sunpower.com/)  
+### Home Care, Comfort & DIY
+- [Vornado](https://www.vornado.com/) — Whole-room air circulators, fans, heaters, and humidifiers.
+- [TOTO (Amazon Store)](https://www.amazon.com/stores/TOTO/page/81EFEFBD-555C-463D-A8AD-60974A483576) — Japanese toilets, Washlet bidets, and bathroom fixtures.
+- [Hommey](https://us.gethommey.com/) — Plush home textiles, pillows, robes, and bathroom essentials.
+- [TUO Life](https://www.thetuolife.com/) — Circadian-tuned smart LED bulbs for sleep and energy alignment.
+- [WLED Knowledge Base](https://kno.wled.ge/) — Documentation for open-source ESP32/ESP8266 addressable LED strip control.
+- [Do it Best](https://www.doitbest.com/) — Member-owned hardware, lumber, and home improvement co-op.
+- [Unger Global](https://usa.ungerglobal.com/) — Professional window cleaning and janitorial tools.
+- [Texas Pressure Washing Store](https://www.texaspressurewashingstore.com/shop/) — Commercial and residential pressure washing equipment and supplies.
+- [Tomcat](https://www.tomcatbrand.com/) — Rodent and pest control traps and baits.
+- [Singer](https://www.singer.com/) — Sewing machines, sergers, and sewing accessories.
+- [Ownwell](https://www.ownwell.com/) — Automated property tax protest and reduction service.
+- [Rogue Engineer (YouTube)](https://www.youtube.com/@rogueengineer/videos) — DIY woodworking plans and home improvement project videos.
 
-**Top Fan Brands**      
-- [Hunter](https://www.hunterfan.com/)  
-- [Casablanca](https://www.hunterfan.com/pages/casablanca?srsltid=AfmBOoqRxAgKljam-ozDVOLY5lwTM1oT3uOdlEV1Agida0VTObdqyZws)  
-- [Hampton Bay](https://thehamptonbay.com/)  
+### Solar Energy
+- [Tesla Energy](https://www.tesla.com/energy) — Solar panels, Solar Roof, and Powerwall home battery storage.
+- [Elevation](https://www.poweredbyelevation.com/) — Residential solar installation and home energy efficiency services.
+- [Sunlux](https://sunlux.com/) — Residential and commercial solar installation provider.
+- [SunPower](https://us.sunpower.com/) — Residential solar panels *(restructured after 2024 bankruptcy)*.
 
-## Images and Photos  
-- [ente](https://ente.io/) - end to end cloud storage  
-- [gettyimages](https://www.gettyimages.com/)  
-- [unsplash](https://unsplash.com/) - internet’s source for visuals  
-- [pixabay](https://pixabay.com/)  
-- [shutterstock](https://www.shutterstock.com/)  
-- [pexels](https://www.pexels.com/)  
-- [tineye](https://tineye.com/) - reverse image search  
-- [Photoscan](https://www.google.com/photos/scan/) - Photos from the past, meet scanner from the future  
-- [photoroom](https://www.photoroom.com/) - AI Photo Editor
-- [remove](https://www.remove.bg/) - remove background
-- [Pro Image Tool](https://proimagetool.com/?i=2) - Online Image Resizer Free
-- [Immich — Self-Hosted Photo and Video Backup](https://github.com/immich-app/immich)
-- [ImagineArt — AI Camera Angle Editor](https://www.imagine.art/apps/camera-angles)
+### Ceiling Fans
+- [Hunter Fan Company](https://www.hunterfan.com/) — Classic and modern indoor/outdoor ceiling fans.
+- [Casablanca Fan Co.](https://www.hunterfan.com/pages/casablanca) — Premium designer ceiling fan line by Hunter.
+- [Hampton Bay](https://thehamptonbay.com/) — Home Depot's house brand for affordable ceiling fans and lighting.
+
+[↑ Back to Top](#one-nomad)
+
+## Images and Photos
+
+### Stock Photos
+- [Unsplash](https://unsplash.com/) — Free high-resolution photography from creators worldwide.
+- [Pexels](https://www.pexels.com/) — Free stock photos and videos for personal and commercial use.
+- [Pixabay](https://pixabay.com/) — Royalty-free stock photos, illustrations, vectors, and audio.
+- [Getty Images](https://www.gettyimages.com/) — Editorial, archival, and commercial licensed photography.
+- [Shutterstock](https://www.shutterstock.com/) — Commercial stock photography, vectors, and video library.
+
+### Editing, AI & Utilities
+- [Photoroom](https://www.photoroom.com/) — AI photo editor and background generator for product photography.
+- [remove.bg](https://www.remove.bg/) — Instant one-click AI image background remover.
+- [ImagineArt Camera Angles](https://www.imagine.art/apps/camera-angles) — AI camera angle editor for photos.
+- [Pixelhunter](https://pixelhunter.io/) — Free AI image resizer optimized for social media dimensions.
+- [Pro Image Tool](https://proimagetool.com/) — Free online image resizer and converter.
+- [Google PhotoScan](https://www.google.com/photos/scan/) — Mobile app for glare-free scanning of printed photographs.
+- [TinEye](https://tineye.com/) — Reverse image search engine to find image sources and matches.
+
+### Photo Storage & Backup
+- [Immich](https://github.com/immich-app/immich) — High-performance, self-hosted open-source Google Photos alternative.
+- [Ente](https://ente.io/) — Open-source, end-to-end encrypted cloud photo and video backup.
+
+[↑ Back to Top](#one-nomad)
 
 ## India  
 
