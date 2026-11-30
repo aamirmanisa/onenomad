@@ -96,7 +96,7 @@ One Nomad is a comprehensive digital wiki that serves as a dynamic platform offe
 
 
 
-## 📊 Accounting and Budget
+## Accounting and Budget
 
 ### Personal Finance & Budgeting
 - [Empower](https://www.empower.com/) — Free personal wealth management and net worth tracking *(formerly Personal Capital)*.
@@ -111,14 +111,14 @@ One Nomad is a comprehensive digital wiki that serves as a dynamic platform offe
 
 [↑ Back to Top](#one-nomad)        
 
-## 🌍 Africa
+## Africa
 
 - [Jumia](https://www.jumia.com/) — Leading e-commerce and marketplace platform across Africa.
 - [Asaak](https://www.asaak.com/) — Asset financing and financial services platform for small businesses in East Africa.
 
 [↑ Back to Top](#one-nomad)  
 
-## 🛍️ Amazon
+## Amazon
 
 ### Buyer
 - [CamelCamelCamel](https://camelcamelcamel.com/) — Free Amazon price history tracker and price drop alerts.
@@ -138,7 +138,7 @@ One Nomad is a comprehensive digital wiki that serves as a dynamic platform offe
 [↑ Back to Top](#one-nomad)
 
 
-## 📱 Android
+## Android
 
 ### Utilities & Productivity
 - [Speechify](https://speechify.com/) — Text-to-speech app that reads PDFs, docs, emails, and articles aloud.
@@ -178,7 +178,7 @@ One Nomad is a comprehensive digital wiki that serves as a dynamic platform offe
 [↑ Back to Top](#one-nomad)
 
 
-## 🖥️ App and Web Development
+## App and Web Development
 
 ### AI Coding, Agents & App Builders
 - [Lovable](https://lovable.dev/) — AI-powered full-stack web app builder from natural language prompts.
@@ -260,7 +260,7 @@ One Nomad is a comprehensive digital wiki that serves as a dynamic platform offe
 [↑ Back to Top](#one-nomad)  
 
 
-## 👚 Apparel
+## Apparel
 
 ### Activewear
 - [Lululemon](https://shop.lululemon.com/) — Premium athletic apparel and yoga wear.
@@ -318,7 +318,7 @@ One Nomad is a comprehensive digital wiki that serves as a dynamic platform offe
 [↑ Back to Top](#one-nomad)
 
 
-## 🏛️ Architecture
+## Architecture
 
 ### Architecture Firms
 - [SOM](https://www.som.com/) — Skidmore, Owings & Merrill; global architecture and urban planning firm behind the Burj Khalifa and One World Trade Center.
