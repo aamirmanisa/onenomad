@@ -102,7 +102,8 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Empower](https://www.empower.com/) — Free personal wealth management and net worth tracking *(formerly Personal Capital)*.
 - [Monarch Money](https://www.monarchmoney.com/) — Modern personal budgeting and financial tracking app.
 - [Quicken](https://www.quicken.com/) — Personal finance, budgeting, and bill management software.
-- [Budget Tracking Spreadsheet Tool](https://themeasureofaplan.com/budget-tracking-tool/)       
+- [Budget Tracking Spreadsheet Tool](https://themeasureofaplan.com/budget-tracking-tool/)
+- [Sure](https://github.com/we-promise/sure) — Open-source personal finance and wealth management web app on GitHub.     
 
 ### Business Accounting
 - [Wave](https://www.waveapps.com/) — Free starter accounting and invoicing software for small businesses.
@@ -299,6 +300,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Patagonia](https://www.patagonia.com/) — Sustainable outdoor clothing, fleeces, and technical gear.
 - [Fjällräven](https://www.fjallraven.com/) — Swedish outdoor gear and Expedition Series down outerwear.
 - [REI](https://www.rei.com/) — Major outdoor recreation co-op for clothing and gear.
+- [Mountain Warehouse](https://www.mountainwarehouse.com/us/) — Value-focused outdoor apparel, footwear, and camping gear retailer.  
 - [Backcountry](https://www.backcountry.com/) — Online retailer for outdoor apparel and technical gear.
 - [Salomon](https://www.salomon.com/) — Trail running footwear, winter sports, and outdoor apparel.
 - [Merrell](https://www.merrell.com/) — Hiking boots, trail shoes, and outdoor apparel.
@@ -346,6 +348,8 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Claude](https://claude.ai/) — Anthropic's AI assistant for writing, coding, and complex reasoning.
 - [Perplexity](https://www.perplexity.ai/) — AI-powered conversational search and research engine.
 - [Grok](https://x.ai/) — Conversational AI assistant by xAI.
+- [Xiaomi MiMo Studio](https://aistudio.xiaomimimo.com/) — Interactive studio for testing Xiaomi's MiMo language, multimodal, and voice models.
+- [MausBot](https://mausbot.com/) — Open-source local AI agent team for running automated desktop workflows.    
 - [DeepSeek](https://www.deepseek.com/) — Frontier open-weight reasoning and conversational AI models.
 - [Microsoft Copilot](https://copilot.microsoft.com/) — Microsoft's AI assistant across web and Windows/Office.
 - [Kimi](https://www.kimi.com/en) — Long-context AI assistant and K2 thinking models by Moonshot AI.
@@ -541,6 +545,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ### Audio Production, Editing & AI
 - [FL Studio (Image-Line)](https://www.image-line.com/) — Full-featured digital audio workstation (DAW) for music production.
+- [Captions](https://www.captions.ai/) — AI video and audio editing platform for captions, dubbing, and content creation.  
 - [Audacity](https://www.audacityteam.org/) — Free, open-source multi-track audio recorder and editor.
 - [ACE Studio](https://acestudio.ai/) — AI singing voice synthesizer and vocal production tool.
 - [Vocal Remover](https://vocalremover.org/) — Browser-based AI tool for vocal isolation, stem splitting, and audio editing.
@@ -971,7 +976,10 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 ### Custom Manufacturing & 3D Printing
 - [SendCutSend](https://sendcutsend.com/) — Online laser cutting, CNC machining, and sheet metal fabrication with instant quotes.
 - [Polycase](https://www.polycase.com/) — Custom-machined and printed electronics enclosures with online quoting.
-- [Shapeways](https://www.shapeways.com/) — On-demand 3D printing and custom manufacturing service.
+- [Shapeways](https://www.shapeways.com/) — On-demand 3D printing and custom manufacturing service.       
+
+- [MEGAPRO Promotional Screwdrivers](https://megaprotools.com/en-us/pages/promotional-screwdrivers) — Custom-branded multi-bit screwdrivers for corporate promos and giveaways.
+- [Hopttreely Drawstring Gift & Ribbon Bags](https://www.amazon.com/Hopttreely-Premium-Drawstring-Festival-Bathroom/dp/B078249Y7C) — Drawstring gift and ribbon pouches for events, packaging, and storage.     
 
 [↑ Back to Top](#one-nomad)
 
@@ -1042,7 +1050,10 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 [↑ Back to Top](#one-nomad)
 
 
-## Discounts and Deals
+## Discounts and Deals                          
+   
+- [BuyDig (eBay Store)](https://www.ebay.com/str/buydig) — Official eBay storefront for electronics, appliances, and discounted gear.
+- [Quick Ship Electronics (eBay Store)](https://www.ebay.com/str/quickshipelectronics) — eBay storefront for electronics and accessories.         
 
 ### Deal Aggregators & Price Trackers
 - [Slickdeals](https://slickdeals.net/) — Community-driven deal sharing and coupon forum.
@@ -1265,6 +1276,8 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Alpaca Markets](https://alpaca.markets/) — Developer-first brokerage API for algorithmic stock, options, and crypto trading.
 - [Fincept](https://fincept.in/) — Open-source financial analytics and market intelligence platform.
 
+
+
 [↑ Back to Top](#one-nomad)
 
 ## Financial Markets and Trading
@@ -1353,6 +1366,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Penzeys Spices](https://www.penzeys.com/) — US retailer of high-quality spices, herbs, and seasoning blends.
 - [Wooden Spoon Herbs](https://woodenspoonherbs.com/) — Small-batch herbal tinctures, teas, and wellness remedies.
 - [Roots & Harmony](https://roots-harmony.com/) — Holistic herbal and natural food products.
+- [Flavortown All-Purpose Seasoning (Kroger)](https://www.kroger.com/p/flavortown-all-purpose-seasoning-5-oz/0004601517657) — 5 oz all-purpose seasoning blend from Guy Fieri's Flavortown line.    
 - [Real Milk](https://www.realmilk.com/) — Directory for finding local raw milk farms and dairies.
 - [The Alkaline Dictionary](https://thealkalinedictionary.com/) — Reference guide for alkaline foods and plant-based ingredients.
 
@@ -2444,6 +2458,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ### Product Research, Reviews & BIFL
 - [Looria](https://www.looria.com/) — Aggregates Reddit and expert reviews to surface the internet's highest-rated products.
+- [Cheap&Cheerful](https://cheerful.cheap/) — Tech reviews, gadget comparisons, and value-focused hardware picks.    
 - [Vetted](https://vetted.ai/) — AI shopping research assistant that summarizes product reviews and tracks prices.
 - [Honest Brand Reviews](https://www.honestbrandreviews.com/) — In-depth reviews of direct-to-consumer (DTC) brands and products.
 - [The Brand Ledger](https://ledger.worseonpurpose.com/) — Tracks consumer brands whose product quality has declined over time.
@@ -2562,7 +2577,9 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 
 
-## Tech
+## Tech                   
+
+- [jSpreadsheet Online Editor](https://jspreadsheet.com/online-editor) — Interactive browser spreadsheet editor built on the jSpreadsheet library.             
 
 ### Hardware, Companies & Frontier Tech
 - [ASML](https://www.asml.com/en) — World's sole supplier of EUV lithography machines for advanced semiconductor manufacturing.
@@ -2641,6 +2658,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ### Power, Hand & Garden Tools
 - [Milwaukee Tool](https://www.milwaukeetool.com/) — Heavy-duty cordless power tools (M18/M12), hand tools, and Packout storage.
+- [Dremel Rotary Tools](https://www.dremel.com/us/en/product-categories/rotary) — Official catalog of Dremel rotary tools, attachments, and accessories.    
 - [DeWalt](https://www.dewalt.com/) — Industrial power tools, batteries, and jobsite accessories.
 - [Hilti](https://www.hilti.com/) — Commercial-grade construction power tools, fasteners, and anchoring systems.
 - [Ryobi](https://www.ryobitools.com/) — Budget-friendly DIY cordless power tools and lawn equipment (ONE+ system).
@@ -2866,6 +2884,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [WOLFBOX](https://wolfbox.com/) — Digital rearview smart mirrors and 4K dashcams.
 - [comma.ai](https://comma.ai/) — Open-source driver assistance hardware and software (openpilot) for compatible cars.
 - [AmericanTrucks](https://www.americantrucks.com/) — Aftermarket parts and accessories for Ford, Chevy, GMC, and RAM trucks.
+- [Rimgard Wheel Locks (US)](https://us.rimgard.com/) — Heavy-duty wheel security locks designed to prevent rim and tire theft.     
 - [Rough Country](https://www.roughcountry.com/) — Suspension lift kits, shocks, and off-road truck/Jeep accessories.
 - [LINE-X](https://www.linex.com/) — Heavy-duty spray-on truck bedliners and protective coatings.
 - [TRICO](https://www.tricoproducts.com/) — OEM and replacement windshield wiper blades.
