@@ -1331,262 +1331,276 @@ One Nomad is a comprehensive digital wiki that serves as a dynamic platform offe
 
 [↑ Back to Top](#one-nomad)
 
-## Fitness  
+## Fitness
 
-- [naboso](https://www.naboso.com/)  
-- [therabody](https://www.therabody.com/)  
-- [onepeloton](https://www.onepeloton.com/)  
-- [mirror](https://www.mirror.co/)  
-- [move u](https://moveu.com/) - fix your pain at home or on the go  
+- [Peloton](https://www.onepeloton.com/) — Connected fitness bikes, treadmills, rowers, and live/on-demand workout classes.
+- [Therabody](https://www.therabody.com/) — Percussive massage guns (Theragun) and recovery technology.
+- [Naboso](https://www.naboso.com/) — Textured sensory insoles, mats, and foot recovery tools.
+- [MoveU](https://moveu.com/) — Online posture, mobility, and pain-relief exercise programs.
+- [Mirror](https://www.mirror.co/) — Interactive home fitness mirror *(hardware discontinued by Lululemon)*.
 
-## Food and Drinks  
+[↑ Back to Top](#one-nomad)
 
-**Coffee**
-- [bluemountaincoffee](https://bluemountaincoffee.com/)
-- [volcanicacoffee](https://volcanicacoffee.com/) 
+## Food and Drinks
 
-**Healthy**  
-- [roots-harmony](https://roots-harmony.com/)  
-- [barukas](https://barukas.com/)  
-- [woodenspoonherbs](https://woodenspoonherbs.com/)
-- [realmilk](https://www.realmilk.com//) - Raw Milk Finder
-- [thealkalinedictionary](https://thealkalinedictionary.com/)    
+### Coffee & Tea
+- [Blue Mountain Coffee](https://bluemountaincoffee.com/) — Authentic Jamaican Blue Mountain single-origin coffee beans.
+- [Volcanica Coffee](https://volcanicacoffee.com/) — Specialty roaster offering exotic and single-origin coffees from around the world.
+- [TWG Tea](https://twgtea.com/) — Singapore luxury tea brand with 1,000+ loose-leaf teas and accessories shipping to the US.
 
-**Restaurants - Shipped**  
-- [katzsdelicatessen](https://katzsdelicatessen.com/) - New York  
-- [wafels](https://wafels.com/) - New York  
-- [jimssouthstreet](https://jimssouthstreet.com/) - Philadelphia  
-- [levainbakery](https://levainbakery.com/) - New York  
-- [difarapizzany](https://www.difarapizzany.com/) - New York  
-- [patskingofsteaks](https://www.patskingofsteaks.com/) - Philadelphia  
-- [portillos](https://www.portillos.com/index.html) - Illinois  
-- [russanddaughters](https://www.russanddaughters.com/) - New York  
-- [juniorscheesecake](https://www.juniorscheesecake.com/) - New York  
-- [joesstonecrab](https://joesstonecrab.com/) - Florida  
-- [saltlickbbq](https://saltlickbbq.com/) - Texas  
+### Healthy & Specialty Ingredients
+- [Barukas](https://barukas.com/) — Nutrient-dense wild Brazilian barù nuts and snacks.
+- [Penzeys Spices](https://www.penzeys.com/) — US retailer of high-quality spices, herbs, and seasoning blends.
+- [Wooden Spoon Herbs](https://woodenspoonherbs.com/) — Small-batch herbal tinctures, teas, and wellness remedies.
+- [Roots & Harmony](https://roots-harmony.com/) — Holistic herbal and natural food products.
+- [Real Milk](https://www.realmilk.com/) — Directory for finding local raw milk farms and dairies.
+- [The Alkaline Dictionary](https://thealkalinedictionary.com/) — Reference guide for alkaline foods and plant-based ingredients.
 
-**Resources**  
-- [Hack The Menu](https://hackthemenu.com/) - the ultimate collection of secret menus
+### Iconic Restaurants (Nationwide Shipping)
+- [Katz's Delicatessen](https://katzsdelicatessen.com/) — Iconic New York City pastrami and deli classics shipped nationwide.
+- [Russ & Daughters](https://www.russanddaughters.com/) — Historic NYC appetizing shop shipping bagels, lox, and caviar.
+- [Levain Bakery](https://levainbakery.com/) — Famous NYC six-ounce gourmet cookies shipped fresh.
+- [Junior's Cheesecake](https://www.juniorscheesecake.com/) — Classic Brooklyn cheesecake shipped nationwide.
+- [Di Fara Pizza](https://www.difarapizzany.com/) — Legendary Brooklyn pizzeria.
+- [Wafels & Dinges](https://wafels.com/) — Belgian waffles and toppings from New York.
+- [Pat's King of Steaks](https://www.patskingofsteaks.com/) — Original Philadelphia cheesesteaks shipped nationwide.
+- [Jim's South St.](https://jimssouthstreet.com/) — Iconic Philadelphia cheesesteaks.
+- [Portillo's](https://www.portillos.com/index.html) — Chicago Italian beef, hot dogs, and chocolate cake shipped nationwide.
+- [Joe's Stone Crab](https://joesstonecrab.com/) — Famous Miami Beach stone crab claws and key lime pie.
+- [The Salt Lick BBQ](https://saltlickbbq.com/) — Legendary Central Texas barbecue shipped nationwide.
 
-**Restaurant Supply and Wholesale**
-- [syscotogo](https://www.syscotogo.com/)
-- [gfsstore](https://gfsstore.com/)
-- [leprino](https://leprino.com/) - cheese distributor
-- [King's Pastry](https://www.kingspastry.com/) - Canadian wholesale bakery since 1996 — artisanal cakes, pastries, and desserts across North America
+### Restaurant Supply & Wholesale
+- [Sysco To Go](https://www.syscotogo.com/) — Wholesale foodservice supplies and bulk restaurant ingredients.
+- [Gordon Food Service Store](https://gfsstore.com/) — Restaurant-quality wholesale groceries open to the public.
+- [Leprino Foods](https://leprino.com/) — Major global mozzarella and dairy ingredients supplier.
+- [King's Pastry](https://www.kingspastry.com/) — Canadian wholesale bakery supplying artisanal cakes and pastries across North America.
+- [Smoodi](https://www.getsmoodi.com/) — Commercial self-cleaning smoothie machines for retail and convenience stores.
 
-**Other**
-- [mpactbeverage](https://www.mpactbeverage.com/) - the ultimate craft cocktail
-- [f'real — Frozen Blended Beverages](https://www.freal.com/)
-- [Penzeys Spices](https://www.penzeys.com/) - US spice, herb, and seasoning blend retailer
-- [Smoodi — Commercial Smoothie Machine](https://www.getsmoodi.com/)
-- [TWG Tea](https://twgtea.com/) - Singapore luxury tea brand with 1,000+ loose-leaf teas, tea accessories, and gift sets, shipping to the US      
+### Beverages & Resources
+- [TasteAtlas](https://www.tasteatlas.com/) — Interactive world food atlas of traditional dishes, local ingredients, and authentic restaurants.
+- [Hack The Menu](https://hackthemenu.com/) — Database of secret menu items at major restaurant chains.
+- [f'real](https://www.freal.com/) — Self-serve blended milkshakes and smoothies found in convenience stores.
+- [Mpact Beverage](https://www.mpactbeverage.com/) — Craft cocktail and specialty beverage brand.
+
+[↑ Back to Top](#one-nomad)
 
 
 
 ## Footwear
 
-**Resources**       
-[RunRepeat](https://runrepeat.com/) - Running shoe reviews, ratings, and comparisons     
+### Resources
+- [RunRepeat](https://runrepeat.com/) — Independent lab-tested running shoe, sneaker, and boot reviews and comparisons.
 
-**Hiking and Work Boots**
-- [All American Clothing Co.](https://www.allamericanclothing.com) – men’s  
-- [Belleville](https://www.bellevilleboot.com) – military and tactical  
-- [Carolina](https://www.carolinashoe.com) – men’s, select styles  
-- [Chippewa](https://www.chippewaboots.com) – select styles  
-- [Corcoran](https://www.corcoranboots.com) – military and tactical  
-- [CYDWOQ](https://www.cydwoq.com) – made in California  
-- [Danner](https://www.danner.com) – some models made in Oregon  
-- [Hathorn Explorer](https://www.whitesboots.com) – made in Washington  
-- [Hoffman Boots](https://www.hoffmanboots.com) – made in Idaho  
-- [L.L. Bean](https://www.llbean.com) – select styles, made in Maine  
-- [Red Wing](https://www.redwingshoes.com) – select styles, made in Minnesota  
-- [Nicks Handmade Boots](https://www.nicksboots.com) – made in Washington  
-- [Schnee’s](https://www.schnees.com) – made in Montana  
-- [Sloggers](https://www.sloggers.com) – women’s rain boots, made in California  
-- [Thorogood](https://www.thorogoodusa.com) – men’s  
-- [Truman Boot Co.](https://www.trumanboot.com) – made in Oregon  
-- [White’s Boots](https://www.whitesboots.com) – men’s  
-- [Wolverine](https://www.wolverine.com) – men’s, select styles made in Alabama and Tennessee  
-- [Thursday Boots](https://thursdayboots.com/) - Highest quality, honest prices  
+### Hiking & Work Boots
+- [White's Boots](https://www.whitesboots.com/) — Hand-sewn work, logging, and heritage boots made in Washington (also home to Hathorn Explorer).
+- [Nicks Handmade Boots](https://www.nicksboots.com/) — Heavy-duty custom leather work and heritage boots made in Washington.
+- [Red Wing](https://www.redwingshoes.com/) — Iconic American leather work and heritage boots (select styles made in Minnesota).
+- [Danner](https://www.danner.com/) — Durable hiking, tactical, and work boots (select models made in Oregon).
+- [Thorogood](https://www.thorogoodusa.com/) — Union-made American leather work boots.
+- [Truman Boot Co.](https://www.trumanboot.com/) — Small-batch Goodyear-welted heritage boots made in Oregon.
+- [Thursday Boots](https://thursdayboots.com/) — Direct-to-consumer Goodyear-welted dress and everyday boots.
+- [Wolverine](https://www.wolverine.com/) — Work boots and heritage 1000 Mile collection (select styles made in Alabama and Tennessee).
+- [Chippewa](https://www.chippewaboots.com/) — Classic American work and outdoor boots (select styles US-made).
+- [Carolina](https://www.carolinashoe.com/) — Heavy-duty men's work boots (select styles US-made).
+- [Belleville](https://www.bellevilleboot.com/) — US military and tactical combat boots.
+- [Corcoran](https://www.corcoranboots.com/) — Classic military jump boots and tactical footwear.
+- [Hoffman Boots](https://www.hoffmanboots.com/) — Lineman, logging, and pac boots made in Idaho.
+- [Schnee's](https://www.schnees.com/) — Hunting and cold-weather pac boots made in Montana.
+- [L.L. Bean](https://www.llbean.com/) — Iconic Bean Boots made in Maine and outdoor footwear.
+- [All American Clothing Co.](https://www.allamericanclothing.com/) — USA-made men's work boots and apparel.
+- [CYDWOQ](https://www.cydwoq.com/) — Handcrafted artisanal leather shoes and boots made in California.
+- [Sloggers](https://www.sloggers.com/) — Waterproof garden and rain boots made in California.
 
-**Cowboy Boots**
-- [Abilene](https://www.abileneboots.com) – made in Pennsylvania  
-- [Babiones Wilson Boots](https://www.wilsonboots.com) – made in Montana  
-- [Caboots](https://www.caboots.com) – made in Texas  
-- [Double-H](https://www.doublehboots.com) – made in Pennsylvania  
-- [Justin](https://www.justinboots.com) – select styles  
-- [Lucchese](https://www.lucchese.com) – select styles  
-- [Nocona](https://www.nocona.com) – select styles  
-- [Orvis](https://www.orvis.com) – made in Vermont  
-- [Tony Lama](https://www.tonylama.com) – select styles  
+### Cowboy & Western Boots
+- [Lucchese](https://www.lucchese.com/) — Luxury handmade cowboy boots from Texas (select styles).
+- [Justin Boots](https://www.justinboots.com/) — Classic Western and work cowboy boots (select styles).
+- [Tony Lama](https://www.tonylama.com/) — Heritage Western cowboy boots (select styles).
+- [Nocona Boots](https://www.nocona.com/) — Traditional American Western boots (select styles).
+- [Double-H Boots](https://www.doublehboots.com/) — Heavy-duty Western work boots made in Pennsylvania.
+- [Abilene Boot Co.](https://www.abileneboots.com/) — Affordable USA-made cowboy boots crafted in Pennsylvania.
+- [Caboots](https://www.caboots.com/) — Custom handmade cowboy and movie-replica boots made in El Paso, Texas.
+- [Babiones Wilson Boots](https://www.wilsonboots.com/) — Custom handmade Western boots crafted in Montana.
+- [Orvis](https://www.orvis.com/) — Outdoor heritage boots and sporting footwear (Vermont).
 
-**Casual Wear**
-- [Aldo](https://www.aldoshoes.com)  
-- [Hey Dude](https://www.heydude.com)
-- [nortiv8](https://www.nortiv8.com/)
-- [ceprunning](https://ceprunning.com/) 
-- [Aurora Shoe Co](https://www.aurorashoeco.com) – made in New York  
-- [Capps Shoe Company](https://www.cappsshoe.com) – airline uniform shoes, made in Virginia  
-- [Eastland](https://www.eastlandshoe.com) – made in Maine  
-- [Footwear by Footskins](https://www.footskins.com) – made in Minnesota  
-- [Frye](https://www.thefryecompany.com) – select styles
-- [Oofos](https://www.oofos.com/) 
-- [Helm Boots](https://www.helmboots.com) – made in Texas  
-- [Mohop](https://www.mohop.com) – women’s, made in Illinois  
-- [Munro](https://www.munroshoes.com) – women’s, select styles made in Arkansas  
-- [Oakstreet Bootmakers](https://www.oakstreetbootmakers.com) – made in Illinois  
-- [Onex](https://www.onexshoes.com) – women’s, made in California  
-- [Pierrepont Hicks](https://www.pierreponthicks.com) – women’s, made in Maine  
-- [PW Minor](https://www.pwminor.com) – made in New York  
-- [Quoddy](https://www.quoddy.com) – made in Maine  
-- [Russell Moccasin Co](https://www.russellmoccasin.com) – made in Wisconsin  
-- [Salpy Shoes](https://www.salpyshoes.com) – made in California  
-- [SAS (San Antonio Shoes)](https://www.sasshoes.com) – made in Texas  
-- [Scandic Footwear](https://www.scandicfootwear.com) – made in New England  
-- [Softstar](https://www.softstarshoes.com) – made in Oregon  
-- [Steger Mukluks and Moccasins](https://www.mukluks.com) – made in Minnesota  
-- [Sven](https://www.svenclogs.com) – clogs, made in Minnesota  
-- [The Palatines](https://www.thepalatines.com) – made in California  
-- [The Vintage Shoe Company](https://www.vintageshoecompany.com) – made in Pennsylvania  
-- [Walk-Over](https://www.walkover.com) – men’s  
-- [Zuzii Footwear](https://www.zuzii.com) – made in California  
+### Casual, Heritage & Recovery Footwear
+- [Aldo](https://www.aldoshoes.com/) — Contemporary dress, casual shoes, and accessories.
+- [Hey Dude](https://www.heydude.com/) — Lightweight, slip-on casual loafers and everyday shoes.
+- [OOFOS](https://www.oofos.com/) — Impact-absorbing recovery sandals and slip-on shoes.
+- [NORTIV 8](https://www.nortiv8.com/) — Budget-friendly hiking boots, trail shoes, and work footwear.
+- [CEP Running](https://ceprunning.com/) — Compression socks and running recovery gear.
+- [Oak Street Bootmakers](https://www.oakstreetbootmakers.com/) — Handcrafted Goodyear-welted boots and loafers made in Illinois.
+- [Helm Boots](https://www.helmboots.com/) — Resoleable casual leather boots based in Austin, Texas.
+- [Quoddy](https://www.quoddy.com/) — Handsewn moccasins and boat shoes made in Maine.
+- [Russell Moccasin Co.](https://www.russellmoccasin.com/) — Custom hand-sewn hunting and outdoor moccasins made in Wisconsin.
+- [Frye](https://www.thefryecompany.com/) — Heritage American leather boots and shoes (select styles).
+- [Eastland](https://www.eastlandshoe.com/) — Classic handsewn loafers and camp mocs (Maine heritage).
+- [SAS (San Antonio Shoes)](https://www.sasshoes.com/) — Comfort walking and everyday shoes handcrafted in Texas.
+- [Softstar](https://www.softstarshoes.com/) — Minimalist barefoot leather shoes handcrafted in Oregon.
+- [Aurora Shoe Co.](https://www.aurorashoeco.com/) — Minimalist handmade leather slip-ons crafted in New York.
+- [Steger Mukluks](https://www.mukluks.com/) — Extreme cold-weather mukluks and moccasins made in Minnesota.
+- [Footwear by Footskins](https://www.footskins.com/) — Traditional deerskin and cowhide moccasins made in Minnesota.
+- [Sven Clogs](https://www.svenclogs.com/) — Handcrafted wooden clogs made in Minnesota.
+- [Capps Shoe Company](https://www.cappsshoe.com/) — Uniform and airline dress shoes made in Virginia.
+- [PW Minor](https://www.pwminor.com/) — Therapeutic and comfort-fit footwear (New York).
+- [Walk-Over](https://www.walkover.com/) — Classic American men's bucks, oxfords, and dress shoes.
+- [The Vintage Shoe Company](https://www.vintageshoecompany.com/) — Heritage leather boots made in Pennsylvania.
+- [Munro](https://www.munroshoes.com/) — Extended-width women's comfort shoes (select styles made in Arkansas).
+- [Mohop](https://www.mohop.com/) — Customizable wooden-soled women's footwear made in Illinois.
+- [Onex](https://www.onexshoes.com/) — Cushioned women's sandals and dress heels made in California.
+- [Salpy Shoes](https://www.salpyshoes.com/) — Handcrafted women's leather heels and flats made in California.
+- [The Palatines](https://www.thepalatines.com/) — Minimalist women's leather boots and sandals made in California.
+- [Zuzii Footwear](https://www.zuzii.com/) — Small-batch leather oxfords and sandals made in California.
+- [Pierrepont Hicks](https://www.pierreponthicks.com/) — American-made women's footwear and accessories (Maine).
+- [Scandic Footwear](https://www.scandicfootwear.com/) — Traditional clogs and comfort footwear made in New England.
+
+[↑ Back to Top](#one-nomad)
 
 ## Fragrances
 
-**Essential Oils**
-- [aromatechscent](https://aromatechscent.com/)  
-- [youngliving](https://www.youngliving.com/us/en/)  
-- [doterra](https://www.doterra.com/US/en)  
-- [planttherapy](https://www.planttherapy.com/)  
-- [auracacia](https://www.auracacia.com/)  
-- [vitruvi](https://vitruvi.com/)  
-- [earthley](https://www.earthley.com/)
-- [vinevida](https://www.vinevida.com/) 
+### Essential Oils & Scenting
+- [AromaTech](https://aromatechscent.com/) — Cold-air scent diffusers and hotel-inspired essential oil blends.
+- [Young Living](https://www.youngliving.com/us/en/) — Essential oils and diffuser blends.
+- [doTERRA](https://www.doterra.com/US/en) — Essential oils and natural wellness products.
+- [Plant Therapy](https://www.planttherapy.com/) — Direct-to-consumer pure essential oils with batch GC/MS testing.
+- [Aura Cacia](https://www.auracacia.com/) — Pure essential oils and aromatherapy body care.
+- [Vitruvi](https://vitruvi.com/) — Ceramic ultrasonic diffusers and essential oil blends.
+- [Earthley](https://www.earthley.com/) — Natural herbal remedies, body care, and essential oil blends.
+- [Vinevida](https://www.vinevida.com/) — Wholesale fragrance oils and essential oils for diffusers and soap making.
 
-**American Fragrances**
-- [Tom Ford](https://www.tomford.com/beauty/)
-- [vononparfums](https://vononparfums.com/)
-- [maisonlouismarie](https://maisonlouismarie.com/) 
+### American Fragrances
+- [Tom Ford](https://www.tomford.com/beauty/) — Luxury designer and Private Blend niche fragrances.
+- [Maison Louis Marie](https://maisonlouismarie.com/) — Clean, botanical fine fragrances and perfume oils.
+- [Vonon Parfums](https://vononparfums.com/) — Niche American fragrance house.
 
-**European Fragrances**
-- [Roja Parfums](https://rojaparfums.com/)  
-- [Creed](https://creedboutique.com/)  
-- [Dior](https://www.dior.com/en_us/beauty)  
+### European Fragrances
+- [Roja Parfums](https://rojaparfums.com/) — Ultra-luxury British haute perfumery house.
+- [Creed](https://creedboutique.com/) — Historic luxury niche perfume house known for Aventus.
+- [Dior](https://www.dior.com/en_us/beauty) — French luxury fashion and fragrance house (including La Collection Privée).
 
-**Middle Eastern Fragrances**
-- [Arabian Oud](https://corp.arabianoud.com/en/)  
-- [Ajmal](https://shop.ajmalperfume.com/uae_en/)  
-- [Al Haramain](https://ahp.alharamainperfumes.com/)  
-- [Spirit Of Dubai](https://www.thespiritofdubai.com/)  
-- [Swiss Arabian](https://swissarabian.com/)  
-- [Rasasi](http://www.rasasi.com/)  
-- [Afnan](https://www.afnan.com/)  
-- [YUSUF BHAI](https://yusufbhaifragrances.com/)
-- [taifalemarat](https://us.taifalemarat.com/)
-- [areejalameerat](https://www.areejalameerat.com/)
-- [mhgboutique](https://www.mhgboutique.com/)
-- [Khadlaj Perfumes Online Store](https://khadlaj-perfumes.com/?srsltid=AfmBOopneGTSgUIOKtZb8unwr66JiPeaBNXeilNJw1nJ-_D5RVE1ABws)      
+### Middle Eastern Fragrances
+- [Arabian Oud](https://corp.arabianoud.com/en/) — Major Saudi Arabian oud and oriental fragrance house.
+- [Ajmal](https://shop.ajmalperfume.com/uae_en/) — Heritage UAE perfumery specializing in oud, attars, and modern scents *(US store: [Ajmal US](https://ajmalperfumeus.com/))*.
+- [Al Haramain](https://ahp.alharamainperfumes.com/) — Prominent UAE fragrance house known for oud and designer-inspired scents.
+- [The Spirit of Dubai](https://www.thespiritofdubai.com/) — Ultra-luxury niche perfumery by Nabeel Perfumes.
+- [Swiss Arabian](https://swissarabian.com/) — UAE fragrance house blending Arabian oud and Western perfumery.
+- [Rasasi](https://www.rasasi.com/) — Dubai-based family perfume house known for Hawas and La Yuqawam.
+- [Afnan](https://www.afnan.com/) — UAE fragrance house popular for affordable niche and designer-style scents.
+- [Khadlaj Perfumes](https://khadlaj-perfumes.com/) — UAE perfume house specializing in oriental oils and sprays.
+- [Yusuf Bhai](https://yusufbhaifragrances.com/) — Dubai custom perfumery famous for recreating scents on demand.
+- [Taif Al Emarat](https://us.taifalemarat.com/) — Luxury Emirati oud and niche fragrance brand.
+- [Areej Al Ameerat](https://www.areejalameerat.com/) — Middle Eastern perfume and bakhoor house.
+- [MHG Boutique](https://www.mhgboutique.com/) — Middle Eastern fragrances and luxury scents.
+
+### Fragrance Houses & Ingredient Suppliers (B2B)
+- [Givaudan](https://www.givaudan.com/) — World's largest Swiss flavor and fragrance manufacturer.
+- [dsm-firmenich](https://www.dsm-firmenich.com/en/home.html) — Major global creator of fine fragrances, flavors, and aroma ingredients.
+- [IFF](https://www.iff.com/) — International Flavors & Fragrances; global scent and ingredient supplier.
+- [Robertet](https://www.robertet.com/) — French fragrance house specializing in natural raw materials from Grasse.
+- [Green Flora](https://www.greenflora.in/) — Indian manufacturer of essential oils and fragrance ingredients.
+
+### Retailers, Decants & Research
+- [Fragrantica](https://www.fragrantica.com/) — Comprehensive fragrance encyclopedia, note breakdowns, and community reviews.
+- [Scent Split](https://www.scentsplit.com/) — Authentic niche and luxury fragrance decants and samples.
+- [FragranceNet](https://www.fragrancenet.com/) — Discount online retailer for designer and niche perfumes.
+- [FragranceX](https://www.fragrancex.com/) — Discounted authentic perfumes and colognes with global shipping.
+- [MaxAroma](https://www.maxaroma.com/) — Online retailer for niche, luxury, and designer fragrances.
+- [Intense Oud](https://www.intenseoud.com/) — US-based online retailer specializing in Middle Eastern and Arabian fragrances.
+- [Oriental Fragrance](https://www.oriental-fragrance.com/en/) — Online store for Middle Eastern and Arabian perfumes.
+- [MyPerfumeSelectUSA](https://www.myperfumesselectusa.com/) — US retailer for Arabian and designer fragrances.
+- [Perfume de France](https://perfumedefrance.com/) — Online fragrance retailer and boutique.
+- [The White Company](https://www.thewhitecompany.com/us/) — UK lifestyle brand known for home fragrances, candles, and diffusers.
+
+[↑ Back to Top](#one-nomad)
 
 
-**Fragrances Suppliers**
-- [robertet](https://www.robertet.com/)  
-- [givaudan](https://www.givaudan.com/)  
-- [dsm-firmenich](https://www.dsm-firmenich.com/en/home.html)  
-- [iff](https://www.iff.com/)  
-- [greenflora](https://www.greenflora.in/)  
+## Furniture and Home Decor
 
-**Other Sites**
-- [intenseoud](https://www.intenseoud.com/) - shop Arabian fragrances in the US  
-- [fragrantica](https://www.fragrantica.com/) - research  
-- [thewhitecompany](https://www.thewhitecompany.com/us/) - UK  
-- [oriental fragrance](https://www.oriental-fragrance.com/en/)  
-- [Ajmal US](https://ajmalperfumeus.com/)  
-- [MyPerfumeSelectUSA](https://www.myperfumesselectusa.com/)  
-- [perfumedefrance](https://perfumedefrance.com/)  
-- [scentsplit](https://www.scentsplit.com/)  
-- [fragrancenet](https://www.fragrancenet.com/)  
-- [fragrancex](https://www.fragrancex.com/)  
-- [maxaroma](https://www.maxaroma.com/)  
+### Furniture Retailers & Brands
+- [Wayfair](https://www.wayfair.com/) — Massive online marketplace for furniture, lighting, and home goods.
+- [Overstock](https://www.overstock.com/) — Discounted online furniture, rugs, and home decor retailer.
+- [RH (Restoration Hardware)](https://rh.com/) — Ultra-luxury modern and classic home furnishings.
+- [Pottery Barn](https://www.potterybarn.com/) — Classic American furniture, lighting, and home decor.
+- [Crate & Barrel](https://www.crateandbarrel.com/) — Contemporary furniture, kitchenware, and home accessories.
+- [West Elm](https://www.westelm.com/) — Mid-century modern furniture and contemporary home decor.
+- [Living Spaces](https://www.livingspaces.com/) — Furniture and home decor retailer with customizable seating.
+- [Cantoni](https://www.cantoni.com/) — Modern Italian luxury furniture and interior design.
+- [Sohomod](https://www.sohomod.com/) — Modern and contemporary online furniture store.
+- [Chita Living](https://chitaliving.com/) — Direct-to-consumer modern sofas, recliners, and dining furniture.
+- [Zenduce](https://www.zenduce.com/) — Modern home furniture and decor.
+- [Feather](https://www.livefeather.com/) — Flexible furniture rental subscription service.
 
+### Decor, Organization & Price Comparison
+- [Spoken.io](https://www.spoken.io/) — Price-comparison search engine that detects identical white-labeled furniture across retailers.
+- [The Container Store](https://www.containerstore.com/welcome.htm) — Storage, shelving, and custom closet organization systems.
+- [Safavieh](https://safavieh.com/) — Area rugs, lighting, and home furnishings.
+- [World Market](https://www.worldmarket.com/) — Globally inspired furniture, decor, rugs, and specialty foods.
+- [Kirkland's](https://www.kirklands.com/) — Affordable wall art, mirrors, seasonal decor, and accents.
+- [Etsy](https://www.etsy.com/) — Marketplace for handmade, vintage, and custom furniture and decor.
 
-## Furniture and Home Decor  
-- [Wayfair](https://www.wayfair.com/)  
-- [Overstock](https://www.overstock.com/)  
-- [Etsy](https://www.etsy.com/)  
-- [livefeather](https://www.livefeather.com/)  
-- [Spoken.io](https://www.spoken.io/)  
-- [containerstore](https://www.containerstore.com/welcome.htm)  
-- [potterybarn](https://www.potterybarn.com/)  
-- [rh](https://rh.com/)
-- [Sohomod](https://www.sohomod.com)
-- [Zenduce](https://www.zenduce.com)
-- [crateandbarrel](https://www.crateandbarrel.com/)  
-- [Chita Living](https://chitaliving.com/)  
-- [westelm](https://www.westelm.com/)  
-- [livingspaces](https://www.livingspaces.com/)  
-- [kirklands](https://www.kirklands.com/)  
-- [worldmarket](https://www.worldmarket.com/)  
-- [cantoni](https://www.cantoni.com/) - italian  
-- [safavieh](https://safavieh.com/) - rugs & home furnishing  
+[↑ Back to Top](#one-nomad)
 
 ## Futuristic Products
 
-**Mind**  
-- [Neuralink](https://neuralink.com/)  
-- [next-mind](https://www.next-mind.com/)  
+### Brain-Computer Interfaces
+- [Neuralink](https://neuralink.com/) — Implantable brain-computer interface (BCI) company founded by Elon Musk.
+- [NextMind](https://www.next-mind.com/) — Non-invasive visual brain-sensing wearable *(acquired by Snap; dev kit discontinued)*.
 
-**Tech**  
-- [ouraring](https://ouraring.com/)  
-- [owogame](https://owogame.com/)  
-- [Nimo Smart Glasses](https://www.nimoplanet.com/)
-- [RayNeo](https://www.rayneo.com/)    
-- [Actronika](https://www.actronika.com/)  
-- [magicleap](https://www.magicleap.com/)  
-- [lightyear.one](https://lightyear.one/)
-- [beta](https://beta.team/)
-- [Unitree G1 Humanoid Robot](https://www.unitree.com/mobile/g1) - Compact AI-powered humanoid robot ($13,500) with 23-43 joints, force-controlled hands, and reinforcement learning capabilities from Chinese robotics company Unitree
+### Wearables, Haptics, Robotics & Mobility
+- [Oura Ring](https://ouraring.com/) — Smart ring for sleep, readiness, heart rate, and health tracking.
+- [Magic Leap](https://www.magicleap.com/) — Enterprise augmented reality (AR) headsets and spatial computing.
+- [RayNeo](https://www.rayneo.com/) — Consumer AR smart glasses and wearable displays.
+- [Nimo Planet](https://www.nimoplanet.com/) — Smart glasses designed as a portable multi-screen spatial computer.
+- [OWO](https://owogame.com/) — Haptic gaming vest that simulates physical sensations in real time.
+- [Actronika](https://www.actronika.com/) — Vibrotactile haptic technology and wearable feedback hardware.
+- [Unitree G1](https://www.unitree.com/mobile/g1) — Compact AI-powered humanoid robot with 23–43 joints and reinforcement learning capabilities.
+- [BETA Technologies](https://beta.team/) — Electric vertical takeoff and landing (eVTOL) aircraft and charging infrastructure.
+- [Lightyear](https://lightyear.one/) — Solar electric vehicle technology and solar-integrated mobility.
 
-## Github
-- [Omnivoice Studio](https://github.com/debpalash/OmniVoice-Studio) - The open-source ElevenLabs alternative
-- [Trek](https://github.com/mauriceboe/TREK) - self-hosted, real-time collaborative travel planner
-- [Mobile Hacklab](https://github.com/techjarves/termux-hacklab) - Run Linux Desktop with GPU Acceleration on Android
-- [Floci](https://github.com/floci-io/floci) - free, open-source local AWS emulator for development, testing, and CI
-- [Understand Anything](https://github.com/Egonex-AI/Understand-Anything) - Turn any codebase, knowledge base, or docs into an interactive knowledge graph
-- [Dynacat](https://github.com/Panonim/dynacat)
-- [AI Engineering From Scratch](https://github.com/rohitg00/ai-engineering-from-scratch)
-- [AionUI](https://github.com/iOfficeAI/AionUi) - open-source, Cowork app with AI Agents
-- [Career Ops](https://github.com/santifer/career-ops)   
-- [Proxy List](https://github.com/Argh94/Proxy-List) - proxy and VPN addresses
-- [Portable AI USB](https://github.com/techjarves/Portable-AI-USB) - fully private, portable, uncensored AI assistant 
+[↑ Back to Top](#one-nomad)
+
+## GitHub
+
+- [OmniVoice Studio](https://github.com/debpalash/OmniVoice-Studio) — Open-source ElevenLabs alternative for voice synthesis.
+- [TREK](https://github.com/mauriceboe/TREK) — Self-hosted, real-time collaborative travel planner.
+- [Understand Anything](https://github.com/Egonex-AI/Understand-Anything) — Turns any codebase, knowledge base, or docs into an interactive knowledge graph.
+- [AionUI](https://github.com/iOfficeAI/AionUi) — Open-source collaborative desktop workspace with AI agents.
+- [Portable AI USB](https://github.com/techjarves/Portable-AI-USB) — Fully private, portable, uncensored local AI assistant on a USB drive.
+- [AI Engineering From Scratch](https://github.com/rohitg00/ai-engineering-from-scratch) — Open-source roadmap and hands-on learning repo for AI engineering.
+- [Career Ops](https://github.com/santifer/career-ops) — Open-source toolkit for managing job applications and career workflows.
+- [Dynacat](https://github.com/Panonim/dynacat) — Open-source project on GitHub.
+- [Proxy List](https://github.com/Argh94/Proxy-List) — Community-updated list of free proxy and VPN addresses.
+
+[↑ Back to Top](#one-nomad)
 
 ## Glasses
 
-**Eyeglasses**  
-- [kits](https://www.kits.com/)  
-- [lenskart.us](https://www.lenskart.us/)  
-- [warbyparker](https://www.warbyparker.com/)  
-- [eyebuydirect](https://www.eyebuydirect.com/)  
-- [lookoptic](https://www.lookoptic.com/)  
-- [zennioptical](https://www.zennioptical.com/)  
-- [glassesusa](https://www.glassesusa.com/)
-- [goggles4u](https://www.goggles4u.com/g4u/) 
-- [eyebobs](https://www.eyebobs.com/)
-- [Ra Optics — Blue Light Blocking Glasses](https://raoptics.com/?srsltid=AfmBOorDTWrgH78doNQMY3cSR1f-VYh8B932Q7p3mP7s3-KOVw1fPO10)               
+### Eyeglasses
+- [Warby Parker](https://www.warbyparker.com/) — Direct-to-consumer prescription glasses, contacts, and home try-on.
+- [Zenni Optical](https://www.zennioptical.com/) — Ultra-affordable online prescription eyeglasses and lenses.
+- [EyeBuyDirect](https://www.eyebuydirect.com/) — Budget-friendly online prescription glasses and blue-light lenses.
+- [KITS](https://www.kits.com/) — Fast-shipping online prescription glasses and contact lenses.
+- [GlassesUSA](https://www.glassesusa.com/) — Large online retailer for designer and house-brand prescription eyewear.
+- [Lenskart](https://www.lenskart.us/) — Direct-to-consumer prescription eyewear and frames.
+- [Goggles4U](https://www.goggles4u.com/g4u/) — Discount online prescription glasses.
+- [LOOK OPTIC](https://www.lookoptic.com/) — Stylish reading glasses and blue-light blockers.
+- [eyebobs](https://www.eyebobs.com/) — Bold, distinctive reading and prescription eyewear.
+- [Ra Optics](https://raoptics.com/) — Circadian-focused blue-light blocking glasses for day and night use.
 
+### Sunglasses
+- [Ray-Ban](https://www.ray-ban.com/usa) — Iconic sunglasses brand known for Wayfarer, Aviator, and Meta smart glasses.
+- [Oakley](https://www.oakley.com/en-us) — High-performance sports sunglasses and Prizm lens eyewear.
+- [Persol](https://www.persol.com/usa) — Heritage Italian handcrafted sunglasses.
+- [Costa Del Mar](https://www.costadelmar.com/en-us) — Polarized performance sunglasses built for fishing and water sports.
+- [Smith Optics](https://www.smithoptics.com/en-us/collections/sunglasses) — Outdoor and snow-sport sunglasses with ChromaPop lenses.
+- [RAEN](https://raen.com/) — Handmade California-designed acetate sunglasses.
+- [Christopher Cloos](https://christopher-cloos.com/) — Minimalist Scandinavian-inspired sunglasses and eyewear.
+- [DIFF Eyewear](https://www.diffeyewear.com/) — Affordable designer-style sunglasses with a charitable mission.
+- [Westward Leaning](https://westwardleaning.com/) — Modern luxury sunglasses designed in San Francisco.
+- [Foster Grant](https://www.fostergrant.com/) — Classic budget-friendly sunglasses and reading glasses.
+- [Sunglass Hut](https://www.sunglasshut.com/) — Major global retailer of designer and sports sunglasses.
+- [Solstice Sunglasses](https://solsticesunglasses.com/) — Online retailer for luxury and designer sunglasses.
 
-**Sunglasses**  
-- [Ray-Ban](https://www.ray-ban.com/usa)  
-- [Oakley](https://www.oakley.com/en-us)  
-- [sunglasshut](https://www.sunglasshut.com/)
-- [smithoptics](https://www.smithoptics.com/en-us/collections/sunglasses) 
-- [diffeyewear](https://www.diffeyewear.com/)  
-- [raen](https://raen.com/)  
-- [persol](https://www.persol.com/usa)  
-- [costadelmar](https://www.costadelmar.com/en-us)  
-- [westwardleaning](https://westwardleaning.com/)  
-- [solsticesunglasses](https://solsticesunglasses.com/)  
-- [fostergrant](https://www.fostergrant.com/)  
-- [christopher-cloos](https://christopher-cloos.com/)
+[↑ Back to Top](#one-nomad)
 
 ## Grocery
 
