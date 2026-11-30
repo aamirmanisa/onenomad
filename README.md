@@ -1,5 +1,5 @@
 # One Nomad
-One Nomad is a comprehensive digital wiki that serves as a dynamic platform offering extensive information about the world through a single, richly detailed online resource.
+One Nomad is a curated directory of the internet's best websites, tools, apps, and brands—organized into 88 categories spanning AI, software, finance, travel, tech, and everyday life.
 
 ❓[Suggestions and Feedback](https://docs.google.com/forms/d/e/1FAIpQLSftS-21R9QOYEZi1phnTvqxf0--9lWGTgvYrYh7hjnqTY7PNQ/viewform?usp=preview) 
 
