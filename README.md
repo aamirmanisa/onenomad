@@ -183,14 +183,14 @@ One Nomad is a comprehensive digital wiki that serves as a dynamic platform offe
 ### AI Coding, Agents & App Builders
 - [Lovable](https://lovable.dev/) — AI-powered full-stack web app builder from natural language prompts.
 - [Base44](https://base44.com/) — Build full-stack apps quickly with AI.
-- [Emergent](YOUR_EXISTING_URL) — Agentic AI platform for building and deploying apps.
+- [Emergent](https://app.emergent.sh/) — Agentic AI platform for building and deploying apps.
 - [Same](https://same.new/) — AI tool for cloning and generating web UIs.
 - [FlutterFlow](https://flutterflow.io/) — Visual low-code builder for cross-platform Flutter apps.
-- [Google ADK](YOUR_EXISTING_URL) — Google's Agent Development Kit for building, evaluating, and deploying AI agents.
+- [Google ADK](https://adk.dev/) — Google's Agent Development Kit for building, evaluating, and deploying AI agents.
 - [LangChain](https://www.langchain.com/) — Framework for developing applications powered by large language models.
-- [DevSpace](YOUR_EXISTING_URL) — Self-hosted MCP server that lets ChatGPT or Claude read, edit, and run code in local project files.
-- [GStack](YOUR_EXISTING_URL) — Garry Tan's open-source Claude Code skill pack with 10 specialist roles as slash commands.
-- [Compound Engineering Plugin](YOUR_EXISTING_URL) — AI engineering workflow plugin for Every.
+- [DevSpace](https://www.devspace.sh/) — Self-hosted MCP server that lets ChatGPT or Claude read, edit, and run code in local project files.
+- [GStack](https://github.com/garrytan/gstack) — Garry Tan's open-source Claude Code skill pack with 10 specialist roles as slash commands.
+- [Compound Engineering Plugin](https://github.com/everyinc/compound-engineering-plugin) — AI engineering workflow plugin for Every.
 
 ### IDEs, Editors & Terminals
 - [Windsurf](https://windsurf.com/) — AI-powered code editor and SWE-1 software engineering models *(formerly Codeium)*.
@@ -201,11 +201,11 @@ One Nomad is a comprehensive digital wiki that serves as a dynamic platform offe
 
 ### Frontend, UI & Design-to-Code
 - [shadcn/ui](https://ui.shadcn.com/) — Accessible, copy-and-paste React component library built with Tailwind CSS.
-- [MapCN](YOUR_EXISTING_URL) — Interactive map components for React and Next.js.
+- [MapCN](https://www.mapcn.dev/) — Interactive map components for React and Next.js.
 - [tldraw](https://tldraw.dev/) — Open-source SDK for building infinite canvas and whiteboard experiences in React.
 - [Builder.io](https://www.builder.io/) — Visual headless CMS and AI design-to-code platform.
-- [Pencil](YOUR_EXISTING_URL) — Design-to-code tool for developers.
-- [Lumos Framework](YOUR_EXISTING_URL) — CSS and layout framework for Webflow development.
+- [Pencil](https://openpencil.dev/) — Design-to-code tool for developers.
+- [Lumos Framework](https://lumosframework.com/) — CSS and layout framework for Astro development.
 - [Remotion](https://www.remotion.dev/) — Open-source framework for creating videos programmatically using React.
 - [UserWay](https://userway.org/) — Web accessibility widget and compliance platform.
 
@@ -218,7 +218,7 @@ One Nomad is a comprehensive digital wiki that serves as a dynamic platform offe
 - [Resend](https://resend.com/) — Developer-focused transactional email API.
 - [Magic.link](https://magic.link/) — Passwordless authentication platform using email magic links and WebAuthn.
 - [MuleSoft](https://www.mulesoft.com/) — Enterprise API management and system integration platform.
-- [Floci](YOUR_EXISTING_URL) — Free, open-source local cloud emulator for AWS, GCP, Azure, and OCI.
+- [Floci](https://floci.io/) — Free, open-source local cloud emulator for AWS, GCP, Azure, and OCI.
 - [Linux Containers](https://linuxcontainers.org/) — Home of LXC, Incus, and Linux container runtime tools and templates.
 
 ### Scraping, Security & Developer Utilities
@@ -226,7 +226,7 @@ One Nomad is a comprehensive digital wiki that serves as a dynamic platform offe
 - [Scrapy](https://scrapy.org/) — Open-source web scraping and crawling framework for Python.
 - [Scorecard.dev](https://scorecard.dev/) — OpenSSF automated security health checks for open-source projects.
 - [Star History](https://star-history.com/) — View and compare GitHub star history graphs for open-source repos.
-- [Toolbrew](YOUR_EXISTING_URL) — Developer tool manager and command reference.
+- [Toolbrew](https://toolbrew.co/) — Developer tool manager and command reference.
 - [Hackertab](https://hackertab.dev/) — Customizable developer news aggregator.
 - [Stack Overflow](https://stackoverflow.com/) — Q&A community for software developers.
 
