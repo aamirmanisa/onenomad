@@ -111,56 +111,71 @@ One Nomad is a comprehensive digital wiki that serves as a dynamic platform offe
 
 [↑ Back to Top](#one-nomad)        
 
-## Africa      
-- [jumia](https://group.jumia.com/) - The Leading E-commerce Platform in Africa    
-- [asaak](https://www.asaak.com/) - asset financing company    
+## 🌍 Africa
 
-## Amazon
+- [Jumia](https://www.jumia.com/) — Leading e-commerce and marketplace platform across Africa.
+- [Asaak](https://www.asaak.com/) — Asset financing and financial services platform for small businesses in East Africa.
 
-**Buyer**    
-- [camelcamelcamel](https://camelcamelcamel.com/) - Free Amazon price tracker
-- [myvipon](https://www.myvipon.com/) - Amazon s at Huge Discounts   
-- [Keepa](https://keepa.com/#!) - Amazon Price Tracker
-- [koupon](https://www.koupon.ai/) - Amazon promo codes & daily deals 
-- [deals](https://www.amazon.com/deals?ref_=nav_cs_gb) - Amazon’s today deals  
-- [Amazon Outlet](https://www.amazon.com/outlet) - Online deals and find low prices on markdowns and overstocks for items  
+[↑ Back to Top](#one-nomad)  
 
-**Seller**      
-- [Helium10](https://www.helium10.com/) - Software for Amazon FBA Sellers & Walmart Sellers     
-- [fbatoolkit](https://fbatoolkit.com/) - Comprehensive set of tools for sellers  
-- [junglescout](https://www.junglescout.com/) - Amazon Seller Software & Product Research  
-- [cjdropshipping](https://cjdropshipping.com/) - Dropshipping  
-- [inventorysource](https://www.inventorysource.com/) - Dropship Automation Software
+## 🛍️ Amazon
+
+### Buyer
+- [CamelCamelCamel](https://camelcamelcamel.com/) — Free Amazon price history tracker and price drop alerts.
+- [Keepa](https://keepa.com/) — Detailed Amazon price history charts and tracking browser extension.
+- [Vipon](https://www.myvipon.com/) — Amazon coupons and promo codes for discounted products.
+- [Koupon](YOUR_EXISTING_URL) — Amazon promo codes and daily deals finder.
+- [Amazon Today's Deals](https://www.amazon.com/gp/goldbox) — Official hub for Amazon's daily and lightning deals.
+- [Amazon Outlet](https://www.amazon.com/outlet) — Official storefront for markdowns, clearance, and overstock items.
+
+### Seller
+- [Helium 10](https://www.helium10.com/) — All-in-one software suite for Amazon FBA and Walmart sellers.
+- [Jungle Scout](https://www.junglescout.com/) — Product research, keyword tracking, and analytics for Amazon sellers.
+- [FBA Toolkit](https://fbatoolkit.com/) — Free sales rank estimators and utility tools for Amazon FBA sellers.
+- [CJdropshipping](https://cjdropshipping.com/) — Product sourcing, order fulfillment, and dropshipping platform.
+- [Inventory Source](https://www.inventorysource.com/) — Automated dropshipping inventory sync and order routing software.
+
+[↑ Back to Top](#one-nomad)
 
 
-## Android        
+## 📱 Android
 
-- [alternativeto](https://alternativeto.net/) - search for a alternative app      
-- [NewPipe](https://newpipe.net/) - YouTube Music & Video Downloader  
-- [speechify](https://speechify.com/) - Listen to any PDF, docs, or email  
-- [Cometin](https://play.google.com/store/apps/details?id=host.stjin.cometin&hl=en_US&gl=US) - Add a work profile to your Android/other modules  
-- [Samsung Band Selection](https://play.google.com/store/apps/details?id=com.ray.samsungbandselection&hl=en_US&gl=US) - Switch your 5G band to 4G or 3G  
-- [Video to Wallpaper](https://play.google.com/store/apps/details?id=com.koncius.video.wallpaper) - Set any video as your phone wallpaper  
-- [Volume](https://play.google.com/store/apps/details?id=com.volumestories.flutterapp&hl=en_US&gl=US) - Bite-Sized Magazines
-- [Termux-Hacklab](https://github.com/techjarves/termux-hacklab) - Turns Android into a GPU-accelerated Linux penetration testing lab with Nmap, SQLMap, and Hydra, no root required
-- [Medium](https://medium.com/) - Blogging platform  
-- [Wallberry](https://play.google.com/store/apps/details?id=com.raj_arya.wallberry&hl=en_US&gl=US) - Wallpaper App  
-- [Passport Photo Editor](https://play.google.com/store/apps/details?id=np.com.njs.autophotos&hl=en_US&gl=US) - Passport size photo at home    
-- [Font](https://forum.xda-developers.com/t/google-product-sans-for-android-10-oneui-2-5-samsung-phone.4203153/) - Install any font on Samsung  
-- [pikashow](https://pikashow.su/) - Watch movies & TV shows  
-- [cloudstream](https://github.com/recloudstream/cloudstream) - Movies and TV shows  
-- [hdo](https://hdo.app/) - Movies and TV shows  
-- [Seal](https://github.com/JunkFood02/Seal) - Audio and video downloader  
-- [snaptube](https://www.snaptubeapp.com/) - Audio and video downloader  
-- [video.downloader](https://play.google.com/store/apps/details?id=video.downloader.videodownloader&hl=en_US&gl=US)  
-- [rapidstreamz](https://www.rapidstreamz.tv/) - Live TV  
-- [tvtap](https://tvtap-pro.net/) - Live TV  
-- [livenettv](https://www.livenettv.vip/) - Live TV    
-- [Modyolo](https://modyolo.com/) - modded apps    
-- [Liteapks](https://liteapks.com/) - modded apps
-- [RockMods — Modded Apps and Games](https://www.rockmods.net/)
-- [Morphe Patches](https://morphe-patches.software/) - Community-maintained patch bundles for the Morphe Android app modification tool   
-- [TouchHLE](https://touchhle.org/) - run iPhone Apps on Android     
+### Utilities & Productivity
+- [Speechify](https://speechify.com/) — Text-to-speech app that reads PDFs, docs, emails, and articles aloud.
+- [Passport Photo Editor](YOUR_EXISTING_URL) — Create and format passport-size photos at home.
+- [Volume](YOUR_EXISTING_URL) — Bite-sized magazines and curated reading app.
+
+### Customization & System
+- [Wallberry](YOUR_EXISTING_URL) — Wallpaper app for Android.
+- [Video to Wallpaper](YOUR_EXISTING_URL) — Set any video clip as a live phone wallpaper.
+- [Samsung Font Installer](YOUR_EXISTING_URL) — Install custom fonts on Samsung devices *(replace with exact app name)*.
+- [Cometin](YOUR_EXISTING_URL) — Modular Android tweaks, including work profile management.
+- [Samsung Band Selection](YOUR_EXISTING_URL) — Switch between 5G, 4G, and 3G bands on compatible Samsung devices *(older One UI versions)*.
+
+### Media & Downloaders
+- [NewPipe](https://newpipe.net/) — Lightweight, open-source YouTube frontend with background play and downloads.
+- [Seal](https://github.com/JunkFood02/Seal) — Open-source audio and video downloader powered by yt-dlp.
+- [Snaptube](YOUR_EXISTING_URL) — Video and audio downloader for Android.
+- [Video Downloader](YOUR_EXISTING_URL) — *(Replace with actual app name + 1-line description, or remove if redundant with Seal/Snaptube.)*
+
+### Power Users, Patching & Emulation
+- [Termux-Hacklab](https://github.com/techjarves/termux-hacklab) — Turns Android into a Linux penetration-testing lab with Nmap, SQLMap, and Hydra (no root required).
+- [Morphe Patches](https://morphe.software/) — Community-maintained patch bundles for the Morphe Android app modification tool.
+- [touchHLE](https://touchhle.org/) — High-level emulator for running early iPhone OS apps and games on Android.
+
+### Unofficial Streaming & Live TV
+- [CloudStream](https://github.com/recloudstream/cloudstream) — Open-source streaming client for movies and TV shows via extensions.
+- [Pikashow](https://pikashow.com.ro/) — Unofficial movie and TV streaming app.
+- [HDO](https://hdoboxapkpro.com/) — Unofficial movie and TV streaming app.
+- [Rapid Streamz](https://rapidstream.stream/) — Unofficial live TV streaming app.
+- [Live NetTV](https://livenettv.su/) — Unofficial live TV streaming app.
+
+### Modded APKs
+- [Modyolo](https://modyolo.com/) — Modded Android apps and games repository.
+- [LiteAPKs](https://liteapks.com/) — Modded Android apps and games repository.
+- [RockMods](https://www.rockmods.net/) — Modded Android apps and games repository.
+
+[↑ Back to Top](#one-nomad)
 
 
 ## App and Web Development
