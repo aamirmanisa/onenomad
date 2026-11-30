@@ -518,170 +518,196 @@ One Nomad is a comprehensive digital wiki that serves as a dynamic platform offe
 [↑ Back to Top](#one-nomad)
 
 
-## Auctions    
+## Auctions
 
-- [ha](https://www.ha.com/) - Auction house  
-- [Copart](https://www.copart.com/) - Cars and other vehicles  
-- [IAAI](https://www.iaai.com/) - Cars and other vehicles  
-- [liveauctioneers](https://www.liveauctioneers.com/) - One-of-a-kind art, antiques & luxury goods   
-- [sothebys](https://www.sothebys.com/en/) - world’s premier destination for art and luxury   
-- [rmsothebys](https://rmsothebys.com) - luxury cars for auction
-- [nellisauction](https://www.nellisauction.com/) - overstock auction
-- [HiBid — Live and Online Auctions in Texas](https://texas-s.hibid.com/)
+### Art, Antiques & Collectibles
+- [Heritage Auctions](https://www.ha.com/) — Major auction house for collectibles, coins, comics, fine art, and memorabilia.
+- [Sotheby's](https://www.sothebys.com/en/) — Premier global auction house for fine art, jewelry, and luxury goods.
+- [LiveAuctioneers](https://www.liveauctioneers.com/) — Online marketplace connecting bidders to art, antiques, and estate auctions worldwide.
+
+### Vehicles
+- [RM Sotheby's](https://rmsothebys.com/) — Global auction house specializing in rare, classic, and luxury collector cars.
+- [Copart](https://www.copart.com/) — Online vehicle auction platform for salvage, used, and clean-title cars.
+- [IAAI](https://www.iaai.com/) — Insurance Auto Auctions marketplace for total-loss, damaged, and used vehicles.
+
+### General & Overstock
+- [Nellis Auction](https://www.nellisauction.com/) — Online liquidation auction for retail overstock and returned merchandise.
+- [HiBid (Texas)](https://texas-s.hibid.com/) — Live and online local auction aggregator for Texas estates, equipment, and goods.
+
+[↑ Back to Top](#one-nomad)
 
 
-## Audio and Music          
+## Audio and Music
 
-- [acestudio](https://acestudio.ai/)
-- [Ghost Downloader 3](https://github.com/XiaoYouChR/Ghost-Downloader-3) - Open-source cross-platform multithreaded downloader supporting HTTP, BitTorrent, FTP, M3U8, and MPEG-DASH, with YouTube and Bilibili parsers       
+### Audio Production, Editing & AI
+- [FL Studio (Image-Line)](https://www.image-line.com/) — Full-featured digital audio workstation (DAW) for music production.
+- [Audacity](https://www.audacityteam.org/) — Free, open-source multi-track audio recorder and editor.
+- [ACE Studio](https://acestudio.ai/) — AI singing voice synthesizer and vocal production tool.
+- [Vocal Remover](https://vocalremover.org/) — Browser-based AI tool for vocal isolation, stem splitting, and audio editing.
 
-**Download Audio**
-- [lucida](https://lucida.to/)
-- [squid](https://squid.wtf/)
-- [yams](https://yams.tf/)
-- [yt](https://ytiz.xyz/)
-- [flvto](https://flvto.click/)
-- [ytmp3.cc](https://ytmp3.ai/) - YouTube to MP3 downloader 
-- [tunemymusic](https://www.tunemymusic.com/?mode=youtubemusic) - Transfer your music playlist from one platform to another
-- [ytDownloader](https://github.com/aandrew-me/ytDownloader) - Open-source cross-platform GUI video and audio downloader
-- [soundiiz](https://soundiiz.com/) - Transfer your music playlist from one platform to another
-- [wemor](https://wemor.vercel.app/) - Transfer your Spotify playlists to YouTube Music seamlessly
-- [epidemicsound](https://www.epidemicsound.com/) - Bring your story to life with music and sounds  
-- [Artlist](https://artlist.io/) - Royalty-free music and SFX for your videos  
-- [poolside](https://poolsuite.net/) - Relaxing music playlist  
-- [NewPipe](https://newpipe.net/) - Android
-- [ytiz](https://ytiz.xyz/) - mp3 converter
-- [doubledouble](https://doubledouble.top/) - Download music directly from Amazon Music, Soundcloud, Qobuz, Deezer and Tidal for free
-- [y2mate.is](https://y2mate.is/) - YouTube to MP4 downloader
-- [yt-dlp](https://github.com/yt-dlp) 
-- [vocalremover](https://vocalremover.org/) - Vocal Remover and Isolation  
-- [soundguys](https://www.soundguys.com/) - Voice for the world of consumer audio users  
-- [radio.garden](http://radio.garden/?r=1) - Listen to the world’s radios  
-- [image-line](https://www.image-line.com/) - FL Studio  
-- [audacity](https://www.audacityteam.org/) - Audio editor  
-- [cobalt.tools](https://cobalt.tools/) - Download music & video from any site
-- [Cobalt — Media Download Tool](https://cobalt.tools/)
-- [Artlist — Generative AI Tools for Creators](https://artlist.io/)
-- [yt-dlp — Video Downloader Installation Guide](https://github.com/yt-dlp/yt-dlp/wiki/Installation#with-pip)
+### Royalty-Free Music & SFX
+- [Epidemic Sound](https://www.epidemicsound.com/) — Subscription library of royalty-free music and sound effects for creators.
+- [Artlist](https://artlist.io/) — Royalty-free music, SFX, stock footage, and AI creative tools for video creators.
+
+### Listening, Radio & Reviews
+- [Radio Garden](http://radio.garden/?r=1) — Interactive 3D globe for streaming live radio stations worldwide.
+- [Poolsuite](https://poolsuite.net/) — Retro-styled internet radio and curated summer playlists.
+- [SoundGuys](https://www.soundguys.com/) — Independent headphone, earbud, and consumer audio reviews and testing.
+
+### Playlist Transfer
+- [TuneMyMusic](https://www.tunemymusic.com/?mode=youtubemusic) — Transfer playlists between Spotify, YouTube Music, Apple Music, and more.
+- [Soundiiz](https://soundiiz.com/) — Sync, convert, and manage music playlists across streaming platforms.
+- [Wemor](https://wemor.vercel.app/) — Simple tool to transfer Spotify playlists to YouTube Music.
+
+### Downloaders & Converters
+- [yt-dlp](https://github.com/yt-dlp/yt-dlp) — Feature-rich open-source command-line audio and video downloader.
+- [ytDownloader](https://github.com/aandrew-me/ytDownloader) — Open-source cross-platform GUI audio and video downloader.
+- [Cobalt](https://cobalt.tools/) — Clean, ad-free web tool to download audio and video from major platforms.
+- [Ghost Downloader 3](https://github.com/XiaoYouChR/Ghost-Downloader-3) — Open-source multithreaded downloader supporting HTTP, BitTorrent, FTP, M3U8, YouTube, and Bilibili.
+- [Lucida](https://lucida.to/) — Lossless music downloader supporting major streaming services.
+- [DoubleDouble](https://doubledouble.top/) — Download tracks from Amazon Music, SoundCloud, Qobuz, Deezer, and Tidal.
+- [Squid](https://squid.wtf/) — Music download and streaming utility.
+- [YAMS](https://yams.tf/) — Music download utility.
+- [ytiz](https://ytiz.xyz/) — YouTube to MP3 audio converter.
+- [YTMP3](https://ytmp3.ai/) — Browser-based YouTube to MP3 downloader.
+- [FLVTO](https://flvto.click/) — Online YouTube to MP3 converter.
+- [Y2Mate](https://y2mate.is/) — Online YouTube to MP4 and MP3 downloader.
+
+[↑ Back to Top](#one-nomad)
   
 
-## Aviation and Vessel Tracker  
+## Aviation and Vessel Tracker
 
-**Flight Tracker**  
-- [adsbexchange](https://globe.adsbexchange.com/)  
-- [flightaware](https://www.flightaware.com/)  
-- [flightradar24](https://www.flightradar24.com/51.47,0.46/6)  
-- [Flighty](https://flighty.com/) - Live Flight Tracker  
-- [Vessel Finder](https://www.vesselfinder.com/) - ship & container tracking      
+### Flight Tracking
+- [ADS-B Exchange](https://globe.adsbexchange.com/) — Unfiltered, community-fed global live flight tracker.
+- [Flightradar24](https://www.flightradar24.com/) — Real-time global commercial and private flight tracking map.
+- [FlightAware](https://www.flightaware.com/) — Live flight status, airport delays, and aviation tracking platform.
+- [Flighty](https://flighty.com/) — Real-time flight tracker and delay prediction app for travelers.
 
-**Database**      
-- [Airline Pilot Central](https://www.airlinepilotcentral.com/) - airline database to see who's hiring, pay comparisons and more     
+### Vessel Tracking
+- [VesselFinder](https://www.vesselfinder.com/) — Real-time AIS ship, vessel, and container tracking worldwide.
 
-## Bath and Beauty  
+### Aviation Databases
+- [Airline Pilot Central](https://www.airlinepilotcentral.com/) — Airline career database with hiring status, pay scales, and fleet comparisons.
 
-- [harrys](http://www.harrys.com/)  
-- [dollarshaveclub](http://www.dollarshaveclub.com/)  
-- [burtsbees](http://www.burtsbees.com/)  
-- [sheamoisture](http://www.sheamoisture.com/)  
-- [villagenaturalstherapy](http://www.villagenaturalstherapy.com/)  
-- [native](https://www.nativecos.com/)  
-- [hello](https://www.hello-products.com/)
-- [Ortahaus](https://ortahaus.com/) - Men's hair products and grooming kits (styling powder, clay, curl cream) from a Houston, Texas barbershop brand     
-- [myro](https://www.mymyro.com/)  
-- [flamingo](https://www.shopflamingo.com/en/us)  
-- [rawsugarliving](https://rawsugarliving.com/)  
-- [method](https://methodproducts.com/)
-- [houseofsoap](https://houseofsoap.com/) - Lebanon
-- [Wholesale Goat Milk Soap Loaves](https://thesoapguy.com/wholesale-soap-loaves/goat-milk-soap-loaves)
-- [SALUX Nylon Japanese Beauty Skin Bath Wash Cloth](https://www.amazon.com/SALUX-Nylon-Japanese-Beauty-Cloth/dp/B000CSDDDG) - Award-winning exfoliating washcloth from Japan
-- [Panasonic Nanoe Salon Hair Dryer (EH-ANA6HN)](https://www.amazon.com/Panasonic-Quick-Dry-Oscillating-Attachment-EH-ANA6HN/dp/B0CCGHXNGX?ref_=ast_sto_dp&th=1) - 1875W hair dryer with nanoe moisture-infusing technology and oscillating quick-dry nozzle                      
+[↑ Back to Top](#one-nomad)  
 
+## Bath and Beauty
 
+### Shaving & Grooming
+- [Harry's](https://www.harrys.com/) — Direct-to-consumer men's razors, shaving, and grooming products.
+- [Dollar Shave Club](https://www.dollarshaveclub.com/) — Subscription and retail razors and men's grooming essentials.
+- [Flamingo](https://www.shopflamingo.com/en/us) — Women's razors, waxing kits, and body care by Harry's.
+- [Ortahaus](https://ortahaus.com/) — Men's hair products and grooming kits (styling powder, clay, curl cream) from a Houston, Texas barbershop brand.
 
-## Bed  
+### Bath, Body & Oral Care
+- [Burt's Bees](https://www.burtsbees.com/) — Natural personal care, lip balms, and skincare products.
+- [SheaMoisture](https://www.sheamoisture.com/) — Natural hair care and bath products formulated with shea butter.
+- [Native](https://www.nativecos.com/) — Aluminum-free deodorants, body washes, and clean personal care.
+- [Myro](https://www.mymyro.com/) — Refillable, plant-based deodorant cases and pods.
+- [hello](https://www.hello-products.com/) — Naturally friendly toothpastes, mouthwashes, and oral care.
+- [Raw Sugar Living](https://rawsugarliving.com/) — Cold-pressed, plant-derived body washes, scrubs, and hair care.
+- [Method](https://methodproducts.com/) — Eco-friendly hand soaps, body washes, and household cleaners.
+- [Village Naturals Therapy](https://www.villagenaturalstherapy.com/) — Mineral bath soaks, Epsom salts, and muscle relief body care.
+- [House of Soap](https://houseofsoap.com/) — Traditional handmade artisan soaps from Lebanon.
+- [The Soap Guy](https://thesoapguy.com/wholesale-soap-loaves/goat-milk-soap-loaves) — Wholesale handmade goat milk soap loaves and bulk bath products.
 
-**Mattresses**     
-- [purple](https://purple.com/)  
-- [avocadogreenmattress](https://www.avocadogreenmattress.com/)  
-- [tuftandneedle](https://www.tuftandneedle.com/)  
-- [casper](https://casper.com/)  
-- [helixsleep](https://helixsleep.com/)  
-- [nectar](https://www.nectarsleep.com/)  
-- [saatva](https://www.saatva.com/)  
-- [allswellhome](https://allswellhome.com/)  
-- [zinus](https://www.zinus.com/)  
-- [tempurpedic](https://www.tempurpedic.com/)  
-- [stearnsandfoster](https://www.stearnsandfoster.com/)  
-- [cocoonbysealy](https://www.cocoonbysealy.com/)  
-- [nestbedding](https://www.nestbedding.com/)  
-- [leesa](https://www.leesa.com/)  
-- [lumasleep](https://lumasleep.com/)  
-- [dreamcloud](https://www.dreamcloudsleep.com/)  
+### Tools & Accessories
+- [SALUX Nylon Japanese Bath Wash Cloth](https://www.amazon.com/SALUX-Nylon-Japanese-Beauty-Cloth/dp/B000CSDDDG) — Award-winning exfoliating nylon washcloth from Japan.
+- [Panasonic Nanoe Salon Hair Dryer (EH-ANA6HN)](https://www.amazon.com/Panasonic-Quick-Dry-Oscillating-Attachment-EH-ANA6HN/dp/B0CCGHXNGX) — 1875W hair dryer with nanoe moisture-infusing technology and oscillating quick-dry nozzle.
 
-**Bedsheets**  
-- [brooklinen](https://www.brooklinen.com/)  
-- [mellanni](https://mellanni.com/)  
-- [southshorefinelinens](https://southshorefinelinens.com/)  
-- [scandiahome](https://www.scandiahome.com/)  
-- [rh](https://rh.com/)  
-- [ethanallen](https://www.ethanallen.com/)  
-- [California Design Den](https://www.californiadesignden.com/)  
-- [Dusk](https://us.dusk.com/)
-- [Riley Home](https://rileyhome.com/) - Luxury bed sheets and bath linens from Portuguese textile mills     
-
-**Resources**  
-- [sleeplikethedead](https://www.sleeplikethedead.com/)  
+[↑ Back to Top](#one-nomad)        
 
 
 
-## Bioscience  
-- [colossal](https://colossal.com/) - Solving the Colossal Problem of Extinction  
+## Bed
+
+### Mattresses
+- [Purple](https://purple.com/) — GelFlex Grid mattresses known for cooling and pressure relief.
+- [Avocado Green Mattress](https://www.avocadogreenmattress.com/) — Certified organic latex and wool mattresses.
+- [Saatva](https://www.saatva.com/) — Luxury innerspring and hybrid mattresses with white-glove delivery.
+- [Tempur-Pedic](https://www.tempurpedic.com/) — Premium pressure-relieving memory foam mattresses.
+- [Stearns & Foster](https://www.stearnsandfoster.com/) — Handcrafted luxury innerspring and hybrid mattresses.
+- [Helix Sleep](https://helixsleep.com/) — Personalized hybrid mattresses matched by sleep quiz.
+- [Casper](https://casper.com/) — All-foam and hybrid bed-in-a-box mattresses.
+- [Tuft & Needle](https://www.tuftandneedle.com/) — Adaptive foam mattresses designed for value and cooling.
+- [Leesa](https://www.leesa.com/) — Memory foam and hybrid mattresses with a social-impact mission.
+- [Nectar](https://www.nectarsleep.com/) — Budget-friendly memory foam mattresses with a 365-night trial.
+- [DreamCloud](https://www.dreamcloudsleep.com/) — Luxury hybrid mattresses at a mid-range price point.
+- [Nest Bedding](https://www.nestbedding.com/) — Customizable foam, hybrid, and organic mattresses with replaceable comfort layers.
+- [Luma Sleep](https://lumasleep.com/) — Modular latex hybrid mattresses with interchangeable toppers.
+- [Cocoon by Sealy](https://www.cocoonbysealy.com/) — Cooling memory foam and hybrid bed-in-a-box mattresses by Sealy.
+- [Allswell](https://allswellhome.com/) — Budget-friendly hybrid mattresses and bedding.
+- [Zinus](https://www.zinus.com/) — Affordable memory foam mattresses and bed frames.
+
+### Bedsheets & Linens
+- [Brooklinen](https://www.brooklinen.com/) — Direct-to-consumer percale, sateen, and linen bedding.
+- [Riley Home](https://rileyhome.com/) — Luxury bed sheets and bath linens from Portuguese textile mills.
+- [Scandia Home](https://www.scandiahome.com/) — Ultra-luxury European down comforters and fine linens.
+- [RH (Restoration Hardware)](https://rh.com/) — High-end designer bedding, linens, and bedroom furnishings.
+- [Ethan Allen](https://www.ethanallen.com/) — Classic luxury home furnishings and bedding.
+- [Dusk](https://us.dusk.com/) — Affordable luxury cotton and linen bedding.
+- [California Design Den](https://www.californiadesignden.com/) — High-thread-count 100% cotton sheets at value prices.
+- [Mellanni](https://mellanni.com/) — Bestselling budget microfiber and cotton bedding.
+- [Southshore Fine Linens](https://southshorefinelinens.com/) — Affordable microfiber, quilt, and bedding sets.
+
+### Resources
+- [Sleep Like The Dead](https://www.sleeplikethedead.com/) — Independent, data-driven mattress and sleep product reviews based on owner ratings.
+
+[↑ Back to Top](#one-nomad)
 
 
-## Browser and Extensions  
 
-**Browsers**    
-- [Arc](https://arc.net/) - chrome replacement you've been waiting for  
-- [Zen](https://zen-browser.app/) - calmer internet  
+## Bioscience
 
-**Chrome Extensions**  
-- [Adguard](https://chrome.google.com/webstore/detail/adguard-adblocker/bgnkhhnnamicmpeenaelnjfhikgbkllg) - Adblocker  
-- [Bypass Paywall](https://github.com/iamadamdev/bypass-paywalls-chrome) - Bypass paywall on news sites  
-- [Grammarly](https://chrome.google.com/webstore/detail/grammarly-grammar-checker/kbfnbcaeplbcioakkpcpgfkobkghlhen) - Grammar check and writing app  
-- [Pocket](https://chrome.google.com/webstore/detail/save-to-pocket/niloccemoadcdkdjlinkgdfekeahmflj?hl=en) - Capture articles, videos, and anything else you find on the web  
-- [Honey](https://chrome.google.com/webstore/detail/honey-automatic-coupons-r/bmnlcjabgnpnenekpadlanbbkooimhnj) - Automatic coupons & rewards
+- [Colossal Biosciences](https://colossal.com/) — Biotechnology and genetic engineering company working on de-extinction and species conservation.
 
-  **Search**
-  - [redditle](https://redditle.com/) - reddit-only search
+[↑ Back to Top](#one-nomad)
 
 
 
-## Books  
+## Books
 
-- [sobrief](https://sobrief.com/) - Read any book in 10 minutes  
-- [openlibrary](https://openlibrary.org/) - open, editable library catalog
-- [gutenberg](https://gutenberg.org/) - library of over 75,000 free eBooks
-- [Foliate](https://johnfactotum.github.io/foliate/) - The Best eBook Reader for Linux
+### Libraries, Summaries & Reading Apps
+- [Open Library](https://openlibrary.org/) — Open, editable library catalog and free digital book lending by the Internet Archive.
+- [Project Gutenberg](https://gutenberg.org/) — Library of over 75,000 free public-domain eBooks.
+- [Internet Sacred Text Archive](https://sacred-texts.com/index.htm) — Largest free online archive of religion, mythology, and folklore texts.
+- [SoBrief](https://sobrief.com/) — Concise 10-minute book summaries.
+- [Foliate](https://johnfactotum.github.io/foliate/) — Clean, open-source eBook reader for Linux.
+- [Calibre](https://calibre-ebook.com/) — Free, open-source eBook library manager, converter, and reader.
 
-**Search and Download Any Book**    
-- [annas-archive](https://annas-archive.org/) - largest truly open library in human history  
-- [libgen.li](https://libgen.li/)
-- [Z-Library](https://z-lib.cv/) - Free book library and download platform  
-- [openlibrary](https://openlibrary.org/)  
-- [magazinelib](https://magazinelib.com/) - magazines
-- [sacred texts](https://sacred-texts.com/index.htm) - search sacred texts     
-- [SLUM](https://open-slum.org/) - The Shadow Library Uptime Monitor     
+### Shadow Libraries & Downloads
+- [Anna's Archive](https://annas-archive.org/) — Search engine aggregating major open and shadow libraries.
+- [LibGen](https://libgen.li/) — Library Genesis search engine for books and academic papers.
+- [Z-Library](https://z-lib.cv/) — Free eBook and article library.
+- [MagazineLib](https://magazinelib.com/) — Digital archive for downloading magazines.
+- [SLUM](https://open-slum.org/) — Shadow Library Uptime Monitor for checking live mirror status.
 
-**E-Readers**    
-- [calibre](https://calibre-ebook.com/) - one-stop solutions for all your e-book needs  
-- [kindle](https://read.amazon.com/landing)  
-- [onyxbook](https://onyxboox.com/)  
-- [remarkable](https://remarkable.com/)  
-- [kobo](https://www.kobo.com/us/en)  
-- [boox](https://shop.boox.com/)
-- [xteink](https://www.xteink.com/products/xteink-x4)      
+### E-Readers
+- [Amazon Kindle](https://read.amazon.com/landing) — Amazon's e-reader ecosystem and web reader.
+- [Kobo](https://www.kobo.com/us/en) — E-readers and open eBook store supporting EPUB and library lending.
+- [BOOX](https://shop.boox.com/) — Android-based E-Ink tablets and e-readers by Onyx.
+- [reMarkable](https://remarkable.com/) — Paper-like digital E-Ink notebook for reading and handwriting.
+- [Xteink](https://www.xteink.com/products/xteink-x4) — Compact E-Ink reader hardware (X4).
 
+[↑ Back to Top](#one-nomad)
 
+## Browser and Extensions
+
+### Browsers
+- [Arc](https://arc.net/) — Sidebar-focused Chromium browser by The Browser Company.
+- [Zen Browser](https://zen-browser.app/) — Privacy-focused, open-source Firefox-based browser with vertical tabs.
+
+### Browser Extensions
+- [AdGuard](https://chrome.google.com/webstore/detail/adguard-adblocker/bgnkhhnnamicmpeenaelnjfhikgbkllg) — Ad blocker and tracker protection extension.
+- [Bypass Paywalls](https://github.com/iamadamdev/bypass-paywalls-chrome) — Extension for bypassing paywalls on supported news sites.
+- [Grammarly](https://chrome.google.com/webstore/detail/grammarly-grammar-checker/kbfnbcaeplbcioakkpcpgfkobkghlhen) — Grammar checker and AI writing assistant extension.
+- [Honey](https://chrome.google.com/webstore/detail/honey-automatic-coupons-r/bmnlcjabgnpnenekpadlanbbkooimhnj) — Automatic coupon finder and rewards extension.
+
+### Search Tools
+- [Redditle](https://redditle.com/) — Dedicated Reddit-only search engine.
+
+[↑ Back to Top](#one-nomad)
 
 ## Business  
 
