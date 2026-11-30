@@ -260,84 +260,83 @@ One Nomad is a comprehensive digital wiki that serves as a dynamic platform offe
 [↑ Back to Top](#one-nomad)  
 
 
-## Apparel
+## 👚 Apparel
 
-**Activewear**  
-- [lululemon](https://shop.lululemon.com/)  
-- [hylete](https://www.hylete.com/)  
-- [athleta](https://athleta.gap.com/)  
-- [vuori](https://vuoriclothing.com/)  
-- [aloyoga](https://www.aloyoga.com/)  
-- [alphalete](https://alphaleteathletics.com/)   
-- [Vorzani](https://vorzani.com/)    
-- [CRZ Yoga](https://us.crzyoga.com/)
-- [goinggoinggone](https://www.goinggoinggone.com/) 
+### Activewear
+- [Lululemon](https://shop.lululemon.com/) — Premium athletic apparel and yoga wear.
+- [Vuori](https://vuoriclothing.com/) — Performance-driven activewear and athleisure.
+- [Alo Yoga](https://www.aloyoga.com/) — Luxury yoga clothing and studio-to-street athleisure.
+- [Athleta](https://athleta.gap.com/) — Women's performance activewear and lifestyle apparel.
+- [Alphalete](https://alphaleteathletics.com/) — Fitness and gym apparel brand.
+- [HYLETE](https://www.hylete.com/) — Cross-training and performance athletic apparel.
+- [CRZ Yoga](https://us.crzyoga.com/) — Budget-friendly activewear and Lululemon alternatives.
+- [Vorzani](https://vorzani.com/) — Athletic and lifestyle apparel.
+- [Going, Going, Gone!](https://www.goinggoinggone.com/) — DICK'S Sporting Goods' outlet for discounted athletic gear and apparel.
 
-**Casual & Formal**  
-- [ae](https://www.ae.com/us/en)  
-- [everlane](https://www.everlane.com/)  
-- [mango](https://shop.mango.com/us)  
-- [zara](https://www.zara.com/us/)  
-- [charlestyrwhitt](https://www.charlestyrwhitt.com/)     
-- [Todd Snyder](https://www.toddsnyder.com/)
-- [mack weldon](https://mackweldon.com/)
-- [marc o polo](marc-o-polo.com/en-us)     
+### Casual & Formal
+- [American Eagle](https://www.ae.com/) — Casual clothing, denim, and everyday basics.
+- [Everlane](https://www.everlane.com/) — Modern minimalist basics with transparent pricing.
+- [Zara](https://www.zara.com/) — Fast-fashion apparel for men, women, and kids.
+- [Mango](https://shop.mango.com/) — Contemporary Mediterranean-inspired fashion and essentials.
+- [Charles Tyrwhitt](https://www.charlestyrwhitt.com/) — British menswear specializing in dress shirts and tailoring.
+- [Todd Snyder](https://www.toddsnyder.com/) — Modern American menswear blending tailoring and casualwear.
+- [Marc O'Polo](https://www.marc-o-polo.com/) — Casual premium fashion focused on natural materials.
+- [The Tie Bar](https://www.thetiebar.com/) — Affordable menswear, ties, dress shirts, and formal accessories.
+- [Inis Meáin](https://inismeain.ie/) — Contemporary luxury Irish Aran knitwear.
 
-**Lifestyle**  
-- [billabong](https://www.billabong.com/mens/)  
-- [carhartt](https://www.carhartt.com/)  
-- [kith](https://kith.com/)  
-- [huckberry](https://huckberry.com/?utm_source=search&utm_medium=googlep&utm_campaign=search-brand&utm_campaignid=348018922&gad_source=1&gclid=Cj0KCQiAo5u6BhDJARIsAAVoDWvs1FweZoOFdpU9xzQWieQ2EYcVIMHN2qoNhjR5S3MOPhPnaUcase0aAnLMEALw_wcB)  
-- [mackweldon](https://mackweldon.com/)  
-- [everlane](https://www.everlane.com/)  
-- [thenormalbrand](https://thenormalbrand.com/)
-- [muji](https://www.muji.us/collections/apparel) - japanese, high-quality 
-- [edikted](https://edikted.com/) - womens' clothing   
+### Lifestyle & Streetwear
+- [Carhartt](https://www.carhartt.com/) — Durable workwear and rugged everyday clothing.
+- [Kith](https://kith.com/) — Luxury streetwear, footwear, and lifestyle brand.
+- [Huckberry](https://huckberry.com/) — Curated men's apparel, everyday carry, and adventure gear.
+- [Mack Weldon](https://mackweldon.com/) — Smart, comfort-focused men's basics and underwear.
+- [Billabong](https://www.billabong.com/) — Surf, skate, and beach lifestyle apparel.
+- [The Normal Brand](https://thenormalbrand.com/) — Rugged, comfortable everyday menswear and womenswear.
+- [MUJI](https://www.muji.us/) — Minimalist, high-quality Japanese apparel and household goods.
+- [Edikted](https://edikted.com/) — Trend-driven women's fashion and streetwear.
 
-**Outerwear**  
-- [northface](https://www.thenorthface.com/)  
-- [patagonia](https://www.patagonia.com/home/)  
-- [backcountry](https://www.backcountry.com/)  
-- [rei](https://www.rei.com/)
-- [merrell](https://www.merrell.com/)
-- [salomon](https://www.salomon.com/en-us)
-- [better trail](https://bettertrail.com/)
-- [goruck](https://www.goruck.com/)
-- [aclima](https://www.aclima.com/en-dk)
-- [firstlite](https://firstlite.com/)
-- [kuiu](https://www.kuiu.com/)
-- [Fjällräven Expedition Series](https://www.fjallraven.com/us/en-us/clothes/expedition-series/) - Down jackets and outerwear since 1974
-- [Inis Meáin](https://inismeain.ie/) - Contemporary luxury Irish Aran knitwear    
+### Outerwear & Outdoor Gear
+- [The North Face](https://www.thenorthface.com/) — Technical outerwear, jackets, and outdoor exploration gear.
+- [Patagonia](https://www.patagonia.com/) — Sustainable outdoor clothing, fleeces, and technical gear.
+- [Fjällräven](https://www.fjallraven.com/) — Swedish outdoor gear and Expedition Series down outerwear.
+- [REI](https://www.rei.com/) — Major outdoor recreation co-op for clothing and gear.
+- [Backcountry](https://www.backcountry.com/) — Online retailer for outdoor apparel and technical gear.
+- [Salomon](https://www.salomon.com/) — Trail running footwear, winter sports, and outdoor apparel.
+- [Merrell](https://www.merrell.com/) — Hiking boots, trail shoes, and outdoor apparel.
+- [GORUCK](https://www.goruck.com/) — Heavy-duty rucksacks, tactical packs, and rucking apparel.
+- [Aclima](https://www.aclima.com/) — Norwegian merino wool base layers and cold-weather apparel.
+- [First Lite](https://www.firstlite.com/) — Technical hunting apparel and merino wool layering systems.
+- [KUIU](https://www.kuiu.com/) — Ultralight technical hunting gear and outerwear.
+- [Better Trail](https://bettertrail.com/) — Outdoor gear and apparel.
 
-**Other**  
-- [alphabroder](http://www.alphabroder.com/) - Wholesale  
-- [Jomashop](https://www.jomashop.com/) - Best prices on products  
-- [tiebar](http://www.thetiebar.com/) - Quality made menswear  
-- [shein](https://us.shein.com/) - Exclusive discounts and latest trends  
-- [italic](https://italic.com/) - Luxury without labels
-- [VIE LORIE](https://vielorie.com/) - New York luxury handbag brand with Italian-crafted leather bags
+### Wholesale, Luxury & Other
+- [Alphabroder](https://www.alphabroder.com/) — Wholesale blank apparel distributor *(merged with S&S Activewear)*.
+- [SHEIN](https://www.shein.com/) — Ultra-fast-fashion online retailer with budget trends.
+- [Italic](https://italic.com/) — Direct-to-consumer luxury apparel and home goods without brand markups.
+- [Jomashop](https://www.jomashop.com/) — Discounted luxury watches, handbags, sunglasses, and apparel.
+- [VIE LORIE](https://vielorie.com/) — New York luxury handbag brand with Italian-crafted leather bags.
+
+[↑ Back to Top](#one-nomad)
 
 
-## Architecture
+## 🏛️ Architecture
 
-**Architecture Firms**  
-- [som](https://www.som.com/) - Skidmore, Owings & Merrill  
-- [kpf](https://www.kpf.com/) - Kohn Pedersen Fox  
-- [gensler](https://www.gensler.com/)  
-- [smithgill](http://smithgill.com/) - Adrian Smith + Gordon Gill Architecture   
-- [perkinswill](https://perkinswill.com/)    
-- [Kohn Pedersen Fox](https://www.kpf.com/)     
+### Architecture Firms
+- [SOM](https://www.som.com/) — Skidmore, Owings & Merrill; global architecture and urban planning firm behind the Burj Khalifa and One World Trade Center.
+- [KPF](https://www.kpf.com/) — Kohn Pedersen Fox; international firm known for supertall towers and commercial architecture.
+- [Gensler](https://www.gensler.com/) — World's largest global architecture, design, and planning firm.
+- [Adrian Smith + Gordon Gill Architecture](https://smithgill.com/) — Firm specializing in high-performance, sustainable supertall buildings.
+- [Perkins&Will](https://perkinswill.com/) — Interdisciplinary global architecture and design firm.
+- [Foster + Partners](https://www.fosterandpartners.com/) — British studio known for high-tech architecture and sustainable urbanism.
+- [Zaha Hadid Architects](https://www.zaha-hadid.com/) — Iconic studio known for futuristic, parametric, and curved architectural forms.
+- [BIG](https://big.dk/) — Bjarke Ingels Group; Danish architecture firm known for bold, pragmatic utopian designs.
+- [RPBW](https://www.rpbw.com/) — Renzo Piano Building Workshop; Italian-French firm behind The Shard and the Centre Pompidou.
+- [Farshid Moussavi Architecture](https://www.farshidmoussavi.com/) — London-based practice focused on cultural, civic, and residential architecture.
 
-**International Firms**   
-- [RPBW](https://www.rpbw.com/)    
-- [BIG](https://big.dk/#projects)   
-- [Zaha Hadid](https://www.zaha-hadid.com/)   
-- [fosterandpartners](https://www.fosterandpartners.com/)  
-- [farshidmoussavi](https://www.farshidmoussavi.com/)    
+### Landscape Architecture Firms
+- [Ken Smith Workshop](https://www.kensmithworkshop.com/) — Urban landscape architecture firm known for innovative public spaces.
+- [Nelson Byrd Woltz](https://www.nbwla.com/) — Landscape architecture firm integrating ecological restoration and cultural history.
 
-**Landscape Firms**     
-- [Ken Smith](http://kensmithworkshop.com/)     
-- [Nelson Byrd Woltz](https://www.nbwla.com/)    
+[↑ Back to Top](#one-nomad)
 
 
 ## Artificial Intelligence      
