@@ -1865,127 +1865,135 @@ One Nomad is a comprehensive digital wiki that serves as a dynamic platform offe
 [↑ Back to Top](#one-nomad)
    
 
-## Local  
-- [booksalefinder](https://www.booksalefinder.com/) - find a book sale near you  
-- [citizen](https://citizen.com/) - Where people protect each other  
-- [nextdoor](https://nextdoor.com/) - discover your neighborhood
-- [ewg](https://www.ewg.org/tapwater/) - Know what’s in Your tap water 
+## Local
 
-## Meetings and Video Calls  
-- [loom](https://www.loom.com/) - screen record and share  
-- [zoom](https://www.zoom.com/)  
-- [meet](https://meet.google.com/landing) - Google Meet  
-- [teams](https://www.microsoft.com/en-us/microsoft-teams/group-chat-software) - Microsoft  
-- [screen.studio](https://screen.studio/) - Beautiful Screen Recordings in Minutes
-- [HelpWire](https://www.helpwire.app) - Free remote desktop support software for Windows, macOS, and Linux with secure peer-to-peer connections
-- [Rust Desk](https://rustdesk.com/)****
-- [3CX](https://www.3cx.com/try/) - Business phone system with video conferencing and live chat 
-- [Confer — Collaborative Meeting Tool](https://confer.to/)
-- [Radial — Meeting Productivity Platform](https://www.meetradial.com/)      
+- [Citizen](https://citizen.com/) — Real-time local safety alerts, emergency incidents, and neighborhood updates.
+- [Nextdoor](https://nextdoor.com/) — Hyperlocal social network for neighborhood news, recommendations, and classifieds.
+- [Book Sale Finder](https://www.booksalefinder.com/) — Directory of upcoming local library and charity book sales across the US.
+- [EWG Tap Water Database](https://www.ewg.org/tapwater/) — Search your ZIP code to see contaminants detected in your local drinking water.
 
-## Money Transfer and Exchange  
-- [remitly](https://www.remitly.com/) - best exchange rates  
-- [westernunion](https://www.westernunion.com/us/en/home.html)  
-- [wise](https://wise.com/) - connect your money worldwide  
-- [revolut](https://www.revolut.com/en-US/)  
+[↑ Back to Top](#one-nomad)
 
-**Best Card For International Travel - Currency**: [**Schwab Bank High Yield Investor Debit Card**](https://www.schwab.com/checking)  
-- **Unlimited ATM fee rebates** worldwide  
-- No fees or account minimums  
-- No foreign transaction fees  
 
-## Movies and TV  
+## Meetings and Video Calls
 
-**Movies**    
-- [anymovies](https://www.downloads-anymovies.co/) - download movies  
-- [123-movies](https://ww8.123moviesfree.net/)
-- [vegamovies](https://vegamovies.paris/)
-- [cinemaos](https://cinemaos.live/) **
-- [moviemaze](https://moviemaze.cc/) **
-- [a.111477](https://a.111477.xyz/) ** 
-- [cineby](https://www.cineby.app/)
-- [Download Everything From Everywhere](https://downloadeverythingfromeverywhere.com) 
-- [VibeMax](https://vibemax.to/) - Free streaming site for movies and TV shows 
-- [xprime](https://xprime.tv/)
-- [rivestream](https://rivestream.org/)
-- [corsflix](https://watch.corsflix.net/)
-- [aether](https://aether.mom/)
-- [veloratv](https://veloratv.ru/)
-- [framextv](https://framextv.cc/)***
-- [456movie](https://456movie.net/)
-- [flickystream](https://flickystream.ru/)
-- [cinemora](https://cinemora.ru/)
-- [cinegram](https://cinegram.net/)
-- [spenflix](https://watch.spencerdevs.xyz/) 
-- [fmovies](https://www.fmovies.gd/)
-- [67movies](https://67movies.net/) - Free movie streaming site
-- [ShuttleTV](https://shuttletv.su/) - Free movie and TV streaming site
-- [456movie](https://456movie.nl/) - Free movie streaming site
-- [FlixIndia](https://m.flixindia.xyz/) - Indian movie streaming site
-- [xprime](https://xprime.today/)  
-- [supernova](https://supernova.to/) - watch movies & shows/download
-- [einthusan](https://einthusan.tv/intro/) - indian  
-- [justwatch](https://www.justwatch.com/)  
-- [TVpass](https://tvpass.org/)
-- [HindiLinks4U — Hindi Movie Streaming](https://hindilinks4u.report/)
-- [PlayDesi — Desi Entertainment Streaming](https://playdesi.net/playdesi/)
-- [Bitcine — Movie Browsing App](https://www.bitcine.app/browse/movie)
-- [Oomoye — Movie Streaming Site](https://oomoye.guru/)
-- [HHD Movies — Movie Streaming Site](https://hhdmovies.skin/)
-- [Downloads AnyMovies — Movie Archive](https://www.downloads-anymovies.co/)
-- [111477 — Movie Streaming Index](https://a.111477.xyz/movies/)
-- [DaddyLive — 24/7 Live TV Channels](https://daddylivehd.sx/24-7-channels.php)
-- [Movie-Web — Movie Search and Streaming](https://movie-web.app/search/movie)
-- [1HD — Free Movie Streaming](https://1hd.to/home)
-- [TheTVApp — Live TV Streaming](https://thetvapp.to/)
-- [FreeDriveMovie — Free Movie Streaming](https://freedrivemovie.com/)
-- [PRMovies — Free Movie Streaming](https://prmovies.taxi/)
-- [MoviesFlix — Movie Downloads](https://moviesflix.com.pl/)
-- [MKVCinemas — Movie Downloads](https://mkvcinemas.kim/)
-- [Pahe — Compressed Movie Downloads](https://pahe.ink/)
-- [VegaMovies — Movie Downloads](https://vegamovies.cr/)
-- [Movi.pk — Pakistani Movie Streaming](https://www.movi.pk/)     
+### Video Conferencing & Collaboration
+- [Zoom](https://www.zoom.com/) — Video conferencing, webinars, and team collaboration platform.
+- [Google Meet](https://meet.google.com/landing) — Browser-based video meetings integrated with Google Workspace.
+- [Microsoft Teams](https://www.microsoft.com/en-us/microsoft-teams/group-chat-software) — Team chat, video meetings, and file collaboration by Microsoft.
+- [3CX](https://www.3cx.com/try/) — Business phone system with video conferencing and live chat.
+- [Confer](https://confer.to/) — Collaborative online meeting tool.
+- [Radial](https://www.meetradial.com/) — Meeting productivity and scheduling platform.
 
-**TV Shows**  
-- [swatchseries](https://swatchseries.is/)  
-- [wcofun](https://wcofun.net/) - watch cartoons from your childhood  
+### Screen Recording
+- [Loom](https://www.loom.com/) — Quick async screen and camera recording with instant share links.
+- [Screen Studio](https://screen.studio/) — macOS screen recorder with automatic zoom and polished animations.
 
-**Cable TV**  
-- [123tv](http://123tv.live/)
-- [iptv](https://iptv-web.app/US/)
-- [Ustvgo.tv](http://ustvgo.tv/) - web
-- [ppv](https://ppv.to/) - free ppv and more
+### Remote Desktop Support
+- [RustDesk](https://rustdesk.com/) — Open-source, self-hostable remote desktop alternative to TeamViewer and AnyDesk.
+- [HelpWire](https://www.helpwire.app/) — Free cross-platform remote desktop support with peer-to-peer connections.
 
-**APPS FOR YOUR DEVICES**  
+[↑ Back to Top](#one-nomad)
+      
 
-**[Stremio](https://www.stremio.com/)**     
-- [Debridio](https://debridio.com/) -  enhances your media experience by offering seamless integration with debrid services***
+## Money Transfer and Exchange
 
-**Addon Collection for Stremio**  
-- [Stremio Addons](https://stremio-addons.com/) - collections of addons  
+### International Transfer Services
+- [Wise](https://wise.com/) — Low-fee international money transfers and multi-currency accounts at mid-market exchange rates.
+- [Remitly](https://www.remitly.com/) — Fast international remittances with competitive exchange rates.
+- [Revolut](https://www.revolut.com/en-US/) — Global neobank offering multi-currency exchange, cards, and transfers.
+- [Western Union](https://www.westernunion.com/us/en/home.html) — Global money transfer network with cash pickup and bank deposit options.
 
-**Movies and TV Shows**  
-- [Orion](https://5a0d1888fa64-orion.baby-beamup.club/configure)  
-- [torrentio](https://torrentio.strem.fun/configure)  
+### Travel & ATM Cards
+- [Schwab Bank High Yield Investor Checking (Debit Card)](https://www.schwab.com/checking) — Top card for international currency withdrawal: unlimited worldwide ATM fee rebates, no foreign transaction fees, and no account minimums.
 
-**Live TV**  
-- [USA TV](https://stremio-addons.com/usa-tv.html)  
-- [MoveOnJoy TV](https://moveonjoy-stremio.vercel.app/)  
-- **UDP TV** - Add this addon from the Stremio's addon catalog  
+[↑ Back to Top](#one-nomad)
 
-**[Kodi](https://kodi.tv/)**
 
-**Indian/Pakistani/American TV Channels**  
-- [Kodi Addon](https://www.firesticktricks.com/tvone-kodi-addon.html)  
 
-**Indian Movies**  
-- [Indian Movies Kodi](https://eintamil.github.io/)  
+## Movies and TV
 
-**Deccan Delight**  
-- [Deccan Delight Kodi](https://www.kodi-guide.com/deccan-delight-kodi-addon-indian/)  
+### Streaming Guides & Subtitles
+- [JustWatch](https://www.justwatch.com/) — Official streaming availability guide showing where to watch movies and shows legally.
+- [SubtitleCat](https://subtitlecat.com/) — Multilingual subtitle search and download directory.
 
-**Movies**  
-- [Movies Kodi](https://troypoint.com/crew-kodi-addon/)  
+### Movies & TV Streaming (Unofficial)
+- [Cineby](https://www.cineby.app/) — Free movie and TV streaming site.
+- [CinemaOS](https://cinemaos.live/) — Free movie and TV streaming site.
+- [MovieMaze](https://moviemaze.cc/) — Free movie and TV streaming site.
+- [VibeMax](https://vibemax.to/) — Free streaming site for movies and TV shows.
+- [XPrime](https://xprime.tv/) — Free movie and TV streaming site.
+- [RiveStream](https://rivestream.org/) — Free movie and TV streaming site.
+- [Corsflix](https://watch.corsflix.net/) — Free movie and TV streaming site.
+- [Aether](https://aether.mom/) — Free movie and TV streaming site.
+- [VeloraTV](https://veloratv.ru/) — Free movie and TV streaming site.
+- [FrameXTV](https://framextv.cc/) — Free movie and TV streaming site.
+- [456Movie](https://456movie.net/) — Free movie streaming site.
+- [67Movies](https://67movies.net/) — Free movie streaming site.
+- [FlickyStream](https://flickystream.ru/) — Free movie and TV streaming site.
+- [Cinemora](https://cinemora.ru/) — Free movie and TV streaming site.
+- [Cinegram](https://cinegram.net/) — Free movie and TV streaming site.
+- [SpenFlix](https://watch.spencerdevs.xyz/) — Free movie and TV streaming site.
+- [FMovies](https://www.fmovies.gd/) — Free movie and TV streaming site.
+- [ShuttleTV](https://shuttletv.su/) — Free movie and TV streaming site.
+- [Supernova](https://supernova.to/) — Stream and download movies and TV shows.
+- [Bitcine](https://www.bitcine.app/browse/movie) — Movie browsing and streaming web app.
+- [Oomoye](https://oomoye.guru/) — Movie streaming site.
+- [HHD Movies](https://hhdmovies.skin/) — Movie streaming site.
+- [111477](https://a.111477.xyz/movies/) — Movie streaming index.
+- [Movie-Web](https://movie-web.app/search/movie) — Movie search and streaming interface.
+- [1HD](https://1hd.to/home) — Free HD movie and series streaming.
+- [123Movies](https://ww8.123moviesfree.net/) — Free movie and TV streaming site.
+- [FreeDriveMovie](https://freedrivemovie.com/) — Free movie streaming site.
+- [PRMovies](https://prmovies.taxi/) — Free movie streaming site.
+- [MultiMovies](https://multimovies.autos/) — Free movie and TV streaming site.
+- [sWatchSeries](https://swatchseries.is/) — TV show streaming directory.
+- [WCOFun](https://wcofun.net/) — Stream classic cartoons and anime.
+
+### South Asian Movies & TV
+- [Einthusan](https://einthusan.tv/intro/) — Streaming platform for Indian regional cinema.
+- [FlixIndia](https://m.flixindia.xyz/) — Indian movie streaming site.
+- [HindiLinks4U](https://hindilinks4u.report/) — Hindi movie and show streaming.
+- [PlayDesi](https://playdesi.net/playdesi/) — South Asian TV and entertainment streaming.
+- [Movi.pk](https://www.movi.pk/) — Pakistani movie and drama streaming.
+
+### Movie Downloads
+- [Pahe](https://pahe.ink/) — Compressed high-quality movie and TV downloads.
+- [MoviesFlix](https://moviesflix.com.pl/) — Movie and web-series downloads.
+- [MKVCinemas](https://mkvcinemas.kim/) — Movie download archive.
+- [VegaMovies](https://vegamovies.cr/) — Bollywood, Hollywood, and dual-audio movie downloads.
+- [AnyMovies](https://www.downloads-anymovies.co/) — Direct movie download archive.
+- [Download Everything From Everywhere](https://downloadeverythingfromeverywhere.com/) — General media download utility.
+
+### Live TV, Cable & IPTV
+- [TheTVApp](https://thetvapp.to/) — Live US cable and broadcast TV streaming.
+- [TVpass](https://tvpass.org/) — Live TV channel streaming.
+- [DaddyLive](https://daddylivehd.sx/24-7-channels.php) — 24/7 live TV and sports channels.
+- [IPTV Web](https://iptv-web.app/US/) — Browser-based US IPTV player.
+- [PPV.to](https://ppv.to/) — Free pay-per-view and live event streams.
+- [123TV](http://123tv.live/) — Live US cable TV streams.
+- [USTVGO](http://ustvgo.tv/) — Web-based US live TV streams.
+- [Famelack TV](https://famelack.com/) — Online live TV streaming.
+
+### Stremio & Addons
+- [Stremio](https://www.stremio.com/) — Cross-platform media center app powered by community addons.
+- [Stremio Addons](https://stremio-addons.com/) — Community directory of Stremio addons.
+- [Torrentio](https://torrentio.strem.fun/configure) — Popular Stremio addon for streaming movies and TV via torrents/debrid.
+- [Orion](https://5a0d1888fa64-orion.baby-beamup.club/configure) — Cached link indexer addon for Stremio.
+- [Debridio](https://debridio.com/) — Enhances Stremio with streamlined debrid service integration.
+- [USA TV](https://stremio-addons.com/usa-tv.html) — Live US TV channels addon for Stremio.
+- [MoveOnJoy TV](https://moveonjoy-stremio.vercel.app/) — Live TV addon for Stremio.
+- **UDP TV** — Live TV addon available directly in Stremio's built-in addon catalog.
+
+### Kodi & Addons
+- [Kodi](https://kodi.tv/) — Open-source home theater and media center software.
+- [TVOne Kodi Addon Guide](https://www.firesticktricks.com/tvone-kodi-addon.html) — Setup guide for Indian, Pakistani, and US live TV channels on Kodi.
+- [EinTamil](https://eintamil.github.io/) — Kodi repository for Indian movies.
+- [Deccan Delight Guide](https://www.kodi-guide.com/deccan-delight-kodi-addon-indian/) — Kodi addon guide for Indian cinema and TV.
+- [The Crew Kodi Addon Guide](https://troypoint.com/crew-kodi-addon/) — Setup guide for movies and shows on Kodi.
+
+[↑ Back to Top](#one-nomad)
+
 
 ## Navigation and Maps  
 - [Maps](https://www.loc.gov/maps/collections) - check old maps with the Library of Congress  
