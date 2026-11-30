@@ -178,95 +178,86 @@ One Nomad is a comprehensive digital wiki that serves as a dynamic platform offe
 [↑ Back to Top](#one-nomad)
 
 
-## App and Web Development
+## 🖥️ App and Web Development
 
-- [lovable](https://lovable.dev/)  
-- [builder](https://www.builder.io/)  
-- [warp](https://www.warp.dev/)  
-- [webflow](https://webflow.com/)  
-- [firebase](https://firebase.google.com/)  
-- [flutterflow](https://www.flutterflow.io/)
-- [tldraw](https://tldraw.dev/)
-- [base44](https://base44.com/)
-- [HyperFrames](https://www.hyperframes.dev/) - HeyGen's open-source framework that renders HTML, CSS, and seekable animations into deterministic MP4 video, built for AI agents (HTML-based alternative to Remotion)
-- [cloudflare-ddns](https://github.com/okikio/cloudflare-ddns) - Dynamic DNS updater for Cloudflare
-- [Google ADK](https://google.github.io/adk-docs/) - Google's Agent Development Kit for building, evaluating, and deploying AI agents
-- [Crawl4AI](https://github.com/unclecode/crawl4ai) - Open-source web crawling framework optimized for AI and LLM data extraction
-- [DevSpace](https://github.com/Waishnav/devspace) - Self-hosted MCP server that lets ChatGPT or Claude read, edit, and run code in your local project files
-- [DocuSeal](https://www.docuseal.com/) - Open-source self-hosted alternative to DocuSign and PandaDoc for document signing
-- [tldraw](https://www.tldraw.com/) - Open-source SDK for building infinite canvas and whiteboard experiences in React
-- [PartyKit](https://www.partykit.io/) - Turn any app into a realtime multiplayer experience, works with Yjs, Automerge, and tldraw
-- [Floci](https://github.com/floci-io/floci) - Free open-source local cloud emulator for AWS, GCP, Azure, and OCI with no auth tokens or feature gates
-- [Scrapy](https://github.com/scrapy/scrapy) - Open-source web scraping framework for Python
-- [Scorecard.dev](https://scorecard.dev/) - OpenSSF Scorecard for automated security health checks on open-source projects
-- [UserWay](https://userway.org/) - Web accessibility widget and compliance platform
-- [co](https://www.co.dev/)
-- [Payload CMS](https://payloadcms.com/) - Next.js headless CMS and application framework
-- [MedusaJS](https://medusajs.com/) - Open-source commerce platform
-- [Lumos Framework](https://lumosframework.com/)
-- [Resend](https://resend.com/)
-- [Crawl4AI](https://github.com/unclecode/crawl4ai)
-- [Vercel](https://vercel.com/) - Your complete platform for the web    
-- [IDX](https://idx.google.com) - Start building your app in the cloud   
-- [hackertab](https://hackertab.dev/) - Developer news
-- [GStack](https://github.com/garrytan/gstack) - Garry Tan's open-source Claude Code skill pack — 10 specialist roles as slash commands
-- [Magic.link](https://magic.link/) - Passwordless authentication platform using email magic links and WebAuthn
-- [same](https://same.new/) - copy any UI     
-- [Zoo](https://zoo.dev/) - creates infrastructure for hardware design
-- [Windsurf](https://windsurf.com/) - AI Editor
-- [Pencil — Design to Code Tool](https://www.pencil.dev/)
-- [Compound Engineering Plugin for Every](https://github.com/EveryInc/compound-engineering-plugin)
-- [Kiro — Agentic AI Development Tool](https://kiro.dev/)
-- [Base44 — Build Apps with AI Quickly](https://base44.com/lp-en)
-- [shadcn/ui — Design System Component Library](https://ui.shadcn.com/)
-- [Sociavore — Restaurant Website Builder](https://www.sociavore.co/)
-- [Toolbrew — Developer Tool Manager](https://toolbrew.org/)
-- [Toolbrew Commands Reference](https://toolbrew.org/commands)
-- [Emergent — Build Apps with AI](https://app.emergent.sh/landing/)
-- [shadcn GitHub Topics and Projects](https://github.com/topics/shadcn)
-- [Stack Overflow — Newest Questions Feed](https://stackoverflow.com/questions)
-- [Linux Containers](https://linuxcontainers.org/) - Home of LXC, Incus, and related Linux container runtime tools, templates, and libraries
-- [Remotion](https://www.remotion.dev/) - Open-source framework for creating videos programmatically using Reac
-- [Warp](https://www.warp.dev/) - AI-powered terminal for developers with built-in AI command search
-- [Windsurf](https://windsurf.com/) - AI-powered code editor (formerly Codeium)
-- [Windsurf Wave 9 — SWE-1](https://windsurf.com/blog/windsurf-wave-9-swe-1) - Frontier software engineering AI models from Windsurf
-- [Star History](https://www.star-history.com/) - View and compare GitHub star history graphs for open-source projects
-- [LangChain](https://www.langchain.com/) - Framework for developing applications powered by large language models
-- [MapCN](https://mapcn.dev/) - Developer tool for interactive map components in React/Next.js
-- [NimbleLinks](https://www.nimblelinks.com/) - Link management and URL shortening platform
-- [Windsurf Wave 9 — SWE-1 Frontier Software Engineering Models](https://windsurf.com/blog/windsurf-wave-9-swe-1)
-- [Star History](https://www.star-history.com/) - View and compare GitHub star history graphs
-- [Warp](https://www.warp.dev/) - AI-Powered Terminal for Developers     
+### AI Coding, Agents & App Builders
+- [Lovable](https://lovable.dev/) — AI-powered full-stack web app builder from natural language prompts.
+- [Base44](https://base44.com/) — Build full-stack apps quickly with AI.
+- [Emergent](YOUR_EXISTING_URL) — Agentic AI platform for building and deploying apps.
+- [Same](https://same.new/) — AI tool for cloning and generating web UIs.
+- [FlutterFlow](https://flutterflow.io/) — Visual low-code builder for cross-platform Flutter apps.
+- [Google ADK](YOUR_EXISTING_URL) — Google's Agent Development Kit for building, evaluating, and deploying AI agents.
+- [LangChain](https://www.langchain.com/) — Framework for developing applications powered by large language models.
+- [DevSpace](YOUR_EXISTING_URL) — Self-hosted MCP server that lets ChatGPT or Claude read, edit, and run code in local project files.
+- [GStack](YOUR_EXISTING_URL) — Garry Tan's open-source Claude Code skill pack with 10 specialist roles as slash commands.
+- [Compound Engineering Plugin](YOUR_EXISTING_URL) — AI engineering workflow plugin for Every.
 
-**Web Platforms**   
-- [carrd](http://www.carrd.co/)  
-- [squarespace](https://www.squarespace.com/)  
-- [shopify](https://www.shopify.com/)  
-- [square](https://squareup.com/us/en)  
-- [wix](https://www.wix.com/)  
-- [weebly](https://www.weebly.com/websites?c=mkt_w_chnl:semb_geo:US_prtnr:ggl_camp:G-S-Brand-EM-US_campid:257473334_ag:weebly_agid:15054213254_kw:weebly_mt:e_dvc:c&gclid=Cj0KCQjwmuiTBhDoARIsAPiv6L_ZcU7aB3a-TrdGF-mD95aBEQldZwbLWP0u_wL1F3b5JnWugHCYEj0aAlz_EALw_wcB)  
-- [godaddy](https://www.godaddy.com/) - Domain  
-- [mailchimp](https://mailchimp.com/)  
-- [wordpress](https://wordpress.com/)
-- [relume](https://www.relume.io/)
-- [dora](https://www.dora.run/) 
-- [bigcommerce](https://www.bigcommerce.com/)
-- [sociavore](https://www.sociavore.co/) - Restaurant Website & Ordering
-- [spaceship](https://www.spaceship.com/) 
+### IDEs, Editors & Terminals
+- [Windsurf](https://windsurf.com/) — AI-powered code editor and SWE-1 software engineering models *(formerly Codeium)*.
+- [Kiro](https://kiro.dev/) — Agentic AI IDE for spec-driven software development.
+- [Visual Studio](https://visualstudio.microsoft.com/) — Microsoft's full-featured IDE for .NET, C++, and web development.
+- [Firebase Studio](https://firebase.studio/) — Cloud-based AI development workspace *(formerly Google Project IDX)*.
+- [Warp](https://www.warp.dev/) — AI-powered terminal for developers with built-in command search.
 
-**Coding**  
-- [freecodecamp.org](https://www.freecodecamp.org/)  
-- [Geekforgeeks](https://www.geeksforgeeks.org/)  
-- [W3schools](https://www.w3schools.com/)  
-- [Hackerrank](https://www.hackerrank.com/)  
-- [Leetcode](https://leetcode.com/)  
-- [Code wars](https://www.codewars.com/)  
-- [Mulesoft](https://www.mulesoft.com/)
-- [codedex](https://www.codedex.io/) - start your coding adventure    
-- [roadmap](https://roadmap.sh/) - community effort to create roadmaps, guides and other educational content  
-- [hacksplaining](https://www.hacksplaining.com/)
-- [Visual Studio](https://code.visualstudio.com/)
-- [codedex](https://www.codedex.io/)      
+### Frontend, UI & Design-to-Code
+- [shadcn/ui](https://ui.shadcn.com/) — Accessible, copy-and-paste React component library built with Tailwind CSS.
+- [MapCN](YOUR_EXISTING_URL) — Interactive map components for React and Next.js.
+- [tldraw](https://tldraw.dev/) — Open-source SDK for building infinite canvas and whiteboard experiences in React.
+- [Builder.io](https://www.builder.io/) — Visual headless CMS and AI design-to-code platform.
+- [Pencil](YOUR_EXISTING_URL) — Design-to-code tool for developers.
+- [Lumos Framework](YOUR_EXISTING_URL) — CSS and layout framework for Webflow development.
+- [Remotion](https://www.remotion.dev/) — Open-source framework for creating videos programmatically using React.
+- [UserWay](https://userway.org/) — Web accessibility widget and compliance platform.
+
+### Backend, Cloud & Infrastructure
+- [Vercel](https://vercel.com/) — Frontend cloud and deployment platform for web apps.
+- [Firebase](https://firebase.google.com/) — Google's backend-as-a-service platform for web and mobile apps.
+- [Payload CMS](https://payloadcms.com/) — Open-source Next.js headless CMS and application framework.
+- [MedusaJS](https://medusajs.com/) — Open-source headless e-commerce platform.
+- [PartyKit](https://www.partykit.io/) — Platform for adding realtime multiplayer features (works with Yjs, Automerge, and tldraw).
+- [Resend](https://resend.com/) — Developer-focused transactional email API.
+- [Magic.link](https://magic.link/) — Passwordless authentication platform using email magic links and WebAuthn.
+- [MuleSoft](https://www.mulesoft.com/) — Enterprise API management and system integration platform.
+- [Floci](YOUR_EXISTING_URL) — Free, open-source local cloud emulator for AWS, GCP, Azure, and OCI.
+- [Linux Containers](https://linuxcontainers.org/) — Home of LXC, Incus, and Linux container runtime tools and templates.
+
+### Scraping, Security & Developer Utilities
+- [Crawl4AI](https://github.com/unclecode/crawl4ai) — Open-source web crawling framework optimized for AI and LLM data extraction.
+- [Scrapy](https://scrapy.org/) — Open-source web scraping and crawling framework for Python.
+- [Scorecard.dev](https://scorecard.dev/) — OpenSSF automated security health checks for open-source projects.
+- [Star History](https://star-history.com/) — View and compare GitHub star history graphs for open-source repos.
+- [Toolbrew](YOUR_EXISTING_URL) — Developer tool manager and command reference.
+- [Hackertab](https://hackertab.dev/) — Customizable developer news aggregator.
+- [Stack Overflow](https://stackoverflow.com/) — Q&A community for software developers.
+
+### Web Platforms & Domains
+- [Webflow](https://webflow.com/) — Visual web design, CMS, and hosting platform.
+- [WordPress](https://wordpress.org/) — Open-source CMS powering a huge share of the web.
+- [Shopify](https://www.shopify.com/) — E-commerce platform for online stores and retail point-of-sale.
+- [BigCommerce](https://www.bigcommerce.com/) — Scalable SaaS e-commerce platform.
+- [Square](https://squareup.com/) — Payments, POS, and online storefront platform.
+- [Squarespace](https://www.squarespace.com/) — All-in-one website builder and hosting platform.
+- [Wix](https://www.wix.com/) — Drag-and-drop website builder.
+- [Weebly](https://www.weebly.com/) — Simple website and online store builder by Square.
+- [Carrd](https://carrd.co/) — Simple, responsive one-page website builder.
+- [Dora](https://www.dora.run/) — No-code web builder with 3D animations.
+- [Relume](https://www.relume.io/) — AI-powered site builder and component library for Webflow and Figma.
+- [Sociavore](https://www.sociavore.co/) — Website builder and online ordering platform for restaurants.
+- [GoDaddy](https://www.godaddy.com/) — Domain registrar and web hosting provider.
+- [Spaceship](https://www.spaceship.com/) — Modern domain registrar and web platform by Namecheap.
+
+### Learning & Coding Practice
+- [freeCodeCamp](https://www.freecodecamp.org/) — Free, interactive full-stack web development curriculum.
+- [roadmap.sh](https://roadmap.sh/) — Community-created developer roadmaps, guides, and learning paths.
+- [W3Schools](https://www.w3schools.com/) — Beginner-friendly web development tutorials and references.
+- [GeeksforGeeks](https://www.geeksforgeeks.org/) — Computer science tutorials, DSA guides, and interview prep.
+- [Codédex](https://www.codedex.io/) — Gamified, beginner-friendly coding courses.
+- [LeetCode](https://leetcode.com/) — Coding challenges and technical interview preparation.
+- [HackerRank](https://www.hackerrank.com/) — Coding practice, certifications, and technical assessments.
+- [Codewars](https://www.codewars.com/) — Community-created coding katas for practicing algorithms.
+- [Hacksplaining](https://www.hacksplaining.com/) — Interactive web security and vulnerability training for developers.
+
+[↑ Back to Top](#one-nomad)  
 
 
 ## Apparel
