@@ -92,7 +92,7 @@ One Nomad is a comprehensive digital wiki that serves as a dynamic platform offe
 - [⌚ Watches](#⌚-watches)
 - [🌦️ Weather](#🌦️-weather)
 - [💻 Windows](#💻-windows)
-- [🌎 World Data](#🌎-world-data)
+- [🌎 World Data](#🌎-world-data)](https://github.com/aamirmanisa/onenomad/tree/main)
 
 
 
