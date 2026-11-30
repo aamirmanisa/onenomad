@@ -1157,160 +1157,179 @@ One Nomad is a comprehensive digital wiki that serves as a dynamic platform offe
 
 ## Education and Courses
 
-- [Khan Academy](https://www.khanacademy.org/)
-- [classcentral](https://www.classcentral.com/)  
-- [mit](https://ocw.mit.edu/)  
-- [edX](https://www.edx.org/)  
-- [Harvard Free Courses](https://pll.harvard.edu/catalog/free)  
-- [Stanford Free Courses](https://online.stanford.edu/free-courses)  
-- [Coursera Free Courses](https://www.coursera.org/courses?query=free)  
-- [CORE](https://core.ac.uk/)  
-- [arXiv](https://arxiv.org/)
-- [Google Skills](https://www.skills.google/) - Build AI skills for tomorrow, today
-- [TypingClub — Online Typing Practice](https://www.typingclub.com/sportal/program-3/140.play)
-- [Keybr — Typing Speed Practice Profile](https://www.keybr.com/profile)
-- [ML System Design Case Studies](https://github.com/Engineer1999/A-Curated-List-of-ML-System-Design-Case-Studies) - Curated GitHub repository of machine learning system design interview prep resources
+### Free Courses & University Platforms
+- [Khan Academy](https://www.khanacademy.org/) — Free, world-class courses in math, science, computing, and humanities.
+- [MIT OpenCourseWare](https://ocw.mit.edu/) — Free lecture notes, exams, and videos from real MIT courses.
+- [Harvard Free Courses](https://pll.harvard.edu/catalog/free) — Official catalog of free online courses from Harvard University.
+- [Stanford Free Courses](https://online.stanford.edu/free-courses) — Free online courses and seminars from Stanford Online.
+- [edX](https://www.edx.org/) — University-level online courses and programs from top global institutions.
+- [Coursera Free Courses](https://www.coursera.org/courses?query=free) — Free-to-audit courses from universities and tech companies.
+- [Class Central](https://www.classcentral.com/) — Search engine and review aggregator for 200,000+ online courses.
+- [Google Skills](https://www.skills.google/) — Official Google training for AI, cloud, and digital skills.
+- [Externships](https://www.extern.com/externships) — Remote project-based externships with real companies for students and career switchers.
 
+### Research Papers & Study Tools
+- [arXiv](https://arxiv.org/) — Open-access archive of preprints in physics, math, computer science, and AI.
+- [CORE](https://core.ac.uk/) — World's largest aggregator of open-access research papers.
+- [ML System Design Case Studies](https://github.com/Engineer1999/A-Curated-List-of-ML-System-Design-Case-Studies) — Curated GitHub repository of machine learning system design interview prep.
+- [Atlas](https://www.atlas.org/) — AI study assistant for notes, problem-solving, and exam prep.
+- [TypingClub](https://www.typingclub.com/) — Interactive touch-typing lessons and speed drills.
+- [Keybr](https://www.keybr.com/) — Adaptive typing speed and accuracy trainer.
 
-**Premium Courses**
-- [tutflix](https://tutflix.org/)
-- [onehack](https://onehack.us/)
-- [hacksnation](https://hacksnation.com/)
-- [1337x](https://1337x.to/sub/34/0/)     
+### Unofficial Course Forums & Downloads
+- [TutFlix](https://tutflix.org/) — Community forum for sharing online courses and learning resources.
+- [OneHack](https://onehack.us/) — Community forum for free courses, tools, and tech giveaways.
+- [HacksNation](https://hacksnation.com/) — Community forum for shared courses and tutorials.
+- [1337x (Courses)](https://1337x.to/sub/34/0/) — Torrent directory section for educational courses.
 
-**AI Tool**    
-- [Atlas](https://www.atlas.org/) - Study, write, and solve faster with the most accurate AI for school  
+[↑ Back to Top](#one-nomad)
 
 
 
 ## Electricity
 
-- [ComparePower](https://comparepower.com/) - Search multiple electric companies  
-- [Power to Choose](https://www.powertochoose.org/)  
-- [Power Outage](https://poweroutage.us/)
-- [Texas Power Guide](https://www.texaspowerguide.com/) - Unbiased electricity rate comparison for Texas     
+- [Power to Choose](https://www.powertochoose.org/) — Official Public Utility Commission of Texas tool for comparing electric plans.
+- [Texas Power Guide](https://www.texaspowerguide.com/) — Unbiased electricity rate calculator and plan comparison for Texas.
+- [ComparePower](https://comparepower.com/) — Side-by-side comparison of Texas electricity providers and rates.
+- [PowerOutage.us](https://poweroutage.us/) — Real-time map tracking utility power outages across the United States.
+
+[↑ Back to Top](#one-nomad)
 
 
 
 ## Entertainment
 
-- [Emulator Games](https://emulatorgames.online/) - Play retro & old school games  
-- [Netflix Codes](https://www.netflix-codes.com/) - Find specific categories for Netflix films & TV shows  
-- [Teleparty](https://www.teleparty.com/) - Watch TV together  
-- [Before I Play](https://beforeiplay.com/index.php?title=Main_Page) - Tells you things before you play the game  
-- [EmuOS](https://emupedia.net/beta/emuos/) - Old Windows OS emulator  
-- [FutureMe](https://www.futureme.org/) - Write a letter to your future self
-- [WS Game Company](https://www.wsgamecompany.com/) - premium editions of iconic games
-- [TasteAtlas](https://www.tasteatlas.com/) - Discover local ingredients, traditional dishes & authentic restaurants  
-- [Atlas Obscura](https://www.atlasobscura.com/) - Explore the world’s hidden wonders  
-- [Free Rider HD](https://www.freeriderhd.com/) - Draw tracks and race bikes
-- [Line Rider](https://www.linerider.com/)
-- [drifted](https://www.drifted.com/)
-- [Vinyl Latin Funk Session — Humano Studios](https://www.youtube.com/watch?v=_kPwVTuEDEg&list=RD_kPwVTuEDEg&index=1) - 60s Latin funk, psych & garage vinyl studio session
-- [Jailbreak Your Kindle — Dammit Jeff](https://www.youtube.com/watch?v=Qtk7ERwlIAk) - Guide to jailbreaking Kindle e-readers
-- [Windows 93](https://www.windows93.net/) - Nostalgic parody of Windows 93 — interactive browser-based retro operating system with Easter eggs and games
-- [MyInstants Memes](https://www.myinstants.com/en/categories/memes/us/)
-- [57 Seconds Subtitles](https://subtitlecat.com/subs/560/57%20Seconds%202023.html)
-- [Famelack TV](https://famelack.com/tv/ru/8KkzMzj0gbrJEI)
-- [Vice City Browser](https://quenq.com/apps/vice-city/)
-- [Ambient Music Mix](https://www.youtube.com/watch?v=6MC1XqZSltw)
-- [lostgamer](https://lostgamer.io/) - Get Lost in the Worlds You Love   
-- [autodraw](https://www.autodraw.com/)
-- [Need For Speed Underground 2](https://nfsu2.xyz/)       
-- [MultiMovies](https://multimovies.autos/)
-- [Rogue Engineer](https://www.youtube.com/@rogueengineer/videos)
-- [Union Crax](https://union-crax.xyz/)  
-- [Batocera — Retro Gaming Linux Distribution](https://batocera.org/)
-- [Free Games Claimer — Auto-Claim Free Games](https://github.com/vogler/free-games-claimer)
-- [Y8 — Free Online Games](https://www.y8.com/)
-- [Y8 — CS Command Snipers Game](https://www.y8.com/games/cs_command_snipers)
-- [z2u](https://www.z2u.com/) - favorite marketplace for game services & products 
-- [Silk](http://weavesilk.com/) - interactive generative art     
-- [My Life Elsewhere](https://www.mylifeelsewhere.com/) - Compare quality of life globally  
-- [WatchParty](https://www.watchparty.me)
-- [radiocast](https://radiocast.co/) - listen to the radio stations around the world
-- [sandspiel](https://sandspiel.club/)
-- [Zeitgeist: The Movie (Google Search)](https://www.google.com/search?q=zeitgeist%3A+the+movie) - Google search for the 2007 documentary film "Zeitgeist: The Movie"
-- [FitGirl Repacks](https://fitgirl-repacks.site/popular-repacks/) - Download video games  
-- [ColorifyAI](https://colorifyai.art/) - AI Coloring Page Generator  
-- [PlayClassic](https://playclassic.games/) - Play classic games on the web  
+### Browser & Retro Gaming
+- [PlayClassic](https://playclassic.games/) — Play classic retro console and DOS games directly in your browser.
+- [EmulatorGames](https://emulatorgames.online/) — Browser-based retro console emulator and game library.
+- [Batocera](https://batocera.org/) — Open-source retro gaming Linux distribution for PCs and handhelds.
+- [EmuOS](https://emupedia.net/beta/emuos/) — Browser-based retro Windows desktop with classic games and apps.
+- [Windows 93](https://www.windows93.net/) — Interactive parody retro OS packed with Easter eggs and mini-games.
+- [Vice City Browser](https://quenq.com/apps/vice-city/) — Play GTA: Vice City in a web browser.
+- [Need for Speed: Underground 2](https://nfsu2.xyz/) — Fan resource and project for Need for Speed: Underground 2.
+- [Y8](https://www.y8.com/) — Large library of free browser-based arcade and multiplayer games.
+- [Free Rider HD](https://www.freeriderhd.com/) — Draw custom tracks and race bikes in your browser.
+- [Line Rider](https://www.linerider.com/) — Classic physics-based sled drawing sandbox game.
+- [LostGamer](https://lostgamer.io/) — GeoGuessr-style guessing game set inside famous video game maps.
+- [Drifted](https://www.drifted.com/) — Car drifting culture, guides, and browser drift games.
+- [Before I Play](https://beforeiplay.com/index.php?title=Main_Page) — Spoiler-free tips to know before starting popular video games.
+- [Free Games Claimer](https://github.com/vogler/free-games-claimer) — Open-source tool to automatically claim free games from Epic, Prime, and GOG.
+- [WS Game Company](https://www.wsgamecompany.com/) — Luxury and bookshelf editions of classic board games.
 
-## Events    
+### Watch Parties & Streaming Utilities
+- [Teleparty](https://www.teleparty.com/) — Synchronized watch-party extension for Netflix, Hulu, Disney+, and more.
+- [WatchParty](https://www.watchparty.me/) — Watch YouTube and web videos together in real time with friends.
+- [Netflix Codes](https://www.netflix-codes.com/) — Directory of secret genre codes to unlock hidden Netflix categories.
 
-- [Eventlive](https://www.eventlive.pro/) - livestream your event
+### Interactive Art, Soundboards & Fun
+- [Silk](https://weavesilk.com/) — Interactive generative symmetrical art toy.
+- [Sandspiel](https://sandspiel.club/) — Creative falling-sand physics sandbox in your browser.
+- [AutoDraw](https://www.autodraw.com/) — Google's AI-assisted quick drawing tool that turns doodles into icons.
+- [ColorifyAI](https://colorifyai.art/) — AI coloring page generator from text or photos.
+- [MyInstants](https://www.myinstants.com/en/categories/memes/us/) — Instant meme soundboard and audio clips.
+- [FutureMe](https://www.futureme.org/) — Write an email letter to your future self.
+
+### Music & Chill YouTube Sessions
+- [Vinyl Latin Funk Session — Humano Studios](https://www.youtube.com/watch?v=_kPwVTuEDEg&list=RD_kPwVTuEDEg&index=1) — 60s Latin funk, psych, and garage vinyl studio session.
+- [Ambient Music Mix](https://www.youtube.com/watch?v=6MC1XqZSltw) — Long-form ambient music mix for focus or relaxation.
+
+### Game Marketplaces & Repacks
+- [Z2U](https://www.z2u.com/) — Digital marketplace for gaming accounts, top-ups, and in-game items.
+- [FitGirl Repacks](https://fitgirl-repacks.site/popular-repacks/) — Highly compressed PC game repacks *(unofficial/piracy)*.
+- [UnionCrax](https://union-crax.xyz/) — PC game download site *(unofficial/piracy)*.
+
+[↑ Back to Top](#one-nomad)
+
+## Events
+
+- [Luma](https://luma.com/) — Modern event hosting, RSVPs, ticketing, and community calendars.
+- [EventLive](https://www.eventlive.pro/) — Simple private livestreaming platform for weddings and special events.
+
+[↑ Back to Top](#one-nomad)
 
 ## Finance
 
-- [klarna](https://www.klarna.com/us/)  
-- [affirm](https://www.affirm.com/)  
-- [snapfinance](https://snapfinance.com/)  
-- [afterpay](https://www.afterpay.com/en-US)
-- [Goldman Sachs PWM](https://pwm.gs.com/nam/en-us)
-- [Rothschild & Co](https://www.rothschildandco.com/)
-- [Lombard Odier](https://www.lombardodier.com/home.html)
-- [Pictet Wealth](https://www.pictet.com/us/en)
-- [Alpaca Markets](https://alpaca.markets/)
-- [Fincept](https://fincept.in/)    
+### Buy Now, Pay Later (BNPL)
+- [Klarna](https://www.klarna.com/us/) — Interest-free installment payment and shopping app.
+- [Affirm](https://www.affirm.com/) — Point-of-sale installment loans with transparent terms.
+- [Afterpay](https://www.afterpay.com/en-US) — Pay-in-4 installment service for online and in-store shopping.
+- [Snap Finance](https://snapfinance.com/) — Lease-to-own and installment financing for retail purchases.
 
-## Financial Markets and Trading  
+### Private Wealth Management
+- [Goldman Sachs Private Wealth Management](https://pwm.gs.com/nam/en-us) — Advisory and wealth management for ultra-high-net-worth clients.
+- [Rothschild & Co](https://www.rothschildandco.com/) — Global financial advisory, wealth, and asset management group.
+- [Lombard Odier](https://www.lombardodier.com/home.html) — Swiss private bank specializing in wealth and asset management.
+- [Pictet Wealth Management](https://www.pictet.com/us/en) — Geneva-based private banking and investment management firm.
 
-**Ratings and Data**
-- [ambest](https://web.ambest.com/home)
-- [spglobal](https://www.spglobal.com/en)
-- [moodys](https://www.moodys.com/)
-- [Stata](https://www.stata.com/) - Statistical software for data science, econometrics, and research analysis   
+### Brokerage APIs & FinTech
+- [Alpaca Markets](https://alpaca.markets/) — Developer-first brokerage API for algorithmic stock, options, and crypto trading.
+- [Fincept](https://fincept.in/) — Open-source financial analytics and market intelligence platform.
 
-**Platforms**  
-- [robinhood](http://www.robinhood.com/)  
-- [Webull](https://www.webull.com/)  
-- [masterworks](https://www.masterworks.io/)  
-- [Fundrise](https://fundrise.com/)
-- [forgeglobal](https://forgeglobal.com/) 
+[↑ Back to Top](#one-nomad)
 
-**Futures Trading**
-- [toponetrader](https://toponetrader.com/)
-- [topstep](https://www.topstep.com/)
-- [Lucid Trading](https://lucidtrading.com/)    
+## Financial Markets and Trading
 
-**Other Sites**  
-- [finbar](https://finbar.com/about)  
-- [Gurufocus](http://gurufocus.com/)
-- [Kronos](https://github.com/shiyu-coder/Kronos) - Open-source foundation model trained on financial candlestick (K-line) data for market forecasting
-- [Computershare](https://www.computershare.com/us) - Global stock transfer agent and share registry services
-- [Moneyshow](http://moneyshow.com/)  
-- [Optionalpha](http://optionalpha.com/)  
-- [Barchart](http://barchart.com/)
-- [SnapTrade](https://snaptrade.com/) - API platform for connecting trading and investment accounts to fintech applications
-- [Equity Clock — Commodities](https://charts.equityclock.com/category/commodities) - Seasonal charts and historical buy/sell timing analysis for commodity futures
-- [YFINet — Financial Network Platform](https://www.yfinet.com/)  
-- [Katusaresearch](http://katusaresearch.com/)  
-- [Tradingview](http://tradingview.com/)  
-- [Morningstar](http://morningstar.com/)
-- [financialjuice](https://www.financialjuice.com/home)
-- [Tipranks](http://tipranks.com/)  
-- [benzinga](https://m.benzinga.com/)  
-- [aidedtrade](https://www.aidedtrade.com/)  
-- [optionsizzle](https://www.optionsizzle.com/)  
-- [Memebergterminal](http://memebergterminal.com/)
-- [myfundedfutures](https://myfundedfutures.com/) 
-- [Stock charts](https://stockcharts.com/)  
-- [Quiverquant](https://www.quiverquant.com/)  
-- [markiteconomics](https://www.markiteconomics.com/Public/Release/PressReleases)  
-- [JPMorgan's guide to the markets](https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/guide-to-the-markets/?gclid=Cj0KCQjwmuiTBhDoARIsAPiv6L8DJBeVv95Nrus_ngA8FvwKzLyEwLxdl7oqErtMBj-UkxcSXWqWJHAaAqlXEALw_wcB&gclsrc=aw.ds)  
-- [Whale Wisdom](https://whalewisdom.com/)  
-- [finviz](http://www.finviz.com/)  
-- [tradingview](http://www.tradingview.com/)  
-- [chartmill](http://www.chartmill.com/)  
-- [tipranks](http://www.tipranks.com/)  
-- [tradingeconomics](http://www.tradingeconomics.com/)  
-- [optionsprofitcalculator](https://www.optionsprofitcalculator.com/)  
-- [bitwala](https://www.bitwala.com/)  
-- [Simplywallst](https://simplywall.st/)  
-- [Gurufocus](https://www.gurufocus.com/)  
-- [FRED](https://fred.stlouisfed.org/)  
-- [Quantconnect](https://www.quantconnect.com/)  
-- [Koyfin](https://www.koyfin.com/)  
-- [shiftsearch](https://www.shiftsearch.com/)  
+### Brokerages & Alternative Investing
+- [Robinhood](https://www.robinhood.com/) — Commission-free brokerage for stocks, ETFs, options, and crypto.
+- [Webull](https://www.webull.com/) — Commission-free trading platform with advanced charting for stocks, options, and futures.
+- [Autopilot](https://www.joinautopilot.com/landing) — Automated portfolio tracker that mirrors public politician and hedge fund trades.
+- [Fundrise](https://fundrise.com/) — Online platform for investing in private real estate, private credit, and venture funds.
+- [Masterworks](https://www.masterworks.io/) — Fractional investing platform for blue-chip fine art.
+- [Forge Global](https://forgeglobal.com/) — Marketplace for buying and selling shares of private pre-IPO companies.
+- [Bitwala](https://www.bitwala.com/) — European crypto and Bitcoin banking app.
+- [Computershare](https://www.computershare.com/us) — Global stock transfer agent and direct share registration services.
+
+### Futures Prop Firms
+- [Topstep](https://www.topstep.com/) — Futures proprietary trading firm offering funded trader evaluations.
+- [MyFundedFutures](https://myfundedfutures.com/) — Futures prop trading firm with funded account challenges.
+- [Top One Trader](https://toponetrader.com/) — Prop trading firm offering funded trading accounts.
+- [Lucid Trading](https://lucidtrading.com/) — Futures trading prop firm and education platform.
+
+### Charting, Screeners & Options Tools
+- [TradingView](https://www.tradingview.com/) — Industry-standard web charting platform and trader community.
+- [Finviz](https://www.finviz.com/) — Fast stock screener, market heatmaps, and financial visualizations.
+- [Koyfin](https://www.koyfin.com/) — Institutional-grade financial data, charting, and market analytics dashboard.
+- [StockCharts](https://stockcharts.com/) — Technical analysis charting tools and market indicators.
+- [Barchart](https://www.barchart.com/) — Real-time quotes, options screeners, and futures/commodities market data.
+- [ChartMill](https://www.chartmill.com/) — Technical and fundamental stock screener with trade setups.
+- [Option Alpha](https://optionalpha.com/) — Automated options trading bots and strategy backtesting.
+- [Options Profit Calculator](https://www.optionsprofitcalculator.com/) — Visual calculator for estimating options strategy profit and loss.
+- [OptionSizzle](https://www.optionsizzle.com/) — Options order flow, education, and trading strategies.
+- [Equity Clock (Commodities)](https://charts.equityclock.com/category/commodities) — Seasonal charts and historical timing analysis for commodity futures.
+- [AidedTrade](https://www.aidedtrade.com/) — Trading tools and market analysis platform.
+
+### Research, Analytics & Market News
+- [Morningstar](https://www.morningstar.com/) — Independent investment research, fund ratings, and portfolio analysis.
+- [GuruFocus](https://www.gurufocus.com/) — Value investing research, financial statements, and guru portfolio tracking.
+- [Simply Wall St](https://simplywall.st/) — Visual fundamental stock analysis and portfolio health reports.
+- [TipRanks](https://www.tipranks.com/) — Aggregates Wall Street analyst ratings, price targets, and insider trades.
+- [Quiver Quantitative](https://www.quiverquant.com/) — Alternative data tracking congressional trades, lobbying, and corporate flights.
+- [WhaleWisdom](https://whalewisdom.com/) — Tracks 13F filings and holdings of major hedge funds and institutional investors.
+- [FinancialJuice](https://www.financialjuice.com/home) — Real-time macro, forex, and breaking financial market news squawk.
+- [Benzinga](https://www.benzinga.com/) — Fast-moving stock market news, earnings alerts, and trading insights.
+- [Memeberg Terminal](https://memebergterminal.com/) — Retail sentiment tracker and social media stock mention analytics.
+- [Katusa Research](https://katusaresearch.com/) — Independent research focused on natural resources, energy, and commodities.
+- [MoneyShow](https://www.moneyshow.com/) — Financial conferences, webinars, and market commentary.
+- [Finbar](https://finbar.com/about) — Financial market tools and information platform.
+- [YFINet](https://www.yfinet.com/) — Financial network and market platform.
+- [ShiftSearch](https://www.shiftsearch.com/) — Financial search and market research tool.
+
+### Macro Data, Ratings & Institutional Research
+- [FRED](https://fred.stlouisfed.org/) — Federal Reserve Economic Data; 800,000+ US and international economic time series.
+- [Trading Economics](https://www.tradingeconomics.com/) — Global macroeconomic indicators, forecasts, and economic calendar.
+- [J.P. Morgan Guide to the Markets](https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/guide-to-the-markets/) — Quarterly visual chartbook covering global economies and asset classes.
+- [S&P Global](https://www.spglobal.com/en) — Credit ratings, benchmarks (S&P 500), and market intelligence.
+- [S&P Global PMI (Markit Economics)](https://www.markiteconomics.com/Public/Release/PressReleases) — Global Purchasing Managers' Index (PMI) economic releases.
+- [Moody's](https://www.moodys.com/) — Global credit ratings, risk research, and financial data.
+- [AM Best](https://web.ambest.com/home) — Global credit rating agency specializing in the insurance industry.
+- [Stata](https://www.stata.com/) — Statistical software for econometrics, data science, and quantitative research.
+
+### Quant, APIs & AI Forecasting
+- [QuantConnect](https://www.quantconnect.com/) — Open-source algorithmic trading engine and cloud backtesting platform.
+- [SnapTrade](https://snaptrade.com/) — API platform for connecting retail brokerage accounts to fintech apps.
+- [Kronos](https://github.com/shiyu-coder/Kronos) — Open-source foundation model trained on financial candlestick (K-line) data for market forecasting.
+
+[↑ Back to Top](#one-nomad)
 
 ## Fitness  
 
