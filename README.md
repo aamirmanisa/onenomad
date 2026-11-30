@@ -2464,475 +2464,548 @@ One Nomad is a comprehensive digital wiki that serves as a dynamic platform offe
 [↑ Back to Top](#one-nomad)
 
 
-## Smart Home     
-- [Home Assistant](https://www.home-assistant.io/) - open source home automation with many integrations
-- 
+## Smart Home
 
-**Products**  
-- [Kasa](https://www.kasasmart.com/us) - Security Cameras, Light Switches and Plugs
-- [Dreame X60 Max Ultra Complete](https://www.dreametech.com/products/x60-max-ultra-complete-robot-vacuum?gad_source=1&gad_campaignid=20585612283&gbraid=0AAAAABO4QZ9sARjWpovV95cqaDfu2uts8&gclid=EAIaIQobChMI-66HjdjAkgMV5jYIBR366DgVEAAYASAAEgK-a_D_BwE) - Ultra-slim robot vacuum and mop with 35,000Pa suction
-- [Sonoff](https://sonoff.tech/en-us)     
-  
-**Technology**  
-- [Zigbee](https://csa-iot.org/all-solutions/zigbee/)  
-- [Matter](https://csa-iot.org/all-solutions/matter/)  
-- [Aliro](https://csa-iot.org/all-solutions/aliro/)
+### Platforms
+- [Home Assistant](https://www.home-assistant.io/) — Open-source, local-first home automation platform supporting thousands of integrations.
 
-## Social 
+### Products
+- [Kasa Smart](https://www.kasasmart.com/us) — Affordable smart plugs, light switches, bulbs, and security cameras by TP-Link.
+- [SONOFF](https://sonoff.tech/en-us) — DIY smart home relays, switches, sensors, and Zigbee/Matter devices.
+- [Dreame X60 Max Ultra Complete](https://www.dreametech.com/products/x60-max-ultra-complete-robot-vacuum) — Ultra-slim robot vacuum and mop with 35,000Pa suction.
 
-**Reddit Channels**
--  [r/FREEMEDIAHECKYEAH](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/index/)
--  [r/BuyItForLife](https://www.reddit.com/r/BuyItForLife/)     
+### Protocols & Standards
+- [Matter](https://csa-iot.org/all-solutions/matter/) — Open, interoperable smart home connectivity standard backed by major ecosystems.
+- [Zigbee](https://csa-iot.org/all-solutions/zigbee/) — Low-power, local mesh wireless protocol widely used for smart sensors and lighting.
+- [Aliro](https://csa-iot.org/all-solutions/aliro/) — Standardized digital access protocol for smart locks and mobile credentials.
 
-**Reddit Threads**
-- [What free software is so good you can't believe it's actually available for free?](https://www.reddit.com/r/NoStupidQuestions/comments/1cdil2i/what_free_software_is_so_good_you_cant_believe/)
-- [Piracy Megathread](https://www.reddit.com/r/Piracy/wiki/megathread/)
-- [Reddit Free Media Resource Guide](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/index/#wiki_.1F4FA_movies_.2F_tv_.2F_anime_.2F_sports)
-- [Reddit — Best Free Software Recommendations](https://www.reddit.com/r/NoStupidQuestions/comments/1cdil2i/what_free_software_is_so_good_you_cant_believe/)
-- [Reddit — Open Directories Community](https://www.reddit.com/r/opendirectories/?captcha=1)
+[↑ Back to Top](#one-nomad)
 
-**Discord** 
-- [Disboard](https://disboard.org/) - discover discord channels     
+
+
+## Social
+
+### Subreddits & Wikis
+- [r/FREEMEDIAHECKYEAH Wiki](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/index/) — Community-maintained index of free media, streaming, software, and tools.
+- [r/BuyItForLife](https://www.reddit.com/r/BuyItForLife/) — Community dedicated to durable, long-lasting products worth buying once.
+- [r/opendirectories](https://www.reddit.com/r/opendirectories/) — Community for discovering publicly accessible web directories and archives.
+- [r/Piracy Megathread](https://www.reddit.com/r/Piracy/wiki/megathread/) — Community-curated guide and directory of piracy resources.
+
+### Notable Reddit Threads
+- [Best Free Software Recommendations (r/NoStupidQuestions)](https://www.reddit.com/r/NoStupidQuestions/comments/1cdil2i/what_free_software_is_so_good_you_cant_believe/) — Popular thread highlighting standout free software across categories.
+
+### Discord
+- [Disboard](https://disboard.org/) — Public directory for discovering and joining Discord servers by topic.
+
+[↑ Back to Top](#one-nomad)
+
+
 
 ## Sports
 
-**News**  
-- [athletic](https://www.nytimes.com/athletic/)  
-- [Ringer](https://www.theringer.com/)  
+### Sports News & Journalism
+- [The Athletic](https://www.nytimes.com/athletic/) — In-depth sports journalism, analysis, and beat reporting from The New York Times.
+- [The Ringer](https://www.theringer.com/) — Sports, pop culture, and tech commentary, articles, and podcasts.
 
-**Streaming**  
-- [crichd.tv](http://crichd.tv/)  
-- [firstrowsportș](https://xn--firstrowsport-8xe.eu/)  
-- [livetv](http://livetv.sx/)  
-- [streamed](https://streamed.pk/) **
-- [sportsbite](https://sportsbite.lol/)   
-- [sportsurge](https://v2.sportsurge.net/home5/)
-- [timstreams](https://timstreams.site/)
-- [streameast](https://v2.streameast.ga/)
-- [moviebite](https://sports.moviebite.cc/)
-- [bintv](https://www.bintv.fun/)
-- [ppv](https://ppv.to/) **
-- [dlhd](https://dlhd.link/)
-- [sport71](https://beta.sport71.pro/)
-- [watchfooty](https://www.watchfooty.st/en)
-- [ntvstream](https://ntvstream.cx/)
-- [watchsports](https://watchsports.to/)
-- [MutStreams](https://mutstreams.live/) - Free live sports streaming site for NFL, NBA, NHL, MLB, UFC, and more
-- [sportyhunter](https://sportyhunter.com/)    
+### Live Sports Streaming (Unofficial)
+- [Streamed](https://streamed.pk/) — Live sports streaming aggregator.
+- [SportSurge](https://v2.sportsurge.net/home5/) — Live sports stream directory for NFL, NBA, UFC, F1, and more.
+- [StreamEast](https://v2.streameast.ga/) — Live sports streaming site for major US and international leagues.
+- [MutStreams](https://mutstreams.live/) — Free live sports streaming for NFL, NBA, NHL, MLB, and UFC.
+- [PPV.to](https://ppv.to/) — Free pay-per-view and live sports event streams.
+- [DLHD](https://dlhd.link/) — 24/7 live sports and TV channel streams.
+- [WatchFooty](https://www.watchfooty.st/en) — Live football/soccer match streams.
+- [WatchSports](https://watchsports.to/) — Multi-sport live streaming directory.
+- [SportsBite](https://sportsbite.lol/) — Live sports streaming links.
+- [MovieBite Sports](https://sports.moviebite.cc/) — Live sports stream aggregator.
+- [TimStreams](https://timstreams.site/) — Live sports streams.
+- [BinTV](https://www.bintv.fun/) — Live sports and TV streaming.
+- [Sport71](https://beta.sport71.pro/) — Live sports streaming site.
+- [NTVStream](https://ntvstream.cx/) — Live sports and TV channel streams.
+- [SportyHunter](https://sportyhunter.com/) — Live sports stream index.
+- [CricHD](http://crichd.tv/) — Live cricket and international sports streams.
+- [LiveTV](http://livetv.sx/) — Live sports streams, highlights, and schedules.
+- [FirstRowSports](https://xn--firstrowsport-8xe.eu/) — Live sports streaming directory.
+
+[↑ Back to Top](#one-nomad)
+
+
+
 
 ## Startup Investment and Crowdfunding
 
-**Investments**  
-- [startengine](https://www.startengine.com/)  
-- [republic](https://republic.com/)  
-- [wefunder](https://wefunder.com/)  
-- [seedinvest](https://www.seedinvest.com/)  
-- [angellist](https://www.angellist.com/)  
-- [microventures](https://microventures.com/)  
-- [crowdcube](https://www.crowdcube.com/) - European  
-- [ourcrowd](https://www.ourcrowd.com/)
-- [IdeaBrowser](https://www.ideabrowser.com/) - Startup idea discovery platform with trending ideas, market data, validation scores, and go-to-market tactics
-- [fundersclub](https://fundersclub.com/)   
-- [equityzen](https://equityzen.com/) - private companies
-- [Loot Drop — Failed Startup Ideas Directory](https://loot-drop.vercel.app/)    
+### Equity Crowdfunding & Private Investing
+- [StartEngine](https://www.startengine.com/) — Equity crowdfunding platform for retail investors to invest in private startups.
+- [Republic](https://republic.com/) — Private investing platform spanning startups, real estate, and crypto.
+- [Wefunder](https://wefunder.com/) — Public benefit corporation enabling anyone to invest in early-stage startups.
+- [AngelList](https://www.angellist.com/) — Venture capital, syndicates, and fund infrastructure for accredited investors and startups.
+- [EquityZen](https://equityzen.com/) — Secondary marketplace for buying pre-IPO shares of late-stage private companies.
+- [MicroVentures](https://microventures.com/) — Equity crowdfunding and venture capital investing platform.
+- [OurCrowd](https://www.ourcrowd.com/) — Global venture investing platform for accredited investors.
+- [FundersClub](https://fundersclub.com/) — Online venture capital fund investing in early-stage tech startups.
+- [Crowdcube](https://www.crowdcube.com/) — Leading European equity crowdfunding platform.
+- [SeedInvest](https://www.seedinvest.com/) — Startup equity crowdfunding platform *(acquired by StartEngine)*.
 
-**Crowdfunding**  
-- [kickstarter](https://www.kickstarter.com/)  
-- [indiegogo](https://www.indiegogo.com/)  
-- [patreon](https://www.patreon.com/)  
-- [fundrazr](https://fundrazr.com/)  
-- [fundly](https://fundly.com/)  
-- [gofundme](https://www.gofundme.com/)
+### Reward & Donation Crowdfunding
+- [Kickstarter](https://www.kickstarter.com/) — All-or-nothing reward crowdfunding platform for creative and hardware projects.
+- [Indiegogo](https://www.indiegogo.com/) — Crowdfunding marketplace for tech gadgets, design, and creative campaigns.
+- [GoFundMe](https://www.gofundme.com/) — Personal, medical, and charitable fundraising platform.
+- [Patreon](https://www.patreon.com/) — Recurring membership and patronage platform for creators.
+- [FundRazr](https://fundrazr.com/) — Crowdfunding platform for nonprofits, personal causes, and social impact.
+- [Fundly](https://fundly.com/) — Online fundraising platform for individuals, teams, and charities.
+
+### Startup Research & Ideas
+- [IdeaBrowser](https://www.ideabrowser.com/) — Startup idea discovery platform with trending niches, market data, and validation scores.
+- [Loot Drop](https://loot-drop.vercel.app/) — Directory and post-mortems of failed startup ideas.
+
+[↑ Back to Top](#one-nomad)
+
+
 
 ## Tech
 
-- [iyo](https://www.iyo.audio/) - the world's first audio computer
-- [x.company](https://x.company/) - bring sci-fi ideas into reality - Google
-- [ASML](https://www.asml.com/en) - the world's supplier to the semiconductor industry
-- [nuro](https://www.nuro.ai/)
-- [meanwell](https://www.meanwell.com/index.aspx) - over 10,000 models of standard power supply products
-- [MagicDVR — DVR Software Downloads](https://www.magicdvr.com/downloads/)
-- [KiCad](https://www.kicad.org/)
-- [Rockbox](https://www.rockbox.org/)
-- [OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer)
-- [Eazao](https://www.eazao.com/)
-- [ELEGOO](https://www.elegoo.com)
-- [Barcode Generator](https://www.barcodesinc.com/generator/index.php?srsltid=AfmBOoprL7uMD5BjzesGQpvSDWD51R4ecNCxBB0v4kvAe8olLwAp421F)  
-- [Heretic Launcher](https://github.com/p-e-w/heretic)
-- [CyberDeck — Carbon Computers Collection](https://carboncomputers.us/collections/cyberdeck)
-- [Artefacto — Augmented Reality Platform](https://www.artefacto.com/default)
-- [CPU Benchmark — Intel Core 7 150U](https://www.cpubenchmark.net/cpu.php?cpu=Intel+Core+7+150U&id=5944) - PassMark CPU benchmark results and comparison data
-- [ladybird](https://ladybird.org/) - A truly independent web browser
-- [Cap Recorder](https://github.com/CapSoftware/cap)
-- [tinygrad](https://tinygrad.org/) - fastest growing neural network framework 
-- [Awesome Codex Skills](https://github.com/ComposioHQ/awesome-codex-skills)
-- [Ito Markets](https://github.com/Ito-Markets)
-- [Everything Claude Code](https://github.com/affaan-m/everything-claude-code)
-- [BuildCores](https://www.buildcores.com/) - Browser-based 3D PC part picker with compatibility checking and price comparison
-- [AirLLM](https://github.com/lyogavin/airllm)
-- [aria2](https://github.com/aria2/aria2/)
-- [SignPath](https://signpath.io/)
-- [CheckVibe](https://checkvibe.dev/)
-- [Ruflo](https://github.com/ruvnet/ruflo)
-- [Proxmox VE](https://www.proxmox.com/en/)
-- [Jekyll Docs](https://jekyllrb.com/docs/)
-- [Shlink](https://shlink.io/)
-- [MiniMax Agent](https://agent.minimax.io/?ref=producthunt)
-- [NetBird](https://netbird.io/pricing#on-prem)
-- [Zed](https://zed.dev/) - Your last next editor    
-- [Chatterbox AI](https://github.com/resemble-ai/chatterbox)
-- [GNU Emacs](https://www.gnu.org/software/emacs/)   
-- [Waveshare 13.3" E-Paper HAT+ (E)](https://www.waveshare.com/product/displays/e-paper/13.3inch-e-paper-hat-plus-e.htm) - Full color 1600×1200 E-Ink display for Raspberry Pi
-- [Seeed Studio](https://www.seeedstudio.com/)    
+### Hardware, Companies & Frontier Tech
+- [ASML](https://www.asml.com/en) — World's sole supplier of EUV lithography machines for advanced semiconductor manufacturing.
+- [X (The Moonshot Factory)](https://x.company/) — Alphabet's R&D lab developing moonshot technologies.
+- [Framework](https://frame.work/) — Modular, upgradeable, and fully repairable laptops and desktop hardware.
+- [Nuro](https://www.nuro.ai/) — Autonomous driving and self-driving delivery vehicle technology company.
+- [IYO](https://www.iyo.audio/) — Audio computer and AI wearable hardware company.
+- [MEAN WELL](https://www.meanwell.com/index.aspx) — Global manufacturer of 10,000+ standard switching power supply models.
+- [PiKVM](https://pikvm.org/products/) — Open-source Raspberry Pi-based KVM-over-IP for remote BIOS-level server control.
+- [Carbon Computers (CyberDeck)](https://carboncomputers.us/collections/cyberdeck) — Custom portable cyberdeck computers and rugged enclosures.
+- [Artefacto](https://www.artefacto.com/default) — Augmented reality (AR) and 3D visualization platform.
 
-**Shopping Sites** 
-- [apple education](https://www.apple.com/us-edu/store)  
-- [bhphotovideo](https://www.bhphotovideo.com/)  
-- [newegg](https://www.newegg.com/)  
-- [microcenter](https://www.microcenter.com/)  
-- [swappa](https://swappa.com/)  
-- [digikey](https://www.digikey.com/)  
-- [anker](https://www.anker.com/)  
-- [esr](https://www.esrtech.com/)
-- [moment](https://www.shopmoment.com/) - camera & phone accessories
-- [fractal design](https://www.fractal-design.com/) - Gaming & PC Hardware
+### PC Building, Software & Self-Hosting
+- [Proxmox VE](https://www.proxmox.com/en/) — Open-source enterprise virtualization platform for VMs and LXC containers.
+- [NetBird](https://netbird.io/) — Open-source WireGuard-based zero-trust mesh VPN.
+- [Zed](https://zed.dev/) — High-performance, multiplayer code editor written in Rust.
+- [GNU Emacs](https://www.gnu.org/software/emacs/) — Extensible, customizable open-source text editor and computing environment.
+- [Ladybird](https://ladybird.org/) — Truly independent, open-source web browser built from scratch.
+- [aria2](https://github.com/aria2/aria2/) — Lightweight, multi-protocol, multi-source command-line download utility.
+- [Shlink](https://shlink.io/) — Self-hosted open-source URL shortener with analytics.
+- [Jekyll](https://jekyllrb.com/docs/) — Simple, blog-aware static site generator written in Ruby.
+- [tinygrad](https://tinygrad.org/) — Lightweight, minimalist deep learning framework by George Hotz.
+- [Chatterbox AI](https://github.com/resemble-ai/chatterbox) — Open-source text-to-speech model by Resemble AI.
+- [Awesome Codex Skills](https://github.com/ComposioHQ/awesome-codex-skills) — Curated list of skills and workflows for OpenAI Codex.
+- [Rockbox](https://www.rockbox.org/) — Open-source replacement firmware for digital audio players.
+- [SignPath](https://signpath.io/) — Automated code-signing platform for software supply chain security.
+- [CheckVibe](https://checkvibe.dev/) — Automated security and quality scanner for web apps.
+- [BuildCores](https://www.buildcores.com/) — Browser-based 3D PC part picker with compatibility checks and price comparisons.
+- [PassMark CPU Benchmarks](https://www.cpubenchmark.net/) — Comprehensive CPU performance benchmarks and comparison charts.
+- [Barcode Generator](https://www.barcodesinc.com/generator/index.php) — Free online barcode image generator.
+- [MagicDVR](https://www.magicdvr.com/downloads/) — DVR surveillance software downloads.
+- [Ito Markets](https://github.com/Ito-Markets) — Open-source GitHub organization and projects.
 
-** Printed Circuit Boards & Parts**
-- [jlcpcb](https://jlcpcb.com/)
-- [pcbway](https://www.pcbway.com/)
-- [digikey](https://www.digikey.com/)
-- [mechanicalkeyboards](https://mechanicalkeyboards.com/)
-- [oshpark](https://oshpark.com/)
-- [shapeways](https://www.shapeways.com/)
-- [bambulab](https://us.store.bambulab.com/) - 3d printer
-- [inland printer filament](https://www.microcenter.com/product/611544/inland-175mm-pla-3d-printer-filament-10-kg-(22-lbs)-spool-white) - for 3d printer
-- [btf-lighting](https://www.btf-lighting.com/) - led light strips
-- [quinled](https://quinled.info/) - leds
+### Electronics, PCBs, 3D Printing & LEDs
+- [DigiKey](https://www.digikey.com/) — Major global electronic components distributor.
+- [JLCPCB](https://jlcpcb.com/) — Fast, low-cost PCB manufacturing, SMT assembly, and 3D printing.
+- [PCBWay](https://www.pcbway.com/) — Custom PCB prototyping, assembly, and CNC machining.
+- [OSH Park](https://oshpark.com/) — US-based community PCB fabrication service known for purple boards.
+- [KiCad](https://www.kicad.org/) — Free, open-source electronics design automation (EDA) suite for schematics and PCBs.
+- [Seeed Studio](https://www.seeedstudio.com/) — Open-source hardware, IoT modules, and Raspberry Pi/Arduino accessories.
+- [Waveshare 13.3" E-Paper HAT+](https://www.waveshare.com/product/displays/e-paper/13.3inch-e-paper-hat-plus-e.htm) — Full-color 1600×1200 E-Ink display module for Raspberry Pi.
+- [Bambu Lab](https://us.store.bambulab.com/) — High-speed consumer and prosumer 3D printers and multi-color AMS systems.
+- [ELEGOO](https://www.elegoo.com/) — Resin and FDM 3D printers, laser engravers, and Arduino kits.
+- [Eazao](https://www.eazao.com/) — Ceramic and clay 3D printers.
+- [OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer) — Open-source G-code slicer for Bambu, Klipper, and Marlin 3D printers.
+- [Inland PLA Filament (Micro Center)](https://www.microcenter.com/product/611544/inland-175mm-pla-3d-printer-filament-10-kg-(22-lbs)-spool-white) — Affordable 1.75mm PLA 3D printer filament.
+- [BTF-LIGHTING](https://www.btf-lighting.com/) — Addressable LED strips, controllers, and power supplies.
+- [QuinLED](https://quinled.info/) — DIY and pre-assembled ESP32 addressable LED controllers for WLED.
 
-**Mapping**
-- [madmapper](https://madmapper.com/)     
-- [VPT8](https://hcgilje.wordpress.com/vpt/)
-- [lazylighting](https://www.lazylighting.com/)      
+### Tech Shopping & Accessories
+- [Micro Center](https://www.microcenter.com/) — Premier US retail store for PC parts, bundles, 3D printers, and electronics.
+- [B&H Photo Video](https://www.bhphotovideo.com/) — Trusted retailer for cameras, audio gear, computers, and pro electronics.
+- [Newegg](https://www.newegg.com/) — Online retailer for PC components, laptops, and gaming hardware.
+- [Swappa](https://swappa.com/) — Safe peer-to-peer marketplace for buying and selling used phones, laptops, and tech.
+- [Apple Education Store](https://www.apple.com/us-edu/store) — Official Apple discounted pricing for students and educators.
+- [Fractal Design](https://www.fractal-design.com/) — Scandinavian minimalist PC cases, power supplies, and cooling hardware.
+- [MechanicalKeyboards.com](https://mechanicalkeyboards.com/) — Specialty retailer for mechanical keyboards, switches, and keycaps.
+- [Anker](https://www.anker.com/) — Charging cables, GaN wall chargers, power banks, and audio accessories.
+- [ESR](https://www.esrtech.com/) — MagSafe phone cases, chargers, screen protectors, and tablet accessories.
+- [Moment](https://www.shopmoment.com/) — Mobile photography lenses, camera bags, and creator accessories.
 
+### Projection Mapping & Lighting
+- [MadMapper](https://madmapper.com/) — Professional video projection mapping and DMX/LED lighting software.
+- [VPT 8](https://hcgilje.wordpress.com/vpt/) — Free multi-purpose realtime video projection mapping tool.
+- [LazyLighting](https://www.lazylighting.com/) — Lighting design and control resources.
+
+[↑ Back to Top](#one-nomad)
+
+
+   
 ## Tools
 
-- [ifixit](https://www.ifixit.com/) - free repair manual  
+### Repair Guides & Testing
+- [iFixit](https://www.ifixit.com/) — Free crowdsourced repair manuals, teardown guides, and precision repair tools.
+- [Project Farm Catalog](https://catalog.project-farm.com/) — Searchable catalog of tools and products independently tested by Project Farm.
 
-**Home Tools**  
-- [ryobi](https://www.ryobitools.com/)  
-- [dewalt](https://www.dewalt.com/)  
-- [craftsman](https://www.craftsman.com/)  
-- [milwaukeetool](https://www.milwaukeetool.com/)
-- [Project Farm Catalog](https://catalog.project-farm.com/) - Catalog of tools and products tested by Project Farm
-- [stanleytools](https://www.stanleytools.com/)  
-- [acmetools](https://www.acmetools.com/)  
-- [Hilti](https://www.hilti.com/)
-- [hychika](https://hychika.com/)
-- [Acme Tools](https://www.acmetools.com/)   
-- [rubi](https://www.rubi.com/us)
-- [corona](https://coronatools.com/)
-- [leatherman](https://www.leatherman.com/)      
+### Power, Hand & Garden Tools
+- [Milwaukee Tool](https://www.milwaukeetool.com/) — Heavy-duty cordless power tools (M18/M12), hand tools, and Packout storage.
+- [DeWalt](https://www.dewalt.com/) — Industrial power tools, batteries, and jobsite accessories.
+- [Hilti](https://www.hilti.com/) — Commercial-grade construction power tools, fasteners, and anchoring systems.
+- [Ryobi](https://www.ryobitools.com/) — Budget-friendly DIY cordless power tools and lawn equipment (ONE+ system).
+- [Craftsman](https://www.craftsman.com/) — Classic hand tools, mechanics tool sets, and garage storage.
+- [Stanley](https://www.stanleytools.com/) — Hand tools, tape measures, utility knives, and jobsite hardware.
+- [Leatherman](https://www.leatherman.com/) — Iconic USA-made multi-tools and pocket tools.
+- [RUBI](https://www.rubi.com/us) — Professional tile cutters, diamond blades, and masonry tools.
+- [Corona Tools](https://coronatools.com/) — Pruners, shears, and heavy-duty lawn and garden hand tools.
+- [HYCHIKA](https://hychika.com/) — Affordable DIY power tools and home improvement kits.
+- [Acme Tools](https://www.acmetools.com/) — Major online retailer for professional power tools and equipment.
 
-**Knife Sharpener**  
-- [speedysharp](https://www.speedysharp.com/)  
-- [knifeaid](https://knifeaid.com/)
+### Knife Sharpeners & Services
+- [Speedy Sharp](https://www.speedysharp.com/) — Compact carbide hand sharpener for knives, axes, and garden blades.
+- [Knife Aid](https://knifeaid.com/) — Mail-in professional knife sharpening service.
 
-## Toys and Games    
+[↑ Back to Top](#one-nomad)
 
-- [Lego](https://www.lego.com/en-us)  
-- [Mattel](https://shop.mattel.com/) - Toys Manufacturer  
-- [Hasbro](https://shop.hasbro.com/) - Toys Manufacturer   
 
-**Board and Card Games**  
-- [Monopoly](https://shop.hasbro.com/all-products?&brand=monopoly)  
-- [Catan](https://www.catan.com/)  
-- [Cards Against Humanity](https://www.cardsagainsthumanity.com/)  
-- [Sequence](https://www.amazon.com/SEQUENCE-Original-SEQUENCE-Folding-Packaging/dp/B00000IVAK/ref=zg_bs_g_166225011_d_sccl_11/131-1685425-9243226?psc=1)  
-- [Blank Slate](https://www.amazon.com/BLANK-SLATETM-Family-Friendly-Association/dp/B07G2VHPRW/ref=zg_bs_g_166225011_d_sccl_19/131-1685425-9243226?th=1)  
-- [Hedbanz](https://www.amazon.com/Hedbanz-Picture-Guessing-Games-Families/dp/B0BRYH5FJ8/ref=zg_bs_g_166225011_d_sccl_30/131-1685425-9243226?th=1)  
-- [Telestrations](https://www.amazon.com/USAopoly-Telestrations-Original-Hilarious-Telephone/dp/B001SN8GF4/ref=zg_bs_g_166225011_d_sccl_5/131-1685425-9243226?th=1)  
-- [Monopoly Deal](https://www.amazon.com/MONOPOLY-Quick-Playing-Christmas-Stocking-Exclusive/dp/B00NQQTZCO/ref=zg_bs_g_19431299011_d_sccl_11/131-1685425-9243226?psc=1)  
-- [Ransom Notes](https://www.amazon.com/Ransom-Notes-Ridiculous-Magnet-Party/dp/B09F9XMRG5/ref=zg_bs_g_19431299011_d_sccl_13/131-1685425-9243226?th=1)  
 
-**Couple Games**  
-- [Date Night Ideas](https://www.amazon.com/Romantic-Couples-Gift-Adventurous-Girlfriend/dp/B08YWP5QRF/ref=zg_bs_g_19431299011_d_sccl_20/131-1685425-9243226?psc=1)  
-- [Let's Get Deep](https://www.amazon.com/Relatable-Question-Valentines-Girlfriend-Intimacy/dp/B08PQ14F57/ref=zg_bs_g_19431299011_d_sccl_34/131-1685425-9243226?th=1)  
-- [Risky Couples](https://www.amazon.com/RISKY-COUPLES-Questions-Anniversary-Valentines/dp/B0BPHYHSYK/ref=zg_bs_g_19431299011_d_sccl_9/131-1685425-9243226?psc=1)  
-- [Tell Me More](https://www.amazon.com/Tell-More-Conversation-Questions-Connection/dp/B0BNK3FJTX/ref=zg_bs_g_19431299011_d_sccl_13/131-1685425-9243226?th=1)  
-- [BestSelf Intimacy](https://www.amazon.com/Intimacy-Deck-BestSelf-Conversation-Vulnerability/dp/B07W1PVNFC/ref=zg_bs_g_19431299011_d_sccl_22/131-1685425-9243226?th=1)  
-- [SERVD](https://www.amazon.com/SERVD-Couples-Hilarious-Real-Life-Card/dp/B0CMH4D26L/ref=zg_bs_g_19431299011_d_sccl_24/131-1685425-9243226?th=1)
+
+## Toys and Games
+
+### Toy Manufacturers
+- [LEGO](https://www.lego.com/en-us) — Iconic interlocking building bricks and collector sets.
+- [Mattel](https://shop.mattel.com/) — Major toy manufacturer behind Hot Wheels, Barbie, Fisher-Price, and UNO.
+- [Hasbro](https://shop.hasbro.com/) — Toy and board game manufacturer behind Monopoly, Nerf, and Transformers.
+
+### Board & Card Games
+- [Catan](https://www.catan.com/) — Classic strategy board game of resource trading and settlement building.
+- [Monopoly](https://shop.hasbro.com/all-products?&brand=monopoly) — Classic real-estate trading board game.
+- [Monopoly Deal](https://www.amazon.com/dp/B00NQQTZCO) — Fast-paced 15-minute card game version of Monopoly.
+- [Sequence](https://www.amazon.com/dp/B00000IVAK) — Strategy board and card game of forming five-in-a-row sequences.
+- [Cards Against Humanity](https://www.cardsagainsthumanity.com/) — Irreverent adult fill-in-the-blank party card game.
+- [Blank Slate](https://www.amazon.com/dp/B07G2VHPRW) — Family-friendly word-association party game.
+- [Telestrations](https://www.amazon.com/dp/B001SN8GF4) — Drawing-and-guessing telephone party game.
+- [Ransom Notes](https://www.amazon.com/dp/B09F9XMRG5) — Word-magnet comedy party game.
+- [Hedbanz](https://www.amazon.com/dp/B0BRYH5FJ8) — Quick-question picture-guessing game for families.
+
+### Couple Games
+- [SERVD](https://www.amazon.com/dp/B0CMH4D26L) — Real-life action card game played throughout everyday routines.
+- [BestSelf Intimacy Deck](https://www.amazon.com/dp/B07W1PVNFC) — Conversation cards designed to deepen connection and vulnerability.
+- [Let's Get Deep](https://www.amazon.com/dp/B08PQ14F57) — Tiered icebreaker, deep, and deeper relationship question cards.
+- [Tell Me More](https://www.amazon.com/dp/B0BNK3FJTX) — Conversation starter card deck for couples.
+- [Risky Couples](https://www.amazon.com/dp/B0BPHYHSYK) — Bold question and prompt card game for date nights.
+- [Date Night Ideas](https://www.amazon.com/dp/B08YWP5QRF) — Scratch-off and prompt card ideas for adventurous date nights.
+
+[↑ Back to Top](#one-nomad)
+
 
 ## Travel
 
-**Points Search**
-- [pointsyeah](https://www.pointsyeah.com/) - Free multi date real-time search of 200+ airlines with points and miles in 20 seconds
-- [pointspath](https://pointspath.com/) - the best price for travel
-- [awardtool](https://www.awardtool.com/) - discover award avaliability
-- [pointhound](https://www.pointhound.com/)
-- [roame](https://roame.travel/)
-- [monkeymiles](https://monkeymiles.boardingarea.com/) 
-- [point.me](https://www.point.me/?source=juicy-miles)  
+### Award & Points Search
+- [PointsYeah](https://www.pointsyeah.com/) — Fast, real-time multi-date award flight search across 200+ airlines.
+- [point.me](https://www.point.me/) — Step-by-step award flight search engine for points and miles redemptions.
+- [Roame](https://roame.travel/) — Live award flight search and alert tool for credit card points.
+- [AwardTool](https://www.awardtool.com/) — Multi-airline award seat availability search engine.
+- [PointHound](https://www.pointhound.com/) — Beginner-friendly points and miles flight search engine.
+- [Points Path](https://pointspath.com/) — Browser extension showing points prices directly inside Google Flights.
+- [Rooms.aero](https://rooms.aero/) — Search engine for finding hotel award night availability with points.
+- [AwardMapper](https://awardmapper.com/) — Map-based directory of hotel loyalty properties and point tiers.
+- [Monkey Miles](https://monkeymiles.boardingarea.com/) — Points, miles, and award travel blog.
+
+### Flights
+- [Google Flights](https://www.google.com/travel/flights) — Fast flight search engine with price tracking and flexible date grids.
+- [ITA Matrix](https://matrix.itasoftware.com/search) — Power-user airfare search engine for complex routing and fare codes.
+- [Skyscanner](https://www.skyscanner.com/) — Global flight, hotel, and car rental meta-search engine.
+- [Kayak](https://www.kayak.com/) — Travel search engine comparing flights, stays, and car rentals.
+- [Going](https://www.going.com/) — Cheap flight deal alerts and mistake fares *(formerly Scott's Cheap Flights)*.
+- [Skiplagged](https://skiplagged.com/) — Flight search engine highlighting hidden-city ticketing deals.
+- [Cheapflights](https://www.cheapflights.com/) — Flight deal comparison and fare search site.
+- [FlightHub](https://www.flighthub.com/) — Online travel agency for comparing and booking airfare.
+- [Autopilot](https://www.withautopilot.com/) — Automated travel price-drop monitoring and rebooking service.
+- [FlightConnections](https://www.flightconnections.com/) — Interactive global map of all direct airline routes worldwide.
+- [ExpertFlyer](https://www.expertflyer.com/) — Pro tool for seat maps, fare classes, and upgrade/award alerts.
+- [SeatGuru](https://seatguru.com/) — Airline seat maps and reviews *(archived/no longer actively updated)*.
+
+### Hotels, Resorts & Vacation Rentals
+- [Booking.com](https://www.booking.com/) — Global hotel, apartment, and accommodation booking platform.
+- [Expedia](https://www.expedia.com/) — Full-service online travel agency for hotels, flights, and bundles.
+- [Hotels.com](https://www.hotels.com/) — Hotel booking platform with loyalty rewards.
+- [Airbnb](https://www.airbnb.com/) — Short-term vacation rentals, unique stays, and local experiences.
+- [Vrbo](https://www.vrbo.com/) — Whole-home vacation rentals for families and groups.
+- [HiChee](https://hichee.com/) — Compares identical vacation rentals across Airbnb, Vrbo, and Booking.com.
+- [HotelSlash](https://www.hotelslash.com/) — Finds lower hotel rates and tracks price drops after booking.
+- [Costco Travel](https://www.costcotravel.com/) — Member-exclusive vacation packages, resorts, cruises, and rental cars.
+- [Tripadvisor](https://www.tripadvisor.com/) — Traveler reviews, hotel ratings, and restaurant recommendations.
+- [Postcard Cabins (Getaway)](https://getaway.house/) — Minimalist off-grid tiny cabin getaways near major US cities.
+
+### Luxury Hotels, Private Aviation & Concierge
+- [Aman](https://www.aman.com/) — Ultra-luxury secluded resorts and wellness sanctuaries worldwide.
+- [Four Seasons](https://www.fourseasons.com/) — Iconic global luxury hotel and resort brand.
+- [Six Senses](https://www.sixsenses.com/en) — Sustainable luxury wellness resorts and spas.
+- [Mandarin Oriental](https://www.mandarinoriental.com/) — Luxury five-star hotels and resorts known for Asian hospitality.
+- [One&Only Resorts](https://www.oneandonlyresorts.com/) — Ultra-luxury beach, nature, and urban resorts.
+- [Belmond](https://www.belmond.com/) — Luxury hotels, iconic rail journeys (Orient Express), and river cruises.
+- [Quintessentially](https://www.quintessentially.com/) — Members-only global luxury lifestyle and travel concierge.
+- [Skylark](https://skylark.com/) — Luxury hotel booking platform with VIP perks and travel advisors.
+- [Cuvée](https://www.cuvee.com/) — Curated private luxury villas, chalets, and bespoke experiences.
+- [JSX](https://www.jsx.com/) — Hop-on semi-private jet service operating out of private terminals.
+- [XO](https://flyxo.com/) — Private jet charter and shared-flight booking platform.
+- [Amalfi Jets](https://www.amalfijets.com/) — Global private jet charter and jet card brokerage.
+- [Villiers Jets](https://www.villiersjets.com/) — Private jet charter marketplace comparing global operators.
+- [Victor](https://www.flyvictor.com/en-us/) — On-demand private jet charter platform.
+- [Blacklane](https://www.blacklane.com/en/) — Global chauffeur service and executive airport transfers.
+- [Rocky Mountaineer](https://www.rockymountaineer.com/) — Luxury glass-dome sightseeing train through the Canadian Rockies and US Southwest.
+- [Explora Journeys](https://explorajourneys.com/us/en) — Ultra-luxury European ocean travel and yacht-style cruises.
+- [OpenPoint](https://openpoint.co/#/main/) — Luxury travel and private aviation concierge.
+
+### Car Rentals & Ground Transportation
+- [AutoSlash](https://www.autoslash.com/) — Automatically applies coupons and tracks price drops on rental cars.
+- [Turo](https://turo.com/) — Peer-to-peer car sharing marketplace for renting local vehicles.
+- [Enterprise](https://www.enterprise.com/en/home.html) — Major global car rental agency.
+- [Hertz](https://www.hertz.com/rentacar/reservation/) — Major international car rental provider.
+- [Avis](https://www.avis.com/en/home) — Global car rental agency for business and leisure travelers.
+- [Sixt](https://www.sixt.com/#/) — International car rental agency known for premium and European fleets.
+- [Alamo](https://www.alamo.com/en/home.html) — Leisure-focused car rental agency at major airports.
+- [Budget](https://www.budget.com/en/home) — Value-oriented car and truck rental agency.
+- [Bandago](https://www.bandago.com/) — Luxury and economy 12- and 15-passenger van rentals.
+- [Silvercar](https://www.silvercar.com/) — Audi-only car rental service *(discontinued)*.
+- [Citymapper](https://citymapper.com/) — Real-time urban public transit, walking, and rideshare navigation app.
+- [Megabus](https://us.megabus.com/) — Low-cost intercity express bus travel in North America.
+
+### Cruises & Tours
+- [Vacations To Go](https://www.vacationstogo.com/) — Deeply discounted last-minute and advance cruise deals.
+- [CruiseMapper](https://www.cruisemapper.com/) — Live cruise ship tracker, deck plans, and itinerary database.
+- [Cruisewatch](https://www.cruisewatch.com/) — AI cruise price alerts and fare drop predictions.
+- [Princess Alaska Cruisetours](https://www.princess.com/cruise-destinations/alaska-cruises/cruisetour-options) — Combined Alaska cruises and inland lodge rail tours.
+- [GetYourGuide](https://www.getyourguide.com/) — Global booking platform for guided tours, skip-the-line tickets, and excursions.
+- [Rayna Tours](https://www.raynatours.com/) — Tours, desert safaris, and activities across Dubai, UAE, and Asia.
+- [OceanAir Travels](https://www.oceanairtravels.com/) — Dubai and UAE guided sightseeing tours and desert excursions.
+- [Desafio Adventure Company](https://www.desafiocostarica.com/) — Adventure tours and transfers across Costa Rica.
+- [Experiential Travel Africa](https://experientialtravelafrica.com/) — Custom African safaris and experiential travel itineraries.
+- [Timeless Luxury Travels](https://timelessluxurytravels.com/) — Bespoke luxury travel planning and concierge service.
+- [Turkan Travels Istanbul (TripAdvisor)](https://www.tripadvisor.com/Attraction_Review-g293974-d33393864-Reviews-Turkan_Travels-Istanbul.html) — Private Istanbul tour and travel service.
+
+### Traveler Programs & Airport Lounges
+- [Global Entry](https://www.cbp.gov/travel/trusted-traveler-programs/global-entry) — Expedited US customs clearance (includes TSA PreCheck).
+- [TSA PreCheck](https://www.tsa.gov/precheck) — Expedited airport security screening at US airports.
+- [Mobile Passport Control (MPC)](https://www.cbp.gov/travel/us-citizens/mobile-passport-control) — Free official CBP app for faster US customs re-entry.
+- [CLEAR](https://www.clearme.com/) — Biometric identity verification to skip to the front of airport security lines.
+- [Priority Pass](https://www.prioritypass.com/) — Global airport lounge membership covering 1,500+ lounges.
+- [American Express Centurion Lounges](https://global.americanexpress.com/lounge-access/the-platinum-card) — Premium airport lounges for eligible Amex cardholders.
+- [Chase Sapphire Lounges](https://account.chase.com/sapphire-airport-lounge) — Airport lounges for Chase Sapphire Reserve cardholders.
+- [Capital One Lounges](https://capitalonetravel.com/airport-lounges) — Airport lounges and Landings for Venture X cardholders.
+- [Delta Sky Club](https://www.delta.com/us/en/delta-sky-club/locations) — Delta Air Lines airport lounge network.
+- [Plaza Premium Lounges](https://www.plazapremiumlounge.com/en-uk) — Pay-per-use and partner-accessible independent airport lounges worldwide.
+- [Escape Lounges](https://escapelounges.com/) — Common-use airport lounges across the US and UK.
+
+### Blogs, Planning Tools & Gear
+- [Frequent Miler](https://frequentmiler.com/) — Deep-dive credit card rewards, points, and miles strategies.
+- [One Mile at a Time](https://onemileatatime.com/) — Airline reviews, luxury hotels, and loyalty program news.
+- [The Points Guy](https://thepointsguy.com/) — Mainstream travel rewards, credit cards, and aviation news.
+- [Upgraded Points](https://upgradedpoints.com/) — Practical guides for earning and redeeming travel rewards.
+- [UponArriving](https://www.uponarriving.com/) — Travel credit card guides, lounge reviews, and itineraries.
+- [Million Mile Secrets](https://millionmilesecrets.com/) — Beginner-friendly points, miles, and budget travel tips.
+- [FlyerTalk](https://www.flyertalk.com/) — Largest frequent flyer and hotel loyalty community forum.
+- [StatusMatcher](https://www.statusmatcher.com/) — Crowdsourced database of airline and hotel elite status match reports.
+- [Travel + Leisure](https://www.travelandleisure.com/) — Destination guides, hotel awards, and travel journalism.
+- [Atlas Obscura](https://www.atlasobscura.com/) — Curated global guide to hidden wonders and unusual destinations.
+- [TripIt](https://www.tripit.com/web) — Master travel itinerary organizer and real-time flight alert app.
+- [AwardWallet](https://awardwallet.com/) — Tracks all airline miles, hotel points, and expiration dates in one dashboard.
+- [Travel Freely](https://travelfreely.com/) — Free app for tracking credit card signup bonuses and Chase 5/24 status.
+- [CardRight](https://cardright.com/) — Credit card and rewards tracking tool.
+- [Passport Index](https://www.passportindex.org/) — Interactive global passport power rankings and visa requirements.
+- [Roadtrippers](https://roadtrippers.com/) — Route planner for discovering scenic stops and attractions on road trips.
+- [Airalo](https://www.airalo.com/) — Prepaid international travel eSIMs for 200+ countries.
+- [tomtoc](https://www.tomtoc.com/) — Durable laptop sleeves, slings, and carry-on travel backpacks.
+
+[↑ Back to Top](#one-nomad)
 
 
-**Blogs & Resources**  
-- [frequentmiler](https://frequentmiler.com/)  
-- [thepointsguy](https://thepointsguy.com/)  
-- [status matcher](https://www.statusmatcher.com/)  
-- [upgraded points](https://upgradedpoints.com/)  
-- [millionmilesecrets](https://millionmilesecrets.com/)  
-- [onemileatatime](https://onemileatatime.com/)  
-- [uponarriving](https://www.uponarriving.com/)
-- [tripit](https://www.tripit.com/web) - Highest-rated trip planner and flight tracker
-- [travel & leisure](https://www.travelandleisure.com/)  
-- [flyertalk](https://www.flyertalk.com/)  
-- [passport index](https://www.passportindex.org/)
-- [cardright](https://cardright.com/) - keep track of your credit cards
-- [awardwallet](https://awardwallet.com/) - All your Rewards & Travel in One Place
-- [flightconnections](https://www.flightconnections.com/)
-- [travelfreely](https://travelfreely.com/)
-- [expertflyer](https://www.expertflyer.com/)  
-
-**Luxury Hotels & Resorts**  
-- [quintessentially](https://www.quintessentially.com/)  
-- [aman](https://www.aman.com/)  
-- [sixsenses](https://www.sixsenses.com/en)  
-- [mandarinoriental](https://www.mandarinoriental.com/)  
-- [fourseasons](https://www.fourseasons.com/)  
-- [belmond](https://www.belmond.com/)  
-- [oneandonlyresorts](https://www.oneandonlyresorts.com/)  
-
-### Search    
-
-- **Hotels & Resorts**  
-  - [expedia](https://www.expedia.com/)  
-  - [airbnb](https://www.airbnb.com/)  
-  - [vrbo](https://www.vrbo.com/)  
-  - [getaway.house](https://getaway.house/)  
-  - [awardmapper](https://awardmapper.com/)  
-  - [costcotravel](https://www.costcotravel.com/)
-  - [hotelslash](https://www.hotelslash.com/) 
-  - [hotels](https://www.hotels.com/)  
-  - [booking](https://www.booking.com/)
-  - [rooms](https://rooms.aero/) - Discover the best hotel rooms for your points 
-  - [tripadvisor](https://www.tripadvisor.com/)
-  - [hichee](https://hichee.com/) - Don't Overpay for Vacation Rentals
-
-- **Flights**  
-  - [flighthub](http://www.flighthub.com/)  
-  - [matrixitasoftware](https://matrix.itasoftware.com/search)  
-  - [skiplagged](https://skiplagged.com/)  
-  - [skyscanner](http://www.skyscanner.com/)
-  - [withautopilot](https://www.withautopilot.com/) - Put your savings on Autpilot
-  - [kayak](http://www.kayak.com/)
-  - [going](https://www.going.com/) - Save up to 90% on flights
-  - [cheap flights - app](https://www.cheapflights.com/?lang=en&skipapp=true&gclid=Cj0KCQjwmuiTBhDoARIsAPiv6L_fxyp98hZGCJCTv-r3sDqH8RQne-1WhsomZwjrE-mNJkKOAyL4qUUaAt9KEALw_wcB&aid=131348740301)  
-  - [point.me](https://www.point.me/)  
-  - [Google Flights](https://www.google.com/travel/flights)  
-  - [seatguru](https://seatguru.com/)  
-
-- **Car Rentals & Transportation**  
-  - [autoslash](https://www.autoslash.com/)  
-  - [avis](https://www.avis.com/en/home)  
-  - [turo](https://turo.com/)  
-  - [enterprise](https://www.enterprise.com/en/home.html)  
-  - [hertz](https://www.hertz.com/rentacar/reservation/)  
-  - [alamo](https://www.alamo.com/en/home.html)  
-  - [budget](https://www.budget.com/en/home)  
-  - [sixt](https://www.sixt.com/#/)
-  - [bandago](https://www.bandago.com/) - Luxury And Economy Passenger Vans For Rent  
-  - [silvercar](https://www.silvercar.com/) - rent an Audi  
-  - [citymapper](https://citymapper.com/) - app for transportation  
-  - [megabus](https://us.megabus.com/?gclid=EAIaIQobChMI-_CrpbfE9wIVo2xvBB20yQVEEAAYASAAEgKWcPD_BwE) - travel by bus
  
-- **Cruises**
-  - [cruisewatch](https://www.cruisewatch.com/)
-  - [cruisemapper](https://www.cruisemapper.com/)
-  - [vacationstogo](https://www.vacationstogo.com/) - Save up to 85% on Cruises
-  - [Princess Alaska Tours](https://www.princess.com/cruise-destinations/alaska-cruises/cruisetour-options)     
-
-- **Tours**  
-  - [getyourguide](https://www.getyourguide.com/)  
-  - [raynatours](https://www.raynatours.com/)  
-  - [oceanairtravels](https://www.oceanairtravels.com/)  
-  - [desafiocostarica](https://www.desafiocostarica.com/) - Costa Rica
-  - [Kurukahveci Mehmet Efendi](https://www.mehmetefendi.com/eng) - Iconic Istanbul Turkish coffee roaster since 1871
-  - [Experiential Travel Africa](https://experientialtravelafrica.com/) - African safari and experiential travel service
-  - [Turkan Travels Istanbul](https://www.tripadvisor.com/Attraction_Review-g293974-d33393864-Reviews-Turkan_Travels-Istanbul.html) - Istanbul travel service on TripAdvisor
-  - [Timeless Luxury Travels](https://timelessluxurytravels.com) - Luxury travel planning and concierge service
-
-**Traveler Programs**  
-- [Mobile Passport Control](https://www.cbp.gov/travel/us-citizens/mobile-passport-control)  
-- [Global Entry](https://www.cbp.gov/travel/trusted-traveler-programs/global-entry)  
-- [TSA PreCheck](https://www.tsa.gov/precheck)  
-- [Clear](https://www.clearme.com/)  
-
-**Lounges**  
-- [Priority Pass](https://www.prioritypass.com/)  
-- [Escape Lounges](https://escapelounges.com/)  
-- [Plaza Premium Lounges](https://www.plazapremiumlounge.com/en-uk)  
-- [Delta Sky Club](https://www.delta.com/us/en/delta-sky-club/locations)  
-- [AMEX Centurion](https://global.americanexpress.com/lounge-access/the-platinum-card)  
-- [Capital One](https://capitalonetravel.com/airport-lounges)  
-- [Chase Sapphire](https://account.chase.com/sapphire-airport-lounge)  
-
-**Useful Products & Websites**  
-- [airalo](https://www.airalo.com/) - eSIM for any country  
-- [roadtrippers](https://roadtrippers.com/) - Road Trip  
-- [tomtoc](https://www.tomtoc.com/) - Laptop & Travel Bags  
-
-**Private Jet & Luxury Lifestyle**  
-- [jsx](https://www.jsx.com/) - book a shared private jet
-- [amalfi jets](https://www.amalfijets.com/)       
-- [villiersjets](https://www.villiersjets.com/)  
-- [flyxo](https://flyxo.com/)
-- [rockymountaineer](https://www.rockymountaineer.com/) 
-- [skylark](https://skylark.com/) 
-- [blacklane](https://www.blacklane.com/en/) 
-- [flyvictor](https://www.flyvictor.com/en-us/)  
-- [openpoint.co](https://openpoint.co/#/main/)  
-- [cuvee](https://www.cuvee.com/)
-- [explorajourneys](https://explorajourneys.com/us/en) - luxury cruises 
 
 ## United Arab Emirates
 
-**Real Estate**  
-- [emaar](https://www.emaar.com/)  
-- [meraas](https://meraas.com/en)  
-- [deyaar](https://www.deyaar.ae/en/)  
-- [omniyat](https://www.omniyat.com/?utm_source=google_inhouse&utm_medium=cpc&utm_term=omniyat&utm_content=695716681594&utm_campaign=Omniyat_UAE_Brand_EN__21164021701&gad_source=1&gclid=CjwKCAiAnpy9BhAkEiwA-P8N4sSnnjckseNThx_x8niKDR1G4hmusKt2qKbz-HwQDv8l2lFn6DLC8xoCOqQQAvD_BwE)  
-- [sobharealty](https://www.sobharealty.com/)  
-- [damacproperties](https://www.damacproperties.com/en/)  
-- [dp](https://www.dp.ae/)  
+### Real Estate Developers
+- [Emaar](https://www.emaar.com/) — Flagship Dubai master developer behind the Burj Khalifa, Dubai Mall, and Downtown Dubai.
+- [Meraas](https://meraas.com/en) — Dubai lifestyle and destination developer behind City Walk, Bluewaters, and La Mer.
+- [Sobha Realty](https://www.sobharealty.com/) — Luxury Dubai real estate developer known for backward-integrated construction quality.
+- [DAMAC Properties](https://www.damacproperties.com/en/) — Major luxury residential and branded-residence developer in Dubai.
+- [Omniyat](https://www.omniyat.com/) — Ultra-luxury architectural residential and commercial developer in Dubai.
+- [Dubai Properties](https://www.dp.ae/) — Master developer behind JBR, Business Bay, and Mudon.
+- [Deyaar](https://www.deyaar.ae/en/) — Prominent Dubai real estate development and property management company.
 
-## US and Government  
+[↑ Back to Top](#one-nomad)
 
-- [Trellis Law](https://trellis.law/cases/party)
 
-**Track the US President**
-- [potustracker](https://potustracker.us/)     
 
-**Departments**  
-- [FBI](https://www.fbi.gov/) - Federal Bureau of Investigation  
-- [CIA](https://www.cia.gov/) - Central Intelligence Agency  
-- [NSA](https://www.nsa.gov/) - National Security Agency  
-- [LOC](https://www.loc.gov/) - Library of Congress  
-- [NOAA](https://www.noaa.gov/) - National Oceanic and Atmospheric Administration  
-- [USPTO](https://www.uspto.gov/) - United States Patent and Trademark Office
-- [SAM](https://sam.gov/) - Official U.S. Government System for wage, contracting, and other
-- [U.S. Treasury Auctions Portal](https://home.treasury.gov/services/treasury-auctions)     
+## US and Government
 
-**Apparel**    
-- [rangerjoes](https://rangerjoes.com/)  
-- [armysurplusworld](https://www.armysurplusworld.com/)
-- [armysurpluswarehouse](https://armysurpluswarehouse.com/)
+### Federal Agencies & Public Portals
+- [Library of Congress (LOC)](https://www.loc.gov/) — Largest library in the world, with massive digitized historical collections.
+- [NOAA](https://www.noaa.gov/) — National Oceanic and Atmospheric Administration; official US weather, climate, and ocean data.
+- [USPTO](https://www.uspto.gov/) — United States Patent and Trademark Office; search patents and registered trademarks.
+- [SAM.gov](https://sam.gov/) — Official US government portal for federal contracting, grants, and wage determinations.
+- [U.S. Treasury Auctions Portal](https://home.treasury.gov/services/treasury-auctions) — Official schedule and results for US Treasury bills, notes, and bonds.
+- [FBI](https://www.fbi.gov/) — Federal Bureau of Investigation official portal and public records.
+- [CIA](https://www.cia.gov/) — Central Intelligence Agency (home of the World Factbook and FOIA Reading Room).
+- [NSA](https://www.nsa.gov/) — National Security Agency official site and cybersecurity advisories.
 
-## Vehicles  
+### Legal & Political Tracking
+- [Trellis Law](https://trellis.law/cases/party) — State trial court records, dockets, and judicial analytics search.
+- [POTUS Tracker](https://potustracker.us/) — Tracks the US President's public schedule, travel, and appearances.
 
-**Accessories**
-- [americantrucks](https://www.americantrucks.com/)
-- [roughcountry](https://www.roughcountry.com/)
-- [linex](https://www.linex.com/)
-- [Moskomoto — GPS Tracker for Motorcycles](https://moskomoto.com/?srsltid=AfmBOopCmc2ok3vWI6a7Da2fQFavis6RKQNIdYfo06ep8QivwcQkCgzn)
-- [Trico](https://www.tricoproducts.com/) - wiper blades        
+### Military Surplus & Tactical Apparel
+- [Ranger Joe's](https://rangerjoes.com/) — Military gear, uniforms, boots, and tactical supplies.
+- [Army Surplus World](https://www.armysurplusworld.com/) — Genuine military surplus apparel, packs, and outdoor gear.
+- [Army Surplus Warehouse](https://armysurpluswarehouse.com/) — Surplus military clothing, camping gear, and tactical equipment.
 
-**Devices**  
-- [wolfbox](https://wolfbox.com/) - dashcam & smart mirror  
+[↑ Back to Top](#one-nomad)
 
-**Auto Vehicles**   
-- [lucid](https://lucidmotors.com/)  
-- [rivian](https://rivian.com/)
-- [zoox](https://zoox.com/) 
 
-**Resources**    
-- [Carcarekiosk](https://www.carcarekiosk.com/) - easiest way to fix your car with videos from car repair experts  
-- [exclusivecarregistry](https://exclusivecarregistry.com/) - preserving history about every unique car  
-- [startmycar](https://www.startmycar.com/us)
-- [carsized](https://www.carsized.com/en/) - compare car design and dimensions
-- [howacarworks](https://www.howacarworks.com/)       
+
+
+## Vehicles
+
+### Electric & Autonomous Vehicles
+- [Rivian](https://rivian.com/) — American electric adventure vehicle manufacturer (R1T truck, R1S SUV, R2).
+- [Lucid Motors](https://lucidmotors.com/) — Luxury long-range electric vehicle manufacturer.
+- [Zoox](https://zoox.com/) — Amazon-owned autonomous robotaxi company.
+
+### Accessories, Parts & Devices
+- [WOLFBOX](https://wolfbox.com/) — Digital rearview smart mirrors and 4K dashcams.
+- [comma.ai](https://comma.ai/) — Open-source driver assistance hardware and software (openpilot) for compatible cars.
+- [AmericanTrucks](https://www.americantrucks.com/) — Aftermarket parts and accessories for Ford, Chevy, GMC, and RAM trucks.
+- [Rough Country](https://www.roughcountry.com/) — Suspension lift kits, shocks, and off-road truck/Jeep accessories.
+- [LINE-X](https://www.linex.com/) — Heavy-duty spray-on truck bedliners and protective coatings.
+- [TRICO](https://www.tricoproducts.com/) — OEM and replacement windshield wiper blades.
+- [Mosko Moto](https://moskomoto.com/) — Rugged soft luggage, panniers, and apparel for adventure motorcycles.
+
+### Repair, Specs & Automotive Resources
+- [CarCareKiosk](https://www.carcarekiosk.com/) — Free step-by-step DIY car maintenance and repair videos by make and model.
+- [StartMyCar](https://www.startmycar.com/us) — Car owner's manuals, fuse box diagrams, and DIY repair guides.
+- [How a Car Works](https://www.howacarworks.com/) — Illustrated beginner-to-advanced guide to automotive mechanics.
+- [Carsized](https://www.carsized.com/en/) — Visual side-by-side comparison of car exterior dimensions and interior space.
+- [Exclusive Car Registry](https://exclusivecarregistry.com/) — Global database tracking rare, exotic, and supercar chassis histories.
+
+[↑ Back to Top](#one-nomad)
+
+
+   
   
-## Video and Animation   
-- [davinciresolve](https://www.blackmagicdesign.com/products/davinciresolve)  
-- [blender](https://www.blender.org/)  
-- [maya](https://www.autodesk.com/products/maya/free-trial)  
-- [vegas](https://www.vegascreativesoftware.com/us/vegas-pro/)  
-- [unrealengine](https://www.unrealengine.com/en-US)  
-- [unity](https://unity.com/)
-- [Captions AI — Video Editing with AI](https://www.captions.ai/)
-- [Hera — AI Motion Designer Tool](https://hera.video/)       
-- [LTX-2 — AI Video Generation Model](https://ltx.io/model/ltx-2)      
+## Video and Animation
 
-## Watches  
+### Video Editing & Conversion
+- [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve) — Professional video editing, color grading, VFX, and audio post-production suite (generous free version).
+- [VEGAS Pro](https://www.vegascreativesoftware.com/us/vegas-pro/) — Non-linear video and audio editing software for Windows.
+- [HandBrake](https://handbrake.fr/) — Free, open-source video transcoder and compressor for nearly any format.
 
-**Watches**  
-- [citizen](https://www.citizenwatch.com/us/en/)  
-- [movado](https://www.movado.com/)  
-- [fossil](https://www.fossil.com/en-us/)  
-- [gshock](https://gshock.casio.com/us/)  
-- [seiko](https://seikousa.com/)  
-- [tudor](https://www.tudorwatch.com/en)  
-- [rolex](https://www.rolex.com/)
-- [timex](https://timex.com/)   
-- [omega](https://www.omegawatches.com/en-us/)  
-- [patek](https://www.patek.com/en/home)  
-- [audemarspiguet](https://www.audemarspiguet.com/com/en/home.html)
-- [jacobandco](https://jacobandco.com/)    
+### 3D, Animation & Game Engines
+- [Blender](https://www.blender.org/) — Free, open-source 3D modeling, animation, VFX, and rendering suite.
+- [Autodesk Maya](https://www.autodesk.com/products/maya/overview) — Industry-standard 3D animation, modeling, and simulation software.
+- [Unreal Engine](https://www.unrealengine.com/en-US) — Real-time 3D creation tool for games, film virtual production, and visualization.
+- [Unity](https://unity.com/) — Cross-platform real-time 2D/3D game and interactive content engine.
 
-**Smartwatches**  
-- [Apple Watch](https://www.apple.com/watch/)  
-- [Samsung Galaxy Watch](https://www.samsung.com/us/mobile/wearables/all-wearables/)  
-- [Fossil](https://www.fossil.com/en-us/smartwatches/smartwatches/)  
-- [Fitbit](https://www.fitbit.com/global/us/home)  
-- [Garmin](https://www.garmin.com/en-US/c/wearables-smartwatches/)  
-- [Amazfit](https://www.amazfit.com/us/)  
+### AI Video & Motion Design
+- [Captions](https://www.captions.ai/) — AI-powered video editor, auto-captioning, and talking-video studio.
+- [Hera](https://hera.video/) — AI motion design tool for creating animated graphics and videos.
+- [LTX-2](https://ltx.io/model/ltx-2) — Open-source AI video generation model by Lightricks.
 
-## Weather  
+### Stock Video & Audio Assets
+- [Mixkit](https://mixkit.co/) — Free royalty-free stock video clips, music tracks, sound effects, and editing templates.
 
-- [earth](https://earth.nullschool.net/) - global map of wind, weather, and ocean conditions  
-- [weathernext](https://deepmind.google/technologies/weathernext/#access-weathernext) - Google’s AI weather forecast tech  
-- [zoom.earth](https://zoom.earth/) - live weather map  
-- [overdrop](https://get.overdrop.app/) - weather app
-- [IQAir Air Quality Map](https://www.iqair.com/air-quality-map)
-- [Earth Nullschool — Global Wind and Weather Map](https://earth.nullschool.net/#current/wind/surface/level/overlay=temp/orthographic=-80.18,29.85,714/loc=85.612,30.115)          
+[↑ Back to Top](#one-nomad)
 
-## Windows  
 
-- [PowerToys](https://apps.microsoft.com/detail/xp89dcgq3k6vld?hl=en-US&gl=US)  
-- [rainmeter](https://www.rainmeter.net/)  
-- [Winutil](https://github.com/ChrisTitusTech/winutil)  
-- [Wintoys](https://apps.microsoft.com/detail/9p8ltpgcbzxd?hl=en-US&gl=US)  
-- [Rectify11](https://rectify11.net/home)  
-- [Files](https://files.community/)  
-- [Notepad++](https://notepad-plus-plus.org/) - free source code editor and Notepad replacement that supports several languages
-- [droptopfour](https://www.droptopfour.com/) - Dropdown menu bar & app launcher for Windows & Rainmeter 
-- [WinBoat](https://winboat.app/)   
-- [Windhawk](https://windhawk.net/) - the customization marketplace for Windows and programs  
-- [Libre Office](https://www.libreoffice.org/) - your private, free office suite  
-- [Flow Launcher](https://www.flowlauncher.com/) - quick file search & app launcher for Windows  
-- [Windows 11 Perfect Install](https://christitus.com/windows-11-perfect-install/) - debloat Windows
-- [MiniTool Partition Wizard](https://www.minitool.com/partition-manager/) - Free disk partition manager for Windows — resize, create, format, and manage hard drive partitions
-- [Winslop](https://github.com/builtbybel/Winslop) - Open-source tool to remove bloatware and unwanted apps from Windows
-- [Rufus](https://rufus.ie/en/) - create bootable USBs the easy way  
 
-**Windows & Microsoft Office Activation**
-- [Microsoft Office 365 Activation Script](https://github.com/abbodi1406/KMS_VL_ALL_AIO)       
-- [MAS](https://github.com/seeumail/OfficeRTool)
-- [Win11Debloat — Windows 11 Bloatware Remover](https://github.com/Raphire/Win11Debloat)    
+## Watches
 
-**Download OS**
-- [Massgrave](https://massgrave.dev/genuine-installation-media.html)
-- [OS.click](https://os.click/en)
-- [files.rg](https://files.rg-adguard.net/version/f0bd8307-d897-ef77-dbd6-216fefbe94c5)   
+### Luxury & Heritage Watches
+- [Patek Philippe](https://www.patek.com/en/home) — Swiss haute horlogerie watchmaker renowned for heirloom mechanical complications.
+- [Audemars Piguet](https://www.audemarspiguet.com/com/en/home.html) — Swiss luxury watchmaker famous for the Royal Oak.
+- [Rolex](https://www.rolex.com/) — Iconic Swiss luxury watchmaker known for the Submariner, Daytona, and Datejust.
+- [OMEGA](https://www.omegawatches.com/en-us/) — Swiss luxury watchmaker behind the Speedmaster Moonwatch and Seamaster.
+- [TUDOR](https://www.tudorwatch.com/en) — Swiss mechanical tool and dive watches (sister brand to Rolex).
+- [Jacob & Co.](https://jacobandco.com/) — Avant-garde luxury watchmaker known for high-complication and jewelry timepieces.
 
-## World Data  
+### Everyday & Sport Watches
+- [Seiko](https://seikousa.com/) — Japanese watchmaker celebrated for mechanical, quartz, and diver watches across all budgets.
+- [Citizen](https://www.citizenwatch.com/us/en/) — Japanese watchmaker known for light-powered Eco-Drive technology.
+- [G-SHOCK](https://gshock.casio.com/us/) — Ultra-durable, shock-resistant digital and analog-digital watches by Casio.
+- [Timex](https://timex.com/) — Accessible, heritage American everyday and field watches.
+- [Movado](https://www.movado.com/) — Modernist Swiss-inspired dress watches known for the minimalist Museum dial.
+- [Fossil](https://www.fossil.com/en-us/) — Affordable fashion watches and leather accessories.
 
-- [luminocity3d](https://www.luminocity3d.org/)  
-- [atlas](https://atlas.co/)
-- [GorIndex](https://gorindex.site/)   
-- [visualcapitalist](https://www.visualcapitalist.com/)
-- [MoveMap — Explore Where to Live in US](https://www.movemap.io/explore/us)
-- [Luminocity — World Population Density 3D Map](https://luminocity3d.org/WorldPopDen/#6/-29.162/141.372)
-- [voronoi](https://www.voronoiapp.com/)
-- [Movemap](https://www.movemap.io/explore/us)
-- [WorldWideView](https://worldwideview.dev/) - Open-source real-time geospatial intelligence platform on a CesiumJS 3D globe
-- [World Monitor](https://world-monitor.com/) - Real-time global intelligence dashboard with live conflict, weather, and OSINT monitoring
-- [davidrumsey](https://www.davidrumsey.com/)     
+### Smartwatches
+- [Apple Watch](https://www.apple.com/watch/) — Flagship smartwatch for iPhone users with health, fitness, and safety features.
+- [Samsung Galaxy Watch](https://www.samsung.com/us/mobile/wearables/all-wearables/) — Wear OS smartwatches with deep Samsung ecosystem integration.
+- [Garmin](https://www.garmin.com/en-US/c/wearables-smartwatches/) — Rugged GPS sport watches with multi-week battery life and deep fitness metrics.
+- [Fitbit](https://www.fitbit.com/global/us/home) — Fitness trackers and health-focused smartwatches by Google.
+- [Amazfit](https://www.amazfit.com/us/) — Value-focused smartwatches with long battery life and GPS tracking.
+- [Fossil Smartwatches](https://www.fossil.com/en-us/smartwatches/smartwatches/) — Fashion-styled smartwatches *(Fossil exited the smartwatch market in 2024)*.
+
+[↑ Back to Top](#one-nomad)
+
+
+
+## Weather
+
+- [Zoom Earth](https://zoom.earth/) — Live satellite imagery, hurricane tracking, and real-time weather radar map.
+- [Earth Nullschool](https://earth.nullschool.net/) — Interactive global visualization of live wind, weather, and ocean currents.
+- [WeatherNext (Google DeepMind)](https://deepmind.google/technologies/weathernext/#access-weathernext) — Google DeepMind's AI weather forecasting models.
+- [IQAir Air Quality Map](https://www.iqair.com/air-quality-map) — Real-time global air pollution and AQI monitoring map.
+- [Overdrop](https://get.overdrop.app/) — Clean, widget-rich weather app powered by multiple forecast providers.
+
+[↑ Back to Top](#one-nomad)
+
+
+
+## Windows
+
+### System Utilities, Customization & Launchers
+- [Microsoft PowerToys](https://apps.microsoft.com/detail/xp89dcgq3k6vld?hl=en-US&gl=US) — Official Microsoft suite of power-user utilities (FancyZones, PowerToys Run, Color Picker, and more).
+- [Windhawk](https://windhawk.net/) — Customization marketplace for modding Windows UI and native programs.
+- [Wintoys](https://apps.microsoft.com/detail/9p8ltpgcbzxd?hl=en-US&gl=US) — Clean all-in-one app for tweaking, repairing, and optimizing Windows.
+- [Flow Launcher](https://www.flowlauncher.com/) — Fast, extensible keyboard app launcher and file search tool for Windows.
+- [Files](https://files.community/) — Modern, open-source replacement for Windows File Explorer with tabs and columns.
+- [Rainmeter](https://www.rainmeter.net/) — Open-source desktop customization engine for skins and system widgets.
+- [Droptop Four](https://www.droptopfour.com/) — macOS-style dropdown menu bar and app launcher built for Rainmeter.
+- [Rectify11](https://rectify11.net/home) — Visual overhaul and UI consistency patch for Windows 11.
+- [WinBoat](https://winboat.app/) — Run Windows apps seamlessly on Linux with desktop integration.
+
+### Debloating & Optimization
+- [WinUtil (Chris Titus Tech)](https://github.com/ChrisTitusTech/winutil) — Popular PowerShell utility for installing apps, debloating, and tweaking Windows.
+- [Windows 11 Perfect Install Guide](https://christitus.com/windows-11-perfect-install/) — Step-by-step guide by Chris Titus Tech for a clean, debloated Windows 11 setup.
+- [Win11Debloat](https://github.com/Raphire/Win11Debloat) — Lightweight PowerShell script to remove pre-installed Windows 11 bloatware and telemetry.
+- [Winslop](https://github.com/builtbybel/Winslop) — Open-source tool to strip bloatware and unwanted features from Windows.
+
+### Productivity & Disk Tools
+- [Notepad++](https://notepad-plus-plus.org/) — Fast, free open-source text and source code editor.
+- [LibreOffice](https://www.libreoffice.org/) — Free, private, open-source office suite compatible with Microsoft Office formats.
+- [MiniTool Partition Wizard](https://www.minitool.com/partition-manager/) — Disk partition manager for resizing, cloning, and formatting drives.
+
+### Bootable USBs & Official OS Downloads
+- [Rufus](https://rufus.ie/en/) — Fast, reliable utility for creating bootable Windows and Linux USB drives.
+- [Ventoy](https://www.ventoy.net/en/index.html) — Open-source tool to create multi-boot USB drives by simply copying ISO files.
+- [Massgrave (Genuine Installation Media)](https://massgrave.dev/genuine-installation-media.html) — Direct links to official, unmodified Windows and Office ISO downloads.
+- [OS.click](https://os.click/en) — Clean archive for downloading official Windows ISO images.
+- [RG-Adguard TechBench Mirror](https://files.rg-adguard.net/) — Mirror for verified Microsoft Windows and Office installation files.
+
+### Activation Scripts (Unofficial)
+- [KMS_VL_ALL_AIO](https://github.com/abbodi1406/KMS_VL_ALL_AIO) — Open-source automated KMS activation script for Windows and Office.
+- [OfficeRTool](https://github.com/seeumail/OfficeRTool) — Tool for downloading, installing, and managing Microsoft Office builds.
+
+[↑ Back to Top](#one-nomad)
+
+
+ 
+
+## World Data
+
+### Global Dashboards, Maps & OSINT
+- [WorldWideView](https://worldwideview.dev/) — Open-source real-time geospatial intelligence platform on a CesiumJS 3D globe.
+- [World Monitor](https://world-monitor.com/) — Real-time global intelligence dashboard with live conflict, weather, and OSINT feeds.
+- [Atlas](https://atlas.co/) — Browser-based collaborative GIS and interactive data mapping platform.
+- [David Rumsey Map Collection](https://www.davidrumsey.com/) — Over 150,000 digitized rare historical maps from the 16th to 21st centuries.
+- [GorIndex](https://gorindex.site/) — Global data index and reference directory.
+
+### Data Visualization & Demographics
+- [Visual Capitalist](https://www.visualcapitalist.com/) — Data-driven infographics and visual essays on markets, tech, and global trends.
+- [Voronoi](https://www.voronoiapp.com/) — Data storytelling platform by Visual Capitalist featuring verified charts from global creators.
+- [Luminocity3D](https://www.luminocity3d.org/) — Interactive 3D population density and demographic maps of the world.
+- [MoveMap](https://www.movemap.io/explore/us) — Interactive tool for exploring and comparing where to live in the US by climate, cost, and demographics.
+- [My Life Elsewhere](https://www.mylifeelsewhere.com/) — Compare cost of living, country size, and quality-of-life statistics globally.
+
+[↑ Back to Top](#one-nomad)
+
+
