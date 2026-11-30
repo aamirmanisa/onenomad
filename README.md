@@ -709,449 +709,449 @@ One Nomad is a comprehensive digital wiki that serves as a dynamic platform offe
 
 [↑ Back to Top](#one-nomad)
 
-## Business  
+## Business
 
-**Hardware**
-- [Dorint](https://www.dorint-uk.co.uk/en/) - door control hardware products     
-- [Brivo](https://www.brivo.com/) - Security Technology    
-- [Dormakaba](https://www.dormakaba.com/us-en) - door & access systems    
+### Payments, Billing & POS
+- [Stripe](https://stripe.com/) — Online payment processing and financial infrastructure for internet businesses.
+- [Square](https://squareup.com/us/en) — Point-of-sale (POS), payments, and business management platform.
+- [Toast](https://pos.toasttab.com/) — All-in-one POS and management platform built for restaurants.
+- [Clover](https://www.clover.com/) — POS hardware and payment processing for retail and hospitality.
+- [Lightspeed](https://www.lightspeedhq.com/) — Cloud-based POS and e-commerce platform for retail, restaurants, and golf.
+- [KORONA POS](https://koronapos.com/) — Cloud POS software for high-volume retail, convenience, and ticketing.
+- [Paddle](https://www.paddle.com/) — Merchant-of-record billing, tax, and subscription infrastructure for SaaS.
+- [Lemon Squeezy](https://www.lemonsqueezy.com/) — Merchant-of-record payments and tax compliance for digital products and SaaS.
+- [RevenueCat](https://www.revenuecat.com/) — Subscription infrastructure and analytics for mobile and web apps.
 
-**Payments & POS**
-- [stripe](https://stripe.com/) - financial infrastructure  
-- [Toast](https://pos.toasttab.com/) - mainly for restaurants  
-- [Square](https://squareup.com/us/en)  
-- [Clover](https://www.clover.com/)  
-- [lightspeed](https://www.lightspeedhq.com/)
-- [lemonsqueezy](https://www.lemonsqueezy.com/)
-- [paddle](https://www.paddle.com/) - Put your billing operations on autopilot
-- [Korona POS](https://koronapos.com/)     
+### Creators, Communities & Newsletters
+- [Patreon](https://www.patreon.com/) — Membership platform for creators to earn recurring revenue.
+- [Buy Me a Coffee](https://buymeacoffee.com/) — Simple tipping, memberships, and digital shop for creators.
+- [Gumroad](https://gumroad.com/) — E-commerce platform for selling digital products, courses, and memberships.
+- [Payhip](https://payhip.com/) — Sell digital downloads, courses, coaching, and memberships.
+- [Metalabel](https://www.metalabel.com/) — Platform for creative collectives to publish and sell releases together.
+- [Circle](https://circle.so/) — All-in-one community platform for creators and brands.
+- [Skool](https://www.skool.com/) — Community discovery, courses, and paid group hosting platform.
+- [Kit](https://kit.com/) — Email marketing and newsletter platform for creators *(formerly ConvertKit)*.
+- [beehiiv](https://www.beehiiv.com/) — Newsletter publishing, growth, and monetization platform.
+- [Ghost](https://ghost.org/) — Open-source publishing, blog, and paid newsletter platform.
+- [SponsorApp](https://sponsorapp.io/) — Sponsorship management tool for creators and media brands.
 
+### Wholesale, Sourcing & Logistics
+- [Faire](https://www.faire.com/) — B2B online wholesale marketplace connecting independent retailers and brands.
+- [Accio](https://www.accio.com/) — Alibaba's AI-powered B2B sourcing agent for suppliers and procurement.
+- [B-Stock](https://bstock.com/) — B2B liquidation auction marketplace for returned and excess retail inventory.
+- [GovDeals](https://www.govdeals.com/en) — Online auction marketplace for surplus government assets and equipment.
+- [ImportYeti](https://www.importyeti.com/) — Free tool to look up any company's overseas suppliers using US customs records.
+- [Pietra](https://www.pietrastudio.com/) — All-in-one sourcing, design, fulfillment, and commerce platform for brands.
+- [Saltbox](https://www.saltbox.com/) — Flexible co-warehousing and logistics spaces for e-commerce businesses.
+- [Cronysoft WMS](https://wms.cronysoft.com/#con) — Warehouse management system software.
+- [Veho](https://www.shipveho.com/) — Next-day parcel delivery and e-commerce logistics platform.
 
-**For Creators & Selling Digital Products**
-- [patreon](https://www.patreon.com/)
-- [buymeacoffee](https://buymeacoffee.com/)
-- [payhip](https://payhip.com/)
-- [patreon](https://www.patreon.com/) 
-- [gumroad](https://gumroad.com/) 
-- [paddle](https://www.paddle.com/)
-- [metalabel](https://www.metalabel.com/) 
-- [buymeacoffee](https://buymeacoffee.com/)
-- [circle](https://circle.so/)  
+### Retail, Convenience & Restaurant Operations
+- [ChowNow](https://www.chownow.com/) — Commission-free online ordering platform for independent restaurants.
+- [CStorePro](https://secure.cstorepro.com/EmagineNETCOSM/Content/Dashboard/OwnerDashboard.aspx?&enetFoundationMenuID=1825) — Convenience store back-office and owner dashboard.
+- [Skupos Training Manual (PDF)](https://7551458.fs1.hubspotusercontent-na1.net/hubfs/7551458/Skupos_Training-Manual_2023-1.pdf) — Training guide for Skupos convenience store retail analytics.
+- [Veesion](https://veesion.io/en/) — AI-powered retail theft detection using gesture recognition on existing CCTV cameras.
+- [NRC Realty & Capital Advisors](https://www.nrc.com/sales) — Real estate and financial advisory for convenience stores, petroleum, and commercial properties.
+- [Indoorway](https://www.indoorway.com/) — Real-time indoor location and asset-tracking platform.
+- [Franzy](https://franzy.com/) — Franchise discovery and comparison platform.
+- [AGDC](https://www.agdcnow.com/) — Business and distribution services.
 
-**Create A Newsletter Business**
-- [kit](https://kit.com/)
-- [ghost](https://ghost.org/)
-- [beehiiv](https://www.beehiiv.com/)
+### Marketing, Sales & Market Research
+- [Ahrefs](https://ahrefs.com/) — All-in-one SEO, backlink analysis, and digital marketing suite.
+- [Apollo](https://www.apollo.io/home) — B2B sales intelligence, lead database, and outreach platform.
+- [Hunter](https://hunter.io/) — Find and verify professional email addresses for outreach.
+- [TikTok Creator Marketplace](https://creatormarketplace.tiktok.com/) — Official platform for brand-creator collaborations on TikTok.
+- [Reteno](https://reteno.com/) — Omnichannel customer retention and marketing automation platform.
+- [Chatfuel](https://chatfuel.com/) — Chatbot and messaging workflow automation for WhatsApp, Instagram, and Messenger.
+- [MailCharts](https://www.mailcharts.com/) — Email marketing campaign intelligence for e-commerce teams.
+- [Milled](https://milled.com/) — Search engine for promotional email newsletters from brands.
+- [SwipeFile](https://swipefile.com/) — Curated marketing copy and ad inspiration library.
+- [AnswerThePublic](https://answerthepublic.com/) — Search listening tool showing what questions people ask online.
+- [Pinterest Trends](https://trends.pinterest.com/) — Keyword and seasonal trend research tool for Pinterest.
+- [BuiltWith](https://builtwith.com/) — Look up the technology stack powering any website.
+- [GigaBrain](https://thegigabrain.com/) — Search engine for real human discussions and product insights across Reddit.
+- [Syften](https://syften.com/) — Real-time social listening and keyword monitoring across online communities.
+- [Idea Browser](https://www.ideabrowser.com/) — Startup and business idea research platform.
+- [TrustMRR](https://trustmrr.com/) — Database of Stripe-verified startup revenues for indie hackers and SaaS buyers.
+- [Flourish](https://flourish.studio/) — Interactive data visualization and storytelling tool.
 
-**Virtual Mailbox**
-- [stable](https://www.usestable.com/) - virtual mailbox & manage your business from anywhere  
-- [ipostal1](https://ipostal1.com/) - digital mailbox service
+### Finance, Legal, Compliance & Mailboxes
+- [Novo](https://www.novo.co/) — Free online business checking and banking for small businesses.
+- [Kick](https://www.kick.co/) — AI-powered automated bookkeeping and tax prep for businesses.
+- [Kubera](https://www.kubera.com/) — Modern net worth and balance sheet tracker for global assets.
+- [Agree](https://agree.com/) — Free e-signature and integrated payment platform.
+- [Proof](https://www.proof.com/) — Identity verification and online notarization platform.
+- [Cogency Global](https://www.cogencyglobal.com/) — Registered agent and corporate compliance services.
+- [OpenCorporates](https://opencorporates.com/) — Open database of global company and corporate registry data.
+- [Trademarkia](https://www.trademarkia.com/) — Free search engine for 12M+ registered trademarks.
+- [Trellis](https://trellis.law/search) — Legal research and state trial court records database.
+- [Wachtell, Lipton, Rosen & Katz (WLRK)](https://www.wlrk.com/) — Premier corporate, M&A, and governance law firm.
+- [Stable](https://www.usestable.com/) — Virtual business address and digital mailroom management.
+- [iPostal1](https://ipostal1.com/) — Digital mailbox service with real street addresses nationwide.
 
-**Wholesale & Auctions**
-- [bstock](https://bstock.com/)
-- [govdeals](https://www.govdeals.com/en)
-- [Accio](https://www.accio.com) - Alibaba's AI-powered B2B sourcing agent — find suppliers, analyze trends, and automate procurement across 400M+ products
+### Operations, HR, CRM & Productivity
+- [Homebase](https://www.joinhomebase.com/) — Employee scheduling, time clock, payroll, and HR for hourly teams.
+- [Oceans](https://www.oceanstalent.com/) — Global remote talent recruitment and executive assistant staffing.
+- [OpenPhone](https://www.openphone.com/) — Collaborative business phone system for startups and small teams.
+- [Clay](https://clay.earth/) — Personal and professional CRM for managing relationships.
+- [Dex](https://getdex.com/) — Personal CRM for keeping track of contacts and follow-ups.
+- [Tally](https://tally.so/) — Simple, free, Notion-style online form builder.
+- [Mintlify](https://mintlify.com/) — Modern, developer-friendly product documentation platform.
+- [Tango](https://www.tango.us/) — Automatically generate step-by-step how-to guides from your workflow.
+- [Nira Templates](https://nira.com/templates/) — Free business document and workflow templates.
+- [Wherewolf](https://getwherewolf.com/) — Digital waivers, booking management, and automated guest reviews.
+- [Nimbalyst](https://nimbalyst.com/) — AI workspace for product and business workflows.
+- [RealtyAPI](https://www.realtyapi.io/) — Real estate data API for property and market integrations.
 
-**Other** 
-- [clay](https://clay.eth/) - manage all your personal and professional relationships  
-- [dex](https://getdex.com/) - one place for all your relationships   
-- [franzy](https://franzy.com/) - Find your perfect franchise
-- [pietrastudio](https://www.pietrastudio.com/) - all-in-one tool to build your business  
-- [homebase](http://www.joinhomebase.com/) - manage your work schedules, time clock, payroll, HR & more
-- [Free E-Signature and Payments Platform](https://agree.com/)
-- [Skupos Training Manual PDF](https://7551458.fs1.hubspotusercontent-na1.net/hubfs/7551458/Skupos_Training-Manual_2023-1.pdf)
-- [CStorePro — Convenience Store Dashboard](https://secure.cstorepro.com/EmagineNETCOSM/Content/Dashboard/OwnerDashboard.aspx?&enetFoundationMenuID=1825)
-- [Skool — Community Discovery and Creation](https://www.skool.com/)
-- [Saltbox](https://www.saltbox.com/) - Flexible co-warehousing and logistics space for ecommerce businesses with month-to-month memberships
-- [SponsorApp — Sponsorship Management](https://sponsorapp.io/)
-- [Cronysoft — Warehouse Management System](https://wms.cronysoft.com/#con)
-- [Idea Browser](https://www.ideabrowser.com/)  
-- [revenuecat](https://www.revenuecat.com/) - build and grow your subscription business
-- [Gumroad](https://gumroad.com/)
-- [NRC Realty & Capital Advisors](https://www.nrc.com/sales) - Real estate and financial advisory firm specializing in accelerated sale of petroleum, convenience store, and commercial properties
-- [Veesion](https://veesion.io/en/) - AI-powered retail theft detection using gesture recognition on existing CCTV cameras, no facial recognition 
-- [Autopilot](https://www.joinautopilot.com/landing)
-- [RealtyAPI](https://www.realtyapi.io/)
-- [ShipVeho](https://www.shipveho.com/)
-- [ChowNow](https://www.chownow.com/)
-- [Nimbalyst](https://nimbalyst.com/)
-- [WLRK](https://www.wlrk.com/)     
-- [proof](https://www.proof.com/) - identity-centric security platform  
-- [mintlify](https://mintlify.com/) - meet the modern standard for documentation  
-- [nira](https://nira.com/templates/) - free resources for getting work done  
-- [indoorway](https://www.indoorway.com/) - provides real-time location system
-- [swipefile](https://swipefile.com/) - marketing inspiration 
-- [chatfuel](https://chatfuel.com/) - automate workflow
-- [AGDC](https://www.agdcnow.com/)
-- [Trellis](https://trellis.law/search) 
-- [Reteno](https://reteno.com/)
-- [Cogency Global](https://www.cogencyglobal.com) -  representation and corporate compliance services from professionals who are proven industry leaders     
-- [getwherewolf](https://getwherewolf.com/) - Capture Waivers, Drive Bookings, Automate Reviews
-- [oceanstalent](https://www.oceanstalent.com/) - Hire proactive global talent for your team 
-- [openphone](https://www.openphone.com/) - phone system for growing customer relationships
-- [Apollo](https://www.apollo.io/home) - #1 AI sales assistant for small businesses
-- [thegigabrain](https://thegigabrain.com/) - Get real answers from real people
-- [syften](https://syften.com/) - Monitoring the web's leading communities for you
-- [importyeti](https://www.importyeti.com/) - check any company’s suppliers  
-- [mailcharts](https://www.mailcharts.com/) - campaign intelligence for eCommerce teams  
-- [tango](https://www.tango.us/) - create how-to guides
-- [kubera](https://www.kubera.com/) - the balance sheet
-- [kick](https://www.kick.co/) - Self-driving bookkeeping 
-- [mixkit](https://mixkit.co/) - free assets for your next video project  
-- [pixelhunter](https://pixelhunter.io/) - free AI image resizer
-- [TrustMRR](https://trustmrr.com/) - Database of Stripe-verified startup revenues for the indie hacker and SaaS acquisition community
-- [flourish](https://flourish.studio/) - Where data meets storytelling
-- [hunter](https://hunter.io/) - connect with any professional 
-- [creatormarketplace.tiktok](https://creatormarketplace.tiktok.com/)
-- [ahrefs](https://ahrefs.com/) - digital marketing
-- [tally](https://tally.so/) - the free, intuitive form builder
-- [milled](https://milled.com/) - search engine for email newsletters  
-- [trends.pinterest](https://trends.pinterest.com/) - find trends on Pinterest  
-- [builtwith](https://builtwith.com/) - find what websites are built with  
-- [faire](https://www.faire.com/) - your one-stop shop for wholesale  
-- [Novo](https://www.novo.co/) - business banking  
-- [oberlo](https://www.oberlo.com/) - dropshipping  
-- [answerthepublic](https://answerthepublic.com/) - discover what people are asking about  
-- [opencorporates](https://opencorporates.com/) - company data  
-- [trademarkia](https://www.trademarkia.com/) - Search over 12 million+ Trademarks for free
+### Physical Security & Access Hardware
+- [Brivo](https://www.brivo.com/) — Cloud-based commercial access control and security technology.
+- [dormakaba](https://www.dormakaba.com/us-en) — Commercial door hardware, locks, and access control systems.
+- [Dorint](https://www.dorint-uk.co.uk/en/) — Commercial door control hardware products.
+
+[↑ Back to Top](#one-nomad)
 
 ## Buyer Clubs
 
-- [PFS Buyers Club](https://pfsbuyersclub.com/)  
-- [MYS Buying Group](https://www.mysbuyinggroup.com/p/home/_version/TE9HT1VU.1651172892.1651248638.0.0.0.0.en)  
-- [BuyForMeRetail](https://www.buyformeretail.com/)  
-- [Pack Your Bags With Points](https://packyourbagwithpoints.com/)  
+- [PFS Buyers Club](https://pfsbuyersclub.com/) — Buying group that reimburses retail purchases for credit card points and rewards.
+- [MYS Buying Group](https://www.mysbuyinggroup.com/) — Buying group for earning cashback and credit card points on retail deals.
+- [BuyForMeRetail](https://www.buyformeretail.com/) — Retail buying group offering deal alerts and commission-based reimbursements.
+- [Pack Your Bag With Points](https://packyourbagwithpoints.com/) — Buying group and points-earning resource for travel rewards.
+
+[↑ Back to Top](#one-nomad)
 
 ## Cell Phone and MVNO Plans
 
-- [28mobile](https://28mobile.com/) - purchase international phones  
-- [FCC National Broadband Map](https://broadbandmap.fcc.gov/provider-detail/fixed?version=jun2024&zoom=4&br=r&speed=0_0&pct_cvg=0) - check your provider's network map  
+### Tools & Hardware
+- [FCC National Broadband Map](https://broadbandmap.fcc.gov/) — Official US map for checking mobile and broadband coverage by address.
+- [28mobile](https://28mobile.com/) — Online retailer for unlocked international smartphones.
 
-**eSIMs for International Travel**    
-- [airalo](https://www.airalo.com/)  
-- [Saily](https://saily.com/)  
+### International Travel eSIMs
+- [Airalo](https://www.airalo.com/) — Global eSIM store offering prepaid data plans in 200+ countries.
+- [Saily](https://saily.com/) — Travel eSIM data service by Nord Security.
 
-**MVNO - reseller for wireless communications services**   
+### Verizon Network (Carrier & MVNOs)
+- [Verizon](https://www.verizon.com/) — Major US wireless carrier.
+- [Visible](https://www.visible.com/) — Verizon-owned prepaid MVNO with unlimited data plans.
+- [US Mobile](https://www.usmobile.com/) — Flexible MVNO letting you switch between Verizon, T-Mobile, and AT&T networks.
+- [Xfinity Mobile](https://www.xfinity.com/mobile/) — Verizon-powered wireless service for Xfinity Internet customers.
 
-**Verizon**  
-- [Verizon](https://www.verizon.com/)  
-- [Visible Mobile](https://www.visible.com/)  
-- [US Mobile](https://www.usmobile.com/)  
-- [Xfinity Mobile](https://www.xfinity.com/mobile/)  
+### AT&T Network (Carrier & MVNOs)
+- [AT&T](https://www.att.com/wireless/) — Major US wireless carrier.
+- [Cricket Wireless](https://www.cricketwireless.com/) — AT&T-owned prepaid MVNO.
 
-**AT&T**    
-- [AT&T](https://www.att.com/wireless/)  
-- [Cricket Wireless](https://www.cricketwireless.com/)  
+### T-Mobile Network (Carrier & MVNOs)
+- [T-Mobile](https://www.t-mobile.com/) — Major US wireless carrier.
+- [Mint Mobile](https://www.mintmobile.com/) — Budget prepaid MVNO running on T-Mobile's network with bulk-plan pricing.
+- [Metro by T-Mobile](https://www.metrobyt-mobile.com/) — T-Mobile-owned prepaid wireless carrier.
+- [Google Fi](https://fi.google.com/) — Google's MVNO on T-Mobile's network with strong international roaming.
+- [Boost Mobile](https://www.boostmobile.com/) — Prepaid carrier operating its own 5G network plus AT&T and T-Mobile roaming.
 
-**T-Mobile**   
-- [T-Mobile](https://www.t-mobile.com/)  
-- [Mint Mobile](https://www.mintmobile.com/)  
-- [Metro](https://www.metrobyt-mobile.com/)  
-- [Boost Mobile](https://www.boostmobile.com/)  
-- [Google Fi](https://fi.google.com/)  
+[↑ Back to Top](#one-nomad)
 
-## China  
+## China
 
-- [Deepseek](https://www.deepseek.com/) - ChatGPT alternative  
-- [BYD](https://www.byd.com/us) - Electric cars, sedans, SUVs  
-- [Nio](https://www.nio.com/) - Vehicles & tech  
-- [Huawei](https://www.huawei.com/en/) - Smartphones & tech
-- [Huawei Central — News and Updates](https://www.huaweicentral.com/)  
-- [Tencent](https://www.tencent.com/en-us/index.html) - Tech company
-- [Origin Quantum — Origin Pilot OS](https://m.originqc.com.cn/en/programming/pilotos) - China's first open-source quantum computer operating system
-- [Foxconn](https://www.foxconn.com/en-us) - Electronics distributor  
+- [DeepSeek](https://www.deepseek.com/) — Chinese AI lab developing frontier open-weight language and reasoning models.
+- [BYD](https://www.byd.com/us) — Major Chinese electric vehicle (EV) and battery manufacturer.
+- [NIO](https://www.nio.com/) — Chinese smart electric vehicle manufacturer known for battery-swapping tech.
+- [Huawei](https://www.huawei.com/en/) — Global telecommunications, smartphone, and consumer technology giant.
+- [Huawei Central](https://www.huaweicentral.com/) — Independent news, updates, and firmware coverage for Huawei devices.
+- [Tencent](https://www.tencent.com/en-us/index.html) — Chinese tech conglomerate behind WeChat, gaming, and cloud services.
+- [Origin Quantum — Origin Pilot OS](https://m.originqc.com.cn/en/programming/pilotos) — China's first open-source quantum computer operating system.
+- [Foxconn](https://www.foxconn.com/en-us) — Taiwanese multinational electronics contract manufacturer with major operations in China.
 
-## Credit Cards  
+[↑ Back to Top](#one-nomad)
 
-**Resources**  
-- [Rankt](https://rankt.com/)  
-- [Cardpointers](https://cardpointers.com/)
-- [Savewise](https://getsavewise.com/)     
+## Credit Cards
 
-**Networks**  
+### Rewards & Optimization Tools
+- [CardPointers](https://cardpointers.com/) — Tracks credit card offers, category bonuses, and perks automatically.
+- [Savewise](https://getsavewise.com/) — Compares shopping portals and card-linked offers to stack cashback and points.
+- [Rankt](https://rankt.com/) — Community-driven credit card referral link directory.
 
-**Amex**  
-- [Amex](https://www.americanexpress.com/en-us/benefits/)  
+### Card Networks & Benefits
+- [American Express Benefits](https://www.americanexpress.com/en-us/benefits/) — Overview of Amex cardholder perks, credits, and travel protections.
+- [Discover Member Benefits](https://www.discover.com/credit-cards/member-benefits/) — Discover cardholder perks, cashback match, and protections.
+- [Visa Offers & Perks](https://usa.visa.com/en_us/visa-offers-and-perks/) — Discounts and merchant offers for Visa cardholders.
+- [Visa Signature](https://usa.visa.com/pay-with-visa/cards/visa-credit-cards/visa-signature-credit-cards.html) — Mid-tier Visa travel, concierge, and purchase benefits.
+- [Visa Infinite](https://usa.visa.com/pay-with-visa/cards/visa-credit-cards/visa-infinite-credit-cards.html) — Top-tier Visa luxury travel, lounge, and insurance benefits.
+- [Mastercard World](https://www.mastercard.us/en-us/personal/find-a-card/world-mastercard-credit.html) — Mid-tier Mastercard travel and shopping benefits.
+- [Mastercard World Elite](https://www.mastercard.us/en-us/personal/find-a-card/world-elite-mastercard-credit.html) — Top-tier Mastercard travel, concierge, and partner perks.
 
-**Discover**  
-- [Discover](https://www.discover.com/credit-cards/member-benefits/)  
+[↑ Back to Top](#one-nomad)
 
-**Visa**  
-- [Visa - Offers](https://usa.visa.com/en_us/visa-offers-and-perks/)  
-- [Visa Signature](https://usa.visa.com/pay-with-visa/cards/visa-credit-cards/visa-signature-credit-cards.html)  
-- [Visa Infinite](https://usa.visa.com/pay-with-visa/cards/visa-credit-cards/visa-infinite-credit-cards.html)  
+## Crypto
 
-**Mastercard**    
-- [Mastercard World](https://www.mastercard.us/en-us/personal/find-a-card/world-mastercard-credit.html)  
-- [Mastercard World Elite](https://www.mastercard.us/en-us/personal/find-a-card/world-elite-mastercard-credit.html)  
+### Exchanges & Platforms
+- [Coinbase](https://www.coinbase.com/) — Major US-regulated cryptocurrency exchange and wallet platform.
+- [Binance](https://www.binance.com/en) — World's largest cryptocurrency exchange by trading volume.
+- [Crypto.com](https://crypto.com/) — Crypto exchange, app, DeFi wallet, and crypto Visa cards.
+- [Gemini](https://www.gemini.com/) — US-regulated cryptocurrency exchange and custodian.
+- [Robinhood](https://robinhood.com/us/en/) — Commission-free brokerage app supporting stocks and crypto trading.
+- [Webull](https://www.webull.com/) — Brokerage platform offering stocks, options, and crypto trading.
 
-## Crypto  
+### Market Data & News
+- [CoinMarketCap](https://coinmarketcap.com/) — Cryptocurrency price tracking, market cap rankings, and exchange data.
+- [CoinGecko](https://www.coingecko.com/) — Independent crypto data aggregator for prices, volume, and DeFi metrics.
+- [CryptoRank](https://cryptorank.io/heatmaps) — Crypto market heatmaps, tokenomics, and fundraising analytics.
+- [CryptoPanic](https://cryptopanic.com/) — Real-time cryptocurrency news aggregator with sentiment indicators.
 
-**Platforms**  
-- [Coinbase](https://www.coinbase.com/)  
-- [Robinhood](https://robinhood.com/us/en/)  
-- [Webull](https://www.webull.com/)  
-- [Crypto](https://crypto.com/)  
-- [Gemini](https://www.gemini.com/)  
-- [Binance](https://www.binance.com/en)  
+[↑ Back to Top](#one-nomad)
 
-**Resources**  
-- [CoinMarketCap](https://coinmarketcap.com/)  
-- [CryptoRank](https://cryptorank.io/heatmaps)  
-- [CoinGecko](https://www.coingecko.com/)  
-- [CryptoPanic](https://cryptopanic.com/)  
+## Currency and Metals
 
-## Currency and Metals  
+### Bullion Dealers, Testing & Price Trackers
+- [Find Bullion Prices](https://findbullionprices.com/) — Compares live dealer prices on gold and silver coins, bars, and rounds.
+- [APMEX](https://www.apmex.com/) — Major online retailer of gold, silver, platinum, and palladium bullion.
+- [JM Bullion](https://www.jmbullion.com/) — Online precious metals dealer for bullion bars, rounds, and coins.
+- [SD Bullion](https://sdbullion.com/) — Low-premium online dealer for gold and silver bullion.
+- [Monument Metals](https://monumentmetals.com/) — Online precious metals and rare coin dealer.
+- [Silver Gold Bull](https://silvergoldbull.com/) — North American precious metals dealer for bullion and collectibles.
+- [Bullion Trading LLC](https://bulliontradingllc.com/) — New York precious metals dealer for gold and silver bullion.
+- [MTB Metals](https://www.mtbmetals.com/) — Institutional precious metals wholesale distributor (Manfra, Tordella & Brookes).
+- [Sigma Metalytics](https://www.sigmametalytics.com/) — Electronic precious metal verifiers for testing gold and silver authenticity.
+- [Coin USA](https://www.coin-usa.com/) — Custom-minted challenge coins, medallions, and tokens.
 
-- [sigmametalytics](https://www.sigmametalytics.com/) - Protect your investments
-- [Coin USA](https://www.coin-usa.com/) - custom made coins
-- [Find Bullion Prices](https://findbullionprices.com/) - Find the best prices on gold and silver bullion coins, bars and rounds
-- [jmbullion](https://www.jmbullion.com/)  
-- [sdbullion](https://sdbullion.com/)  
-- [monumentmetals](https://monumentmetals.com/)  
-- [silvergoldbull](https://silvergoldbull.com/)  
-- [apmex](https://www.apmex.com/)
-- [mtbmetals](https://www.mtbmetals.com/)
-- [cacgrading](https://www.cacgrading.com/)
-- [The Coin Channel — Eric Miller Link Hub](https://solo.to/thecoinchannel)
-- [U.S. Silver Smelter Deal for Latin American Metals](https://www.scottsdalemint.com/articles/2026/u-s-secures-silver-smelter-deal-to-process-latam-metals/)
-- [Bullion Trading LLC — Buy Gold and Silver](https://bulliontradingllc.com/)
-- [Tom Vossen — Ancient Coins Dealer](https://www.vcoins.com/en/stores/tom_vossen-165/ancient-coins/Default.aspx)
-- [Baldwin's — Rare Coins and Medals Dealer](https://www.baldwin.co.uk/)
-- [CNG — Ancient Greek and Roman Coins](https://www.cngcoins.com/)
-- [SINCONA — Numismatics Auctions Zurich](https://www.sincona.com/)
+### Numismatics, Rare Coins & Grading
+- [CAC Grading](https://www.cacgrading.com/) — Third-party rare coin authentication and grading service.
+- [CNG (Classical Numismatic Group)](https://www.cngcoins.com/) — Specialist dealer and auctioneer of ancient Greek, Roman, and medieval coins.
+- [Baldwin's](https://www.baldwin.co.uk/) — Historic London dealer and auctioneer of rare coins and medals.
+- [SINCONA](https://www.sincona.com/) — Zurich-based numismatic auction house for rare coins and medals.
+- [Tom Vossen (VCoins)](https://www.vcoins.com/en/stores/tom_vossen-165/ancient-coins/Default.aspx) — Ancient coins dealer storefront on VCoins.
+- [The Coin Channel (Eric Miller)](https://solo.to/thecoinchannel) — Link hub for numismatic content and coin collecting resources.
+- [U.S. Silver Smelter Deal for Latin American Metals](https://www.scottsdalemint.com/articles/2026/u-s-secures-silver-smelter-deal-to-process-latam-metals/) — Scottsdale Mint article on Latin American silver refining.
 
-**International Mints**     
-- [USA Mint](https://www.usmint.gov/)
-- [TEXAS Mint](https://www.texasmint.com/)
-- [texasdepository](https://texasdepository.com/) - World Class Vaulting
-- [United Kingdom Mint](https://www.royalmint.com/)  
-- [Canadian Mint](https://www.mint.ca/store/template/home.jsp)  
-- [Switzerland Mint](https://www.swissmint.ch/en)
-- [Germania Mint](https://germaniamint.com/)    
-- [France Mint](https://www.monnaiedeparis.fr/fr)  
-- [Australian Mint](https://www.ramint.gov.au/)  
-- [Perth Mint](https://www.perthmint.com/) - Australian Mint  
-- [Mexican Mint](https://www.banxico.org.mx/)  
-- [New Zealand Mint](https://newzealandmint.com/)  
-- [China Mint](https://www.cmc.gov.tw/en)  
-- [South African Mint](https://www.samint.co.za/)      
-- [Geiger Edelmetalle](https://www.geiger-edelmetalle.de/en/) - Distributor for precious metals  
-- [Argor-Heraeus](https://argor-heraeus.com/) - headquartered in Switzerland  
-- [PAMP](https://www.pamp.com/) - Mint located in Switzerland  
-- [Valcambi](https://valcambi.com/) - Mint located in Switzerland
+### Government & Private Mints
+- [United States Mint](https://www.usmint.gov/) — Official US government mint producing circulating and collector coins.
+- [The Royal Mint (UK)](https://www.royalmint.com/) — Official mint of the United Kingdom.
+- [Royal Canadian Mint](https://www.mint.ca/store/template/home.jsp) — Official mint of Canada, maker of the Gold and Silver Maple Leaf.
+- [Swissmint](https://www.swissmint.ch/en) — Official federal mint of Switzerland.
+- [Monnaie de Paris (France)](https://www.monnaiedeparis.fr/fr) — Official government mint of France.
+- [Royal Australian Mint](https://www.ramint.gov.au/) — Official circulating coin mint of Australia.
+- [The Perth Mint](https://www.perthmint.com/) — Australia's official bullion mint and refiner.
+- [New Zealand Mint](https://newzealandmint.com/) — Precious metal bullion and licensed collectible coin mint.
+- [South African Mint](https://www.samint.co.za/) — Official mint of South Africa, producer of the Krugerrand.
+- [Bank of Mexico (Banxico)](https://www.banxico.org.mx/) — Mexico's central bank and issuer of Libertad bullion coins.
+- [Central Mint of China (Taiwan)](https://www.cmc.gov.tw/en) — Official mint of the Republic of China (Taiwan).
+- [Texas Mint](https://www.texasmint.com/) — Private mint producing Texas-themed gold and silver bullion.
+- [Germania Mint](https://germaniamint.com/) — European private mint known for collectible silver and gold bars and rounds.
+- [Geiger Edelmetalle](https://www.geiger-edelmetalle.de/en/) — German precious metals producer and distributor.
+- [PAMP](https://www.pamp.com/) — Swiss precious metals refiner famous for Lady Fortuna gold bars.
+- [Valcambi](https://valcambi.com/) — Swiss precious metals refiner known for CombiBars and bullion.
+- [Argor-Heraeus](https://argor-heraeus.com/) — Swiss precious metals refining and minting company.
 
-**Cash Management & Security**
-- [brinks](https://us.brinks.com/)
-- [loomis](https://www.loomis.us/)
-- [garda](https://www.garda.com/)
+### Cash Management, Vaulting & Security
+- [Texas Precious Metals Depository](https://texasdepository.com/) — High-security private bullion vaulting facility in Texas.
+- [Brink's](https://us.brinks.com/) — Global armored transport, cash management, and valuables logistics.
+- [Loomis](https://www.loomis.us/) — Cash handling, armored transport, and secure storage services.
+- [GardaWorld](https://www.garda.com/) — Global cash services and physical security provider.
 
-## Custom Products  
+[↑ Back to Top](#one-nomad)
 
-- [Gooten](http://www.gooten.com/)  
-- [Printful](http://www.printful.com/)  
-- [Apliiq](http://www.apliiq.com/)  
-- [DiscountMugs](https://www.discountmugs.com/)  
-- [StickerMule](http://www.stickermule.com/)  
-- [CustomInk](http://www.customink.com/)  
-- [Zazzle](http://www.zazzle.com/)
-- [SendCutSend](https://sendcutsend.com)
-- [Polycase](https://www.polycase.com/) - Electronics enclosures with online customization and quoting
-- [Shutterfly](http://www.shutterfly.com/)  
-- [ThingsRemembered](http://www.thingsremembered.com/)  
-- [eGrandstand](http://www.egrandstand.com/)  
-- [Shapeways](http://www.shapeways.com/)
-- [Minted](https://www.minted.com/) 
-- [Vistaprint](https://www.vistaprint.com/)  
-- [Printify](https://printify.com/)  
-- [Captivaco](https://www.captivaco.com/)
-- [EGrandStand](https://egrandstand.com/)
-- [sportsgearswag](https://www.sportsgearswag.com/) - custom sports clothing
+## Custom Products
 
-## Design and Creativity  
-- [TopoExport: Export Topographic Maps and Data](https://topoexport.com/)
-- [Topographic Map Export and Download Tool](Vector Maps & 3D Terrain Models — Architecture & Planning | TopoExport
-https://topoexport.com/)
-- [React Development Tips and Code Snippets](https://reactbits.dev/)
-- [MarsWork](https://www.marswork3d.com/) - 3D printer filament seller (PLA Basic, Matte, Silk) with reusable quick-swap spools, tuned for Bambu Lab printers
-- [Land-book — Website Design Inspiration Gallery](https://land-book.com/)
-- [Lapa Ninja — Landing Page Design Inspiration](https://www.lapa.ninja/)
-- [Photopea — Free Online Photo Editor](https://www.photopea.com/)
-- [Paper Design](https://paper.design/)
-- [Curated Design](https://curated.design/) - Curated web design inspiration
-- [Open Design](https://github.com/nexu-io/open-design) - Open-source design resources
-- [affinity](https://www.affinity.studio/)
-- [Open Design](https://github.com/nexu-io/open-design)
-- [Excalidraw](https://app.excalidraw.com/sign-up?utm_source=signin&utm_medium=app&utm_content=hamburger)
-- [Anime.js](https://animejs.com/)
-- [UI Design Inspiration Websites](https://www.reddit.com/r/webdesign/comments/1q6dmix/25_ui_design_inspiration_websites_worth/)
-* [Curated Design](https://curated.design/)
-* [Atomm](https://www.atomm.com/)
-* [Printables](https://www.printables.com/)
-- [SaveYourDeals](https://saveyourdeals.com/) - Curated Amazon deals with verified discounts and promo codes
-- [DealSeek](https://dealseek.com/) - AI-powered Amazon deal finder with verified promo codes and real price drops
-- [Spline — 3D Design Tool in Browser](https://spline.design/)
-- [Krita Features — Digital Painting Software](https://krita.org/en/features/)
-- [Euveka — Design Reference Website](https://www.euveka.com/)
-- [Krita — Free Digital Painting Software](https://krita.org/en/)
-- [Printables](https://www.printables.com/search/models?q=M5C+camera) - Prusa's 3D model repository with millions of free downloadable designs for any 3D printer
-- [Thingiverse](https://www.thingiverse.com/) - Digital designs for physical objects — world's largest 3D printing model repository
-- [OpenSCAD](https://openscad.org/) - Free open-source programmer's solid 3D CAD modeler using script-based parametric design
-- [Clay — Creative Design Agency](https://clay.global/)
+### Print-on-Demand & Custom Apparel
+- [Printful](https://www.printful.com/) — Print-on-demand apparel, accessories, and global fulfillment for e-commerce stores.
+- [Printify](https://printify.com/) — Print-on-demand marketplace connecting sellers with a global network of print providers.
+- [Gooten](https://www.gooten.com/) — Globally distributed print-on-demand and custom manufacturing platform.
+- [Apliiq](https://www.apliiq.com/) — Private-label custom clothing and streetwear print-on-demand.
+- [Custom Ink](https://www.customink.com/) — Bulk custom t-shirts, hoodies, and team or event apparel.
+- [Sports Gear Swag](https://www.sportsgearswag.com/) — Custom-designed sports jerseys, uniforms, and athletic wear.
 
-**Design & Creative Studios**
-- [madebyapricot](https://www.madebyapricot.com/)
-- [versacreative](https://versacreative.com/) 
+### Promo Items, Stickers, Stationery & Gifts
+- [Sticker Mule](https://www.stickermule.com/) — Fast custom stickers, labels, magnets, and packaging.
+- [Vistaprint](https://www.vistaprint.com/) — Custom business cards, signage, marketing materials, and promo gear.
+- [Zazzle](https://www.zazzle.com/) — Customizable gifts, invitations, apparel, and home goods.
+- [Minted](https://www.minted.com/) — Independent artist-designed stationery, invitations, and custom framing.
+- [Shutterfly](https://www.shutterfly.com/) — Personalized photo books, prints, cards, and custom photo gifts.
+- [Things Remembered](https://www.thingsremembered.com/) — Personalized and engraved gifts for special occasions.
+- [DiscountMugs](https://www.discountmugs.com/) — Wholesale custom-printed mugs, drinkware, and promotional giveaways.
+- [Grandstand](https://egrandstand.com/) — Custom-printed glassware, drinkware, and merchandise for breweries and events.
+- [Captivaco](https://www.captivaco.com/) — Custom promotional products and branded corporate merchandise.
 
-**Design Inspiration**  
-- [mobbin](https://mobbin.com/)  
-- [behance](https://www.behance.net/)
-- [UI Inspiration Sites](https://www.reddit.com/r/webdesign/comments/1q6dmix/25_ui_design_inspiration_websites_worth/)  
-- [dribbble](https://dribbble.com/)
-- [shaders](https://shaders.com/)  
+### Custom Manufacturing & 3D Printing
+- [SendCutSend](https://sendcutsend.com/) — Online laser cutting, CNC machining, and sheet metal fabrication with instant quotes.
+- [Polycase](https://www.polycase.com/) — Custom-machined and printed electronics enclosures with online quoting.
+- [Shapeways](https://www.shapeways.com/) — On-demand 3D printing and custom manufacturing service.
 
-**Tools**    
-- [lwks](https://lwks.com/) - video editing  
-- [canva](http://www.canva.com/)  
-- [pixlr](http://www.pixlr.com/)
-- [SolidCraft](https://solidcraft.io/) - Open-source parametric 3D CAD written in Rust with desktop, browser, CLI, and MCP interfaces
-- [Elegoo Jupiter 2](https://us.elegoo.com/collections/3d-printers/products/elegoo-jupiter-2) - Large-format resin 3D printer from Elegoo
-- [Opal](https://opal.google/landing/) - Build, edit, and share AI mini-apps using natural language    
-- [animejs](https://animejs.com/) - All-in-one animation engine
-- [solidworks](https://www.solidworks.com/) - The Solution for 3D CAD, Design and Product Development
-- [gimp](https://www.gimp.org/)
-- [content core](https://contentcore.xyz/) - 3D Mockups     
-- [21st.dev](https://21st.dev/home) -  the best way to create UI components
-- [jitter](https://jitter.video/)  
-- [photopea](https://www.photopea.com/)    
-- [CapCut](https://www.capcut.net/) - Video Editor
-- [descript](https://www.descript.com/) - Edit Videos & Podcasts Like a Doc
-- [figma](http://www.figma.com/)
-- [huemint](https://huemint.com/brand-intersection/) 
-- [storyblocks](https://www.storyblocks.com/)
-- [tldraw](https://www.tldraw.com/)   
-- [Home By Me](https://home.by.me/en/) - design your home in 3D  
-- [virtualthreads](https://www.virtualthreads.io/) - free 3D t-shirt mockup  
-- [thenounproject](https://thenounproject.com/)  
-- [Freedesignresources](http://freedesignresources.net/) - freebies  
-- [fireship.io](https://fireship.io/)  
-- [glorifyapp](https://www.glorifyapp.com/)  
-- [Studio.design](https://studio.design/)  
-- [Bravo Studio](https://www.bravostudio.app/)  
-- [Adobe Substance](https://www.adobe.com/products/substance3d/3d-augmented-reality.html)  
+[↑ Back to Top](#one-nomad)
+
+## Design and Creativity
+
+### Graphic Design, Photo Editing & UI Tools
+- [Figma](https://www.figma.com/) — Collaborative interface design and prototyping tool.
+- [Affinity](https://www.affinity.studio/) — Professional vector, photo, and layout design suite.
+- [Canva](https://www.canva.com/) — Browser-based graphic design platform with templates.
+- [Photopea](https://www.photopea.com/) — Free browser-based photo editor compatible with PSD, AI, and Sketch files.
+- [GIMP](https://www.gimp.org/) — Free, open-source raster image editor.
+- [Krita](https://krita.org/en/) — Free, open-source digital painting and illustration software.
+- [Pixlr](https://www.pixlr.com/) — Browser-based photo editing and AI design tools.
+- [Paper Design](https://paper.design/) — Modern browser-based visual design canvas.
+- [Excalidraw](https://excalidraw.com/) — Open-source virtual whiteboard for hand-drawn style diagrams.
+- [tldraw](https://www.tldraw.com/) — Infinite digital whiteboard and diagramming canvas.
+- [Glorify](https://www.glorifyapp.com/) — Graphic design tool tailored for e-commerce product images.
+- [Studio.Design](https://studio.design/) — Visual web design and publishing platform.
+- [Bravo Studio](https://www.bravostudio.app/) — Turns Figma designs into native mobile apps.
+- [21st.dev](https://21st.dev/home) — Open-source UI component marketplace and discovery platform.
+- [Huemint](https://huemint.com/brand-intersection/) — AI-powered color palette generator for branding and UI.
+- [Shaders](https://shaders.com/) — Interactive shader and visual effects creation tool.
+
+### 3D Design, CAD & 3D Printing
+- [Spline](https://spline.design/) — Browser-based 3D design and interactive web animation tool.
+- [SOLIDWORKS](https://www.solidworks.com/) — Industry-standard 3D CAD and product engineering software.
+- [OpenSCAD](https://openscad.org/) — Free, open-source script-based parametric 3D CAD modeler.
+- [SolidCraft](https://solidcraft.io/) — Open-source parametric 3D CAD written in Rust with desktop, browser, CLI, and MCP interfaces.
+- [Adobe Substance 3D](https://www.adobe.com/products/substance3d/3d-augmented-reality.html) — 3D texturing, material authoring, and staging suite.
+- [HomeByMe](https://home.by.me/en/) — 3D interior design and floor plan tool.
+- [TopoExport](https://topoexport.com/) — Export vector maps and 3D terrain models for architecture and planning.
+- [Printables](https://www.printables.com/) — Prusa's 3D model repository with millions of free downloadable STL/3MF files.
+- [Thingiverse](https://www.thingiverse.com/) — Large community repository of free 3D printing models.
+- [MarsWork](https://www.marswork3d.com/) — 3D printer filament (PLA Basic, Matte, Silk) with reusable quick-swap spools tuned for Bambu Lab.
+- [Elegoo Jupiter 2](https://us.elegoo.com/collections/3d-printers/products/elegoo-jupiter-2) — Large-format resin 3D printer from Elegoo.
+- [Atomm](https://www.atomm.com/) — Laser engraving and craft project community by xTool.
+
+### Motion, Video & Animation Tools
+- [Anime.js](https://animejs.com/) — Lightweight JavaScript animation engine for the web.
+- [Jitter](https://jitter.video/) — Fast, browser-based motion design and UI animation tool.
+- [Descript](https://www.descript.com/) — Video and podcast editor that lets you edit media like a text document.
+- [CapCut](https://www.capcut.net/) — Cross-platform video editing app with effects and templates.
+- [Lightworks](https://lwks.com/) — Professional non-linear video editing software.
+
+### Assets, Mockups & Resources
+- [Storyblocks](https://www.storyblocks.com/) — Unlimited royalty-free stock video, audio, and images.
+- [The Noun Project](https://thenounproject.com/) — Huge library of icons and stock photos for creators.
+- [Free Design Resources](https://freedesignresources.net/) — Curated free fonts, mockups, UI kits, and graphics.
+- [Open Design](https://github.com/nexu-io/open-design) — Open-source design resources and tooling repository.
+- [Content Core](https://contentcore.xyz/) — 3D mockups and motion design assets.
+- [VirtualThreads](https://www.virtualthreads.io/) — Free 3D t-shirt and apparel mockup generator.
+
+### Design Inspiration
+- [Mobbin](https://mobbin.com/) — Massive searchable library of real mobile and web UI/UX patterns.
+- [Behance](https://www.behance.net/) — Adobe's creative portfolio and project showcase platform.
+- [Dribbble](https://dribbble.com/) — Community showcase for UI, illustration, and branding designers.
+- [Land-book](https://land-book.com/) — Curated gallery of website and landing page design inspiration.
+- [Lapa Ninja](https://www.lapa.ninja/) — Landing page design inspiration gallery.
+- [Curated Design](https://curated.design/) — Handpicked web design inspiration catalog.
+- [25 UI Design Inspiration Websites (Reddit)](https://www.reddit.com/r/webdesign/comments/1q6dmix/25_ui_design_inspiration_websites_worth/) — Community thread listing top UI/UX inspiration sites.
+
+### Design & Creative Studios
+- [Clay](https://clay.global/) — San Francisco UI/UX, branding, and digital product design agency.
+- [Apricot](https://www.madebyapricot.com/) — Creative design and branding studio.
+- [Versa Creative](https://versacreative.com/) — Full-service marketing, branding, and creative agency.
+- [Euveka](https://www.euveka.com/) — Robotic mannequins and fashion prototyping technology.
+
+[↑ Back to Top](#one-nomad)
 
 
 ## Discounts and Deals
 
-**Student**  
-- [Student Beans](http://www.studentbeans.com/)  
-- [My Unidays](http://www.myunidays.com/)  
+### Deal Aggregators & Price Trackers
+- [Slickdeals](https://slickdeals.net/) — Community-driven deal sharing and coupon forum.
+- [SaveYourDeals](https://saveyourdeals.com/) — Curated Amazon deals with verified discounts and promo codes.
+- [DealSeek](https://dealseek.com/) — AI-powered Amazon deal finder with verified promo codes and price drops.
+- [BrickSeek](https://brickseek.com/) — Local retail inventory checker and clearance deal finder.
+- [Warehouse Runner](https://app.warehouserunner.com/) — Price tracker and markdown finder for Costco.
+- [MorningSave](https://morningsave.com/) — Daily flash deals on lifestyle and home products.
+- [VIP Outlet](https://vipoutlet.com/) — Discounted overstock and refurbished electronics and home improvement goods.
+- [Dan's Deals](https://www.dansdeals.com/) — Daily deals, credit card offers, and travel promos.
+- [Mommy Saves Big](https://www.mommysavesbig.com/) — Daily coupons, promo codes, and retail deals blog.
+- [FatFingers](https://fatfingers.com/) — Finds misspelled eBay listings for underbid bargains.
+- [Craigslist](https://www.craigslist.org/) — Local classifieds for secondhand goods and deals.
+- [SearchTempest](https://www.searchtempest.com/) — Search all US Craigslist listings at once.
 
-**Extensions**   
-- [Rakuten](https://www.rakuten.com/) - Cash back at thousands of stores  
-- [Honey](https://get.joinhoney.com/page/dr-us-simplified-yellow-general/?utm_source=goog&utm_medium=sem&utm_campaign=GOOG_US_210928_Brand_All_All_Brand-Pure-TargetImprShare_ETA_DR-US-Simplified-Yellow-General&utm_content=DR-US-Simplified-Yellow-General&gclid=Cj0KCQjwvLOTBhCJARIsACVldV3g4L1FF5QXBFKzhPgWTw3iLn33J5tcaWrNRGIXDWKtsczP07pYndUaAtEvEALw_wcB&from=r)  
-- [RetailMeNot](https://www.retailmenot.com/) - Promo codes instantly
-- [Slickdeals — Community Deal Sharing](https://slickdeals.net/)     
+### Cashback, Extensions & Coupon Tools
+- [Rakuten](https://www.rakuten.com/) — Cashback portal and browser extension for thousands of stores.
+- [Cashback Monitor](https://www.cashbackmonitor.com/) — Compares cashback and points rates across shopping portals.
+- [Savewise](https://getsavewise.com/) — Compares shopping portals and card-linked offers to maximize rewards.
+- [Capital One Shopping](https://capitaloneshopping.com/) — Browser extension for automatic coupon codes and price comparisons.
+- [Honey](https://www.joinhoney.com/) — Automatic coupon code finder and rewards browser extension.
+- [RetailMeNot](https://www.retailmenot.com/) — Promo codes, cashback offers, and browser extension.
+- [Ibotta](https://home.ibotta.com/) — Cashback app for groceries and everyday retail purchases.
+- [Fluz](https://fluz.app/) — Instant cashback via gift cards and referral bonuses.
+- [Seated](https://www.seatedapp.io/) — Earn rewards back when dining at partnered restaurants.
+- [Dosh](https://www.dosh.com/) — Card-linked cashback rewards *(verify active status)*.
+- [Lozo](https://lozo.com/) — Printable grocery coupons and savings finder.
+- [SavenDeals](https://www.savendeals.com/) — Discount coupons for Crate & Barrel, Lowe's, and Home Depot.
+- [Franklist](https://franklist.info/) — Coupon aggregator for hemp and THCA vendors.
 
-**Coupons**  
-- [Lozo](https://lozo.com/)  
+### Student, Work & Group Discounts
+- [Student Beans](https://www.studentbeans.com/) — Verified student discounts across major brands.
+- [UNiDAYS](https://www.myunidays.com/) — Free student discount and perk verification platform.
+- [ID.me Shop](https://shop.id.me/) — Verified discounts for military, teachers, first responders, and students.
+- [TicketsatWork](https://www.ticketsatwork.com/) — Corporate employee discounts on theme parks, travel, and entertainment.
+- [H-E-B PerkSpot](https://heb.perkspot.com/) — Employee discount portal for H-E-B partners.
+- [Homeschool Travel Deals](https://homeschooltraveldeals.com/) — Travel and attraction discounts for homeschool families.
 
-**Work**  
-- [HEB Perkspot](http://heb.perkspot.com/)  
-- [Tickets at Work](http://www.ticketsatwork.com/)
-- [Externships](https://www.extern.com/externships)    
+### Points, Miles & Rewards Blogs
+- [Doctor of Credit](https://www.doctorofcredit.com/) — Credit card bonuses, bank promos, and rewards news.
+- [Frequent Miler](https://frequentmiler.com/) — In-depth strategies for maximizing points, miles, and credit card rewards.
+- [Chase Experiences](https://www.chase.com/personal/credit-cards/experiences) — Exclusive events and perks for Chase cardholders.
+- [myVEGAS Rewards](https://www.mgmresorts.com/en/mgm-rewards/preferred-partners/myvegas-rewards.html) — Earn loyalty points toward MGM Resorts rooms, dining, and Vegas perks.
+- [Pay1040](https://www.pay1040.com/#/) — IRS-approved processor for paying US federal taxes by credit card.
+- [Grabr](https://grabr.io/en/) — Peer-to-peer international shopping network connecting buyers with travelers.
 
-**Savings Sites**  
-- [RetailMeNot](http://www.retailmenot.com/)  
-- [Mommy Saves Big](http://www.mommysavesbig.com/)  
-- [Chase Experiences](https://www.chase.com/personal/credit-cards/experiences)  
-- [Slickdeals](https://slickdeals.net/)  
-- [Brickseek](https://brickseek.com/)  
-- [Ibotta](https://home.ibotta.com/)
-- [MorningSave](https://morningsave.com/) - Daily deals and discounted products
-- [VIP Outlet Home Improvement](https://vipoutlet.com)
-- [Homeschool Travel Deals](https://homeschooltraveldeals.com/)    
-- [SaveYourDeals](https://saveyourdeals.com/) - Curated Amazon deals with verified discounts and promo codes
-- [Deal Seek](https://dealseek.com/) - AI-powered Amazon deal finder with verified promo codes and real price drops
-- [Doctor of Credit](https://www.doctorofcredit.com/)
-- [Franklist](https://franklist.info/) - Hemp and THCA vendor coupon aggregator site
-- [Dan’s Deals](https://www.dansdeals.com/)  
-- [Craigslist](https://www.craigslist.org/)
-- [getsavewise](https://getsavewise.com/) - Maximize rewards with Savewise
-- [FatFingers](http://fatfingers.com/)
-- [Warehouse Runner](https://app.warehouserunner.com/) - Price Tracker for Costco    
-- [Capital One Shopping](https://capitaloneshopping.com/)  
-- [Grabr](https://grabr.io/en/) - International purchasers prepay for you to buy items locally  
-- [Fluz](https://fluz.app/) - Cash back at thousands of stores + referral bonuses  
-- [Seated](https://www.seatedapp.io/) - 20%+ back at partnered restaurants  
-- [Dosh](https://www.dosh.com/) - Additional rewards when you shop, dine, and book. Can be stacked with Seated and other dining portals  
-- [Cashback Monitor](https://www.cashbackmonitor.com/) - Portal to find cash and points back for online retailers  
-- [SearchTempest](https://www.searchtempest.com/) - Search the whole USA on Craigslist  
-- [Savendeals](https://www.savendeals.com/) - Coupons for Crate & Barrel, Lowe’s, and Home Depot  
-- [MyVegas Rewards](https://www.mgmresorts.com/en/mgm-rewards/preferred-partners/myvegas-rewards.html) - Get points towards free things in Vegas  
-- [Frequent Miler](https://frequentmiler.com/) - Blog with great points + miles content  
-- [Doctor Of Credit](https://www.doctorofcredit.com/) - Blog with great points + miles content  
-- [Pay1040.com](https://www.pay1040.com/#/) - Pay taxes with your credit card  
-- [ID.me](https://shop.id.me/) - Discounts for teachers, military, and more  
+[↑ Back to Top](#one-nomad)
 
 
 
 ## Docs and Files
 
-- [Paperless-ngx](https://docs.paperless-ngx.com/) - Open-source document management system that transforms physical documents into a searchable online archive with OCR
-- [Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) - Self-hosted PDF manipulation tool with merge, split, convert, and OCR
-- [Zotero](https://www.zotero.org/)
-- [SiYuan](https://github.com/siyuan-note/siyuan) - Privacy-first, open-source personal knowledge management system with block-level references and Markdown editing, self-hostable
-- [Papra](https://papra.app/en/) - Document management and organization tool
+### Document & Knowledge Management
+- [Paperless-ngx](https://docs.paperless-ngx.com/) — Open-source document management system with OCR for searchable archives.
+- [Papra](https://papra.app/en/) — Minimalist document management and organization platform.
+- [SiYuan](https://github.com/siyuan-note/siyuan) — Privacy-first, open-source personal knowledge base with block-level references and Markdown.
+- [Zotero](https://www.zotero.org/) — Free, open-source reference manager for organizing research papers and citations.
 
+### PDF Tools & File Conversion
+- [Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) — Self-hosted all-in-one PDF manipulation tool (merge, split, convert, OCR).
+- [BentoPDF](https://www.bentopdf.com/) — Browser-based PDF conversion and utility tool.
+- [PDFCraft](https://github.com/PDFCraftTool/pdfcraft) — Open-source PDF processing tool.
+- [PDF-Craft](https://github.com/oomol-lab/pdf-craft) — Open-source library for converting scanned PDFs into Markdown and EPUB.
+- [CloudConvert](https://cloudconvert.com/) — Online file converter supporting 200+ document, audio, video, and image formats.
+- [Zamzar](https://www.zamzar.com/) — Web-based file format converter.
+- [HowToConvert](https://howtoconvert.co/) — Free online file conversion tools.
 
-**File Transfer**  
-- [File Pizza](https://file.pizza/)  
-- [Send Anywhere](https://send-anywhere.com/)  
-- [Smash File Transfer](https://fromsmash.com/)  
-- [Snapdrop](https://snapdrop.net/)
-- [limewire](https://limewire.com/)
-- [AlterSend](https://altersend.com/) - Open-source encrypted peer-to-peer file transfer
-- [bvckup2](https://bvckup2.com/) - Simple fast backup     
-- [Blip](https://blip.net/) - Fastest way to send files across devices  
-- [LocalSend](https://localsend.org/) - Share files to nearby devices
-- [BentoPDF — PDF Conversion Tool](https://www.bentopdf.com/)
-- [PDFCraft — PDF Processing Tool](https://github.com/PDFCraftTool/pdfcraft)
-- [PDF-Craft — PDF Processing Library](https://github.com/oomol-lab/pdf-craft)
-- [Croc — Secure File Transfer Tool](https://github.com/schollz/croc)
-- [Croc Documentation — File Transfer](https://schollz.com/docs/software/croc/)
+### File Transfer & Backup
+- [LocalSend](https://localsend.org/) — Open-source, cross-platform AirDrop alternative for sharing files on a local network.
+- [Blip](https://blip.net/) — Fast cross-device file transfer app with no size limits.
+- [Croc](https://github.com/schollz/croc) — Open-source CLI tool for secure, end-to-end encrypted peer-to-peer file transfers.
+- [AlterSend](https://altersend.com/) — Open-source encrypted peer-to-peer file transfer.
+- [FilePizza](https://file.pizza/) — Free peer-to-peer file transfers directly in your browser.
+- [Snapdrop](https://snapdrop.net/) — Browser-based local network file sharing.
+- [Send Anywhere](https://send-anywhere.com/) — Cross-platform file sharing via 6-digit keys or links.
+- [Smash](https://fromsmash.com/) — Large file transfer service with no file size limit.
+- [LimeWire](https://limewire.com/) — Cloud file sharing and AI content publishing platform.
+- [Bvckup 2](https://bvckup2.com/) — Fast, lightweight Windows delta-copy backup software.
 
-**File Conversion**  
-- [Zamzar](https://www.zamzar.com/)  
-- [CloudConvert](https://cloudconvert.com/)  
-- [HowToConvert](https://howtoconvert.co/)  
+### Text-to-Speech Readers
+- [Speechify](https://speechify.com/) — AI text-to-speech app for listening to PDFs, docs, and articles.
+- [Speech Central](https://speechcentral.net/) — Text-to-speech reader app for books, articles, and documents.
+- [ElevenLabs Text to Speech](https://elevenlabs.io/text-to-speech) — Realistic AI voice synthesis and narration.
+- [Unreal Speech](https://unrealspeech.com/) — Fast, low-cost text-to-speech API.
+- [Voicepal](https://voicepal.org/) — Voice-driven writing and audio assistant.
 
-**Text to Speech Reader**  
-- [Speechify](https://speechify.com/)  
-- [Voicepal](https://voicepal.org/)
-- [unrealspeech](https://unrealspeech.com/) - Text to Speech API     
-- [SpeechCentral](https://speechcentral.net/) - The world-leading text-to-speech AI app  
-- [Eleven Labs](https://elevenlabs.io/text-to-speech)  
+[↑ Back to Top](#one-nomad)
 
 
 ## Dupes
 
-**Fragrance Clones**  
-- [Alt Fragrances](https://altfragrances.com/)  
-- [Oakcha](https://www.oakcha.com/)  
-- [Dua Brand](https://theduabrand.com/)  
-- [Dossier](https://dossier.co/)  
-- [Oil Perfumery](https://us.oilperfumery.com/) - 20% off: **OP20**  
-- [Alexandria Fragrances](https://alexandriafragrances.com/)  
-- [Lazy Royal](https://www.lazyroyal.com/) - 25% off: **LAZYOIL**
-- [montagneparfums](https://www.montagneparfums.com/) 
+### Fragrance Clones
+- [Montagne Parfums](https://www.montagneparfums.com/) — Small-batch niche fragrance clones blended to order in New York.
+- [Dossier](https://dossier.co/) — Designer-inspired perfumes made in Grasse, France.
+- [Oakcha](https://www.oakcha.com/) — Extrait de parfum inspired by luxury and niche scents.
+- [Alt Fragrances](https://altfragrances.com/) — Vegan, cruelty-free designer fragrance alternatives.
+- [The Dua Brand](https://theduabrand.com/) — High-concentration clones and hybrids of rare niche fragrances.
+- [Alexandria Fragrances](https://alexandriafragrances.com/) — Extrait-strength fragrance inspirations and original blends.
+- [Oil Perfumery](https://us.oilperfumery.com/) — Roll-on perfume oil impressions of designer and niche scents *(20% off: `OP20`)*.
+- [Lazy Royal](https://www.lazyroyal.com/) — Perfume oils inspired by luxury fragrances *(25% off: `LAZYOIL`)*.
 
-**Other Sites**    
-- [Amazing Dupes](https://www.amazingdupes.com/) - Cheap designer alternatives  
-- [Italic](https://italic.com/) - Luxury without labels
-- [repsguide](https://repsguide.com/) 
-- [Dupe](https://dupe.com/) - Find similar products for less
-- [MEGA DUPE SHEET](https://docs.google.com/spreadsheets/d/1zyyLPCHd-8AQwsB12xK8CZpj2btgsI58Jbj-qCmGpLE/edit?pli=1&gid=1440052989#gid=1440052989) 
+### Fashion, Home & General Dupes
+- [Dupe](https://dupe.com/) — Visual search engine for finding cheaper lookalikes of furniture and fashion items.
+- [Amazing Dupes](https://www.amazingdupes.com/) — Directory of affordable alternatives to designer fashion and accessories.
+- [Italic](https://italic.com/) — Unbranded luxury goods made in the same factories as top designer labels.
+- [RepsGuide](https://repsguide.com/) — Community directory and guides for replica fashion and sneakers.
+- [Mega Dupe Sheet (Google Sheets)](https://docs.google.com/spreadsheets/d/1zyyLPCHd-8AQwsB12xK8CZpj2btgsI58Jbj-qCmGpLE/edit?pli=1&gid=1440052989#gid=1440052989) — Community-curated spreadsheet of product dupes.
+
+[↑ Back to Top](#one-nomad)
 
 
 
