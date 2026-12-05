@@ -36,6 +36,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [🎓 Education and Courses](#education-and-courses)
 - [⚡ Electricity](#electricity)
 - [🎬 Entertainment](#entertainment)
+- [EU Europe and United Kingdom](#europe-and-united-kingdom)
 - [🗓️ Events](#events)
 - [💵 Finance](#finance)
 - [📈 Financial Markets and Trading](#financial-markets-and-trading)
@@ -54,6 +55,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [🖼️ Images and Photos](#images-and-photos)
 - [🇮🇳 India](#india)
 - [🌍 International Companies](#international-companies)
+- [🇯🇵 Japan](#japan)
 - [💍 Jewelry](#jewelry)
 - [🍴 Kitchen](#kitchen)
 - [🐧 Linux](#linux)
@@ -86,6 +88,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [🔧 Tools](#tools)
 - [🚂 Toys and Games](#toys-and-games)
 - [✈️ Travel](#travel)
+- [🇹🇷 Turkiye](#turkiye) 
 - [🇦🇪 United Arab Emirates](#united-arab-emirates)
 - [🇺🇸 US and Government](#us-and-government)
 - [🚗 Vehicles](#vehicles)
@@ -1436,6 +1439,64 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ## China
 
+## China
+
+### Essential Travel, Maps & Super-Apps
+- [Alipay](https://global.alipay.com/) — Essential Chinese digital wallet accepting foreign Visa/Mastercard for QR payments, metro passes, and DiDi/Meituan mini-apps.
+- [WeChat](https://www.wechat.com/) — Ubiquitous Chinese super-app unifying messaging, WeChat Pay, museum bookings, and restaurant QR ordering.
+- [Amap (Gaode Maps)](https://www.amap.com/) — China's premier navigation, transit, and local-discovery map app with full English mode for travelers.
+- [Railway 12306](https://www.12306.cn/en/) — Official China Railway portal and English-capable app for booking high-speed train tickets with zero agency surcharge.
+- [Trip.com](https://www.trip.com/) — Global travel booking powerhouse essential for foreigner-friendly Chinese hotels, trains, eSIMs, and attractions.
+- [DiDi](https://www.didiglobal.com/) — China's dominant ride-hailing platform (also accessible directly inside Alipay and WeChat mini-programs).
+- [Meituan](https://www.meituan.com/) — China's mega local-services super-app for food delivery, shared bikes, power banks, and hotel deals.
+- [Dianping](https://www.dianping.com/) — China's go-to crowdsourced restaurant review, visual menu, and local dining-discount directory.
+- [Xiaohongshu (RedNote)](https://www.xiaohongshu.com/) — Visual lifestyle and discovery platform widely used as China's search engine for travel tips, cafes, and product reviews.
+
+### E-Commerce, Wholesale & Proxy Sourcing
+- [Alibaba](https://www.alibaba.com/) — World's largest B2B wholesale and factory-direct global sourcing marketplace.
+- [AliExpress](https://www.aliexpress.com/) — Global direct-to-consumer marketplace for Chinese electronics, tools, and everyday goods.
+- [1688](https://www.1688.com/) — China's domestic B2B wholesale platform offering true factory-floor pricing.
+- [Taobao](https://www.taobao.com/) — China's massive consumer e-commerce marketplace for virtually any product imaginable.
+- [JD.com](https://www.jd.com/) — Major Chinese e-commerce and logistics giant prized for authentic electronics and same-day delivery.
+- [Pinduoduo](https://www.pinduoduo.com/) — China's social group-buying e-commerce giant (parent company of Temu).
+- [Temu](https://www.temu.com/) — Ultra-low-price global direct-from-factory marketplace by PDD Holdings.
+- [Superbuy](https://www.superbuy.com/) — Popular international shopping agent and parcel forwarder for ordering from Taobao and 1688.
+- [POP MART](https://www.popmart.com/) — Global designer toy and blind-box collectibles phenomenon based in Beijing.
+
+### EVs, Robotics & Frontier Hardware
+- [BYD](https://www.byd.com/us) — World's largest plug-in EV and Blade Battery manufacturer spanning passenger cars, buses, and energy storage.
+- [Xiaomi](https://www.mi.com/global/) — Global consumer electronics, HyperOS smart home, and SU7/YU7 electric vehicle manufacturer.
+- [NIO](https://www.nio.com/) — Chinese smart electric vehicle manufacturer renowned for 3-minute automated battery-swapping stations.
+- [XPENG](https://www.xpeng.com/) — Chinese smart electric vehicle, autonomous driving, and AeroHT flying-car manufacturer.
+- [Li Auto](https://www.lixiang.com/en/) — Leading Chinese extended-range electric luxury family SUV manufacturer.
+- [Zeekr](https://www.zeekrglobal.com/) — Geely's premium global electric vehicle brand.
+- [CATL](https://www.catl.com/en/) — World's largest manufacturer of EV and grid-scale lithium-ion batteries.
+- [DJI](https://www.dji.com/) — Shenzhen global leader in consumer drones, camera gimbals, wireless mics, and action cameras.
+- [Insta360](https://www.insta360.com/) — Innovative Shenzhen maker of 360-degree, thumb-sized, and AI-tracked action cameras.
+- [Unitree Robotics](https://www.unitree.com/) — Hangzhou robotics pioneer building affordable quadruped robots (Go2) and mass-produced humanoids (G1).
+- [AgiBot](https://www.agibot.com/) — Shanghai embodied-AI and general-purpose humanoid robotics startup scaling industrial deployment.
+- [Roborock](https://us.roborock.com/) — Leading robotic vacuum and automated floor-care hardware brand.
+- [UGREEN](https://www.ugreen.com/) — Popular Shenzhen hardware brand for GaN chargers, USB-C hubs, and NASync home NAS enclosures.
+
+### AI, Tech Giants & Consumer Electronics
+- [DeepSeek](https://www.deepseek.com/) — Hangzhou AI lab developing frontier open-weight language and reasoning models.
+- [Tencent](https://www.tencent.com/en-us/index.html) — Shenzhen tech conglomerate behind WeChat, global gaming studios, and Hunyuan AI.
+- [Huawei](https://www.huawei.com/en/) — Global telecommunications, HarmonyOS, tri-fold smartphone, and Ascend AI chip giant.
+- [Huawei Central](https://www.huaweicentral.com/) — Independent news, updates, and firmware coverage for Huawei devices.
+- [Lenovo](https://www.lenovo.com/) — Global PC powerhouse behind ThinkPad laptops, Legion gaming rigs, and Motorola smartphones.
+- [OnePlus](https://www.oneplus.com/) — Performance-focused smartphone, tablet, and wearable hardware brand.
+- [HONOR](https://www.honor.com/global/) — Global smartphone and ultra-thin foldable hardware manufacturer.
+- [OPPO](https://www.oppo.com/en/) — Global smartphone, foldable, and imaging hardware manufacturer.
+- [vivo](https://www.vivo.com/en) — Global smartphone brand partnering with ZEISS on mobile photography systems.
+- [Origin Quantum — Origin Pilot OS](https://m.originqc.com.cn/en/programming/pilotos) — China's first open-source quantum computer operating system.
+- [Foxconn](https://www.foxconn.com/en-us) — Taiwanese multinational electronics contract manufacturer with major manufacturing hubs across China.
+
+### Media, Culture & China Tech News
+- [Bilibili](https://www.bilibili.com/) — China's youth-driven video platform known for long-form tech reviews, anime, gaming, and bullet-comment streams.
+- [South China Morning Post](https://www.scmp.com/) — Hong Kong-based English-language journalism covering China, tech, and Asia.
+- [Rest of World](https://restofworld.org/) — Independent journalism covering tech ecosystems across China and non-Western markets.
+- [Pandaily](https://pandaily.com/) — English-language tech publication covering Chinese innovation, EVs, hardware, and startups.
+
 - [DeepSeek](https://www.deepseek.com/) — Chinese AI lab developing frontier open-weight language and reasoning models.
 - [BYD](https://www.byd.com/us) — Major Chinese electric vehicle (EV) and battery manufacturer.
 - [NIO](https://www.nio.com/) — Chinese smart electric vehicle manufacturer known for battery-swapping tech.
@@ -2052,6 +2113,60 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [UnionCrax](https://union-crax.xyz/) — PC game download site *(unofficial/piracy)*.
 
 [↑ Back to Top](#one-nomad)
+
+## Europe and United Kingdom
+
+### Rail, Flights & Pan-European Travel
+- [Trainline](https://www.thetrainline.com/) — Europe and the UK's leading app for comparing and booking train and coach tickets across 270+ carriers.
+- [Omio](https://www.omio.com/) — Multi-modal European booking platform comparing trains, buses, flights, and ferries in one search.
+- [Eurail / Interrail](https://www.eurail.com/) — Flexible all-in-one rail passes for unlimited train travel across 33 European countries.
+- [Eurostar](https://www.eurostar.com/) — High-speed international rail connecting London, Paris, Brussels, Amsterdam, and Cologne.
+- [DB Navigator (Deutsche Bahn)](https://int.bahn.de/en) — Essential timetable and ticketing tool for German and cross-border European rail routes.
+- [FlixBus](https://www.flixbus.com/) — Europe's largest low-cost intercity bus and FlixTrain network spanning 40+ countries.
+- [BlaBlaCar](https://www.blablacar.com/) — Europe's dominant long-distance carpooling and intercity bus sharing marketplace.
+- [The Man in Seat 61](https://www.seat61.com/) — Definitive independent guide to European train travel, sleeper trains, and cross-border rail tickets.
+- [Ryanair](https://www.ryanair.com/) — Europe's largest ultra-low-cost airline connecting 200+ regional and major airports.
+- [easyJet](https://www.easyjet.com/) — Major UK and European budget airline serving primary city airports across the continent.
+
+### Fintech, Neobanks & Investing
+- [Monzo](https://monzo.com/) — UK's flagship digital bank known for instant spend alerts, savings pots, and zero foreign-exchange fees.
+- [Starling Bank](https://www.starlingbank.com/) — Award-winning UK digital bank for personal, joint, and small-business current accounts.
+- [N26](https://n26.com/) — Berlin-based pan-European mobile bank offering IBAN accounts, Spaces sub-accounts, and zero FX markup.
+- [Trade Republic](https://traderepublic.com/) — Leading European mobile broker for commission-free ETF savings plans, stocks, and high-yield euro cash.
+- [Bunq](https://www.bunq.com/) — Dutch digital neobank designed for expats and nomads with multi-currency local European IBANs.
+- [Adyen](https://www.adyen.com/) — Amsterdam-based global payment processing infrastructure powering major European and global enterprises.
+
+### E-Commerce, Fashion & Secondhand
+- [Zalando](https://www.zalando.com/) — Europe's largest online fashion, footwear, and beauty marketplace operating across 25 countries.
+- [Vinted](https://www.vinted.com/) — Europe's dominant zero-seller-fee peer-to-peer marketplace for secondhand clothing, homeware, and electronics.
+- [Allegro](https://allegro.pl/) — Central and Eastern Europe's largest e-commerce marketplace based in Poland.
+- [Bol.com](https://www.bol.com/) — Leading online retail marketplace across the Netherlands and Belgium.
+- [OTTO](https://www.otto.de/) — Germany's premier domestic e-commerce marketplace for home goods, fashion, and electronics.
+- [ManoMano](https://www.manomano.fr/) — Europe's largest specialized online marketplace for DIY, tools, and home improvement.
+- [Decathlon](https://www.decathlon.com/) — French global sporting goods and outdoor gear powerhouse famous for high-value house brands.
+- [ASOS](https://www.asos.com/) — Major UK online fashion and cosmetics retailer shipping globally.
+- [Argos](https://www.argos.co.uk/) — Iconic UK multi-category retailer known for Fast Track same-day delivery and Sainsbury's collection.
+- [IKEA](https://www.ikea.com/) — Swedish flat-pack furniture, kitchen, and minimalist home design global leader.
+
+### Real Estate & Local Classifieds
+- [Rightmove](https://www.rightmove.co.uk/) — The UK's largest residential property portal for buying, renting, and sold-price history.
+- [Zoopla](https://www.zoopla.co.uk/) — Major UK real estate marketplace featuring instant home value estimates and running-cost breakdowns.
+- [Idealista](https://www.idealista.com/) — Leading real estate portal for buying and renting homes across Spain, Portugal, and Italy.
+- [ImmoScout24](https://www.immobilienscout24.de/) — Germany and Austria's dominant online real estate marketplace.
+- [SeLoger](https://www.seloger.com/) — France's premier residential real estate and apartment rental portal.
+- [leboncoin](https://www.leboncoin.fr/) — France's #1 classifieds platform for secondhand goods, cars, vacation rentals, and real estate.
+- [Kleinanzeigen](https://www.kleinanzeigen.de/) — Germany's largest local classifieds marketplace for secondhand items, furniture, and apartments.
+
+### European Tech, Deals & Media
+- [DeepL](https://www.deepl.com/) — Cologne-based neural translation platform renowned for nuanced European and Asian language accuracy.
+- [Spotify](https://open.spotify.com/) — Stockholm-founded global audio streaming leader for music, podcasts, and audiobooks.
+- [HotUKDeals](https://www.hotukdeals.com/) — UK's largest community-voted deal, voucher, and price-error hunting forum.
+- [mydealz](https://www.mydealz.de/) — Germany's massive community deal-sharing platform (part of the Pepper network).
+- [BBC](https://www.bbc.com/) — UK's global public broadcaster for news, world service reporting, and documentaries.
+- [Euronews](https://www.euronews.com/) — Pan-European multilingual news network covering EU policy, business, and culture.
+
+[↑ Back to Top](#one-nomad)
+
 
 ## Events
 
@@ -2742,6 +2857,53 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 [↑ Back to Top](#one-nomad)
 
+## Japan
+
+### Essential Travel, Transit & Safety
+- [SmartEX](https://smart-ex.jp/en/index.php) — Official JR online portal and app for booking Tokaido, Sanyo, and Kyushu Shinkansen bullet train tickets.
+- [Japan Travel by NAVITIME](https://japantravel.navitime.com/en/) — Essential English transit router supporting JR Pass filters, platform numbers, and offline maps.
+- [Jorudan Japan Transit Planner](https://world.jorudan.co.jp/mln/en/) — Fast, accurate Japanese train timetable and regional route calculator.
+- [Suica (JR East)](https://www.jreast.co.jp/multi/en/pass/suica.html) — Japan's flagship contactless IC transit and convenience-store payment card (supported natively in Apple Wallet).
+- [GO Taxi](https://go.goinc.jp/en/) — Japan's largest taxi-hailing app accepting international credit cards across major cities.
+- [NERV Disaster Prevention](https://nerv.app/en/) — Real-time Japanese earthquake early warnings, tsunami alerts, and typhoon radar in English.
+- [MyMizu](https://www.mymizu.co/) — Crowdsourced map of 200,000+ free public water refill stations across Japan.
+- [Payke](https://payke.co.jp/en/) — Barcode scanner that instantly translates Japanese pharmacy, snack, and skincare labels and ingredients into English.
+- [Japan-Guide.com](https://www.japan-guide.com/) — Gold-standard, deeply maintained English travel encyclopedia for Japanese cities, ryokans, and transit.
+- [Klook](https://www.klook.com/) — Widely used booking platform for Japanese theme parks, museum entries, Shinkansen passes, and luggage transfers.
+
+### E-Commerce, Resale & Proxy Shopping
+- [Rakuten Ichiba](https://www.rakuten.co.jp/) — Japan's largest e-commerce marketplace and points ecosystem hosting thousands of official domestic stores.
+- [Amazon Japan](https://www.amazon.co.jp/) — English-friendly Japanese Amazon storefront with fast domestic delivery and international shipping on select goods.
+- [Mercari Japan](https://jp.mercari.com/) — Japan's dominant peer-to-peer marketplace for secondhand fashion, collectibles, cameras, and gaming.
+- [ZOZOTOWN](https://zozo.jp/) — Japan's largest online fashion mall carrying hundreds of domestic Tokyo and streetwear labels.
+- [Bic Camera](https://www.biccamera.com/) — Major Japanese electronics, camera, watch, and home-appliance retailer popular for tax-free shopping.
+- [Yodobashi Camera](https://www.yodobashi.com/) — Iconic Japanese megastore for electronics, photography gear, stationery, and hobby models.
+- [Buyee](https://buyee.jp/) — Official international proxy service for buying from Mercari Japan, Yahoo! Japan Auctions, and Rakuten.
+- [ZenMarket](https://zenmarket.jp/) — Flat-fee Japanese proxy shopping and parcel-consolidation service shipping Japanese marketplaces worldwide.
+- [Don Quijote (Donki)](https://www.donki.com/en/) — Japan's iconic 24-hour discount megastore for snacks, cosmetics, souvenirs, and tax-free shopping.
+- [Nitori](https://www.nitori-net.jp/) — Japan's leading affordable minimalist furniture and home-goods retailer.
+
+### Food, Dining & Daily Life
+- [Tabelog](https://tabelog.com/en/) — Japan's authoritative restaurant review and reservation platform (ratings above 3.5 indicate standout dining).
+- [TableCheck](https://www.tablecheck.com/en/japan) — Real-time English reservation platform for sought-after Tokyo and Kyoto restaurants and omakase counters.
+- [LINE](https://line.me/en/) — Ubiquitous Japanese messaging app used for daily chat, restaurant waitlists, and local business notifications.
+- [Yamato Transport (Kuroneko)](https://www.global-yamato.com/en/hands-free-travel/) — Japan's famous luggage-forwarding service (Takuhaibin) shipping suitcases between airports and hotels overnight.
+
+### J-Beauty, Fashion & Design
+- [Shiseido](https://www.shiseido.com/) — Historic Tokyo prestige skincare and cosmetics powerhouse behind Ultimune and Vital Perfection.
+- [SK-II](https://www.sk-ii.com/) — Iconic Japanese luxury skincare celebrated for its Pitera-powered Facial Treatment Essence.
+- [Hada Labo](https://hadalabousa.com/) — Cult-favorite Japanese drugstore skincare known for multi-weight hyaluronic acid lotions.
+- [Snow Peak](https://www.snowpeak.com/) — Heritage Japanese titanium camping gear, outdoor furniture, and technical apparel brand.
+- [Hobonichi Techo](https://www.1101.com/store/techo/en/) — Cult-favorite Japanese daily paper planners crafted with ultra-thin Tomoe River paper.
+- [Loft](https://www.loft.co.jp/) — Premier Japanese lifestyle department store for stationery, design goods, and J-beauty.
+
+### Tech, Culture & Media
+- [Nintendo](https://www.nintendo.com/) — Kyoto-based gaming pioneer behind Mario, Zelda, and the Switch hardware ecosystem.
+- [Sony](https://www.sony.com/) — Global Japanese powerhouse spanning PlayStation, Alpha mirrorless cameras, audio, and imaging sensors.
+- [NHK WORLD-JAPAN](https://www3.nhk.or.jp/nhkworld/) — Japan's official English-language public broadcaster for live news, documentaries, and disaster coverage.
+- [The Japan Times](https://www.japantimes.co.jp/) — Japan's oldest and largest English-language daily newspaper.
+
+[↑ Back to Top](#one-nomad)
 
 ## Jewelry
 
@@ -3388,6 +3550,96 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Bahria Town](https://bahriatown.com/) — Major privately developed gated residential communities across Pakistan.
 - [Zameen.com](https://www.zameen.com/) — Leading Pakistani real estate portal for buying, selling, and renting residential and commercial property.    
 
+## Pakistan — Restaurants, Food, Drinks & Hospitality
+
+### Desi, BBQ & Heritage Dining
+- [The Monal Restaurant](https://themonal.com/) — Pakistan's iconic dining and hospitality group operating across Islamabad (Mall of Imarat Rooftop), Rawalpindi, Lahore, Murree, Peshawar, and Bhera.
+- [Savour Foods](https://www.savourfoods.com.pk/) — Legendary Islamabad and Rawalpindi institution famous for its signature Pulao Kabab and crisp chicken meals.
+- [Kababjees](https://kababjees.com/) — Flagship Pakistani BBQ, karahi, continental, hi-tea, and Do Darya/Highway dining institution expanding nationwide.
+- [Kolachi](https://bunyaandevelopers.com/live-bunyaan/places/kolachi-do-darya) — Iconic Karachi waterfront dining destination at Do Darya and Ocean Towers famed for BBQ platters, karahi, and seafood.
+- [Coconut Grove](https://yaafta.com/karachi/pechs/coconut-grove-tipu-sultan) — Tropical-themed open-air restaurant on Tipu Sultan Road, Karachi serving Pakistani BBQ, Chinese, and continental dishes.
+- [Taj Darbar](https://foodoplanet.com/listing/taj-darbar/) — Open-air and rooftop dining spot on Karachi's Super Highway known for mutton karahi, BBQ, and late-night family dinners.
+- [Mangroves](https://www.foodpakistan.pk/restaurant/mangroves--the-ultimate-cuisine) — Super Highway fine-dining destination in Karachi serving Pakistani BBQ, karahi, steaks, and burgers.
+- [Bar.B.Q Tonight](https://www.barbq-tonight.com/) — Legendary Karachi charcoal grill and Pakistani fine-dining institution since 1988, famous for gola kabab and Clifton/Highway dining.
+- [Bundu Khan](https://bundukhan.pk/) — Heritage Pakistani BBQ and desi restaurant chain celebrated nationwide for seekh kababs, Bihari boti, malai boti, karahi, and puri paratha.
+- [Haveli Restaurant](https://www.haveli.com.pk/) — Iconic Walled City rooftop fine-dining destination on Lahore's Fort Road Food Street overlooking the Badshahi Mosque.
+- [Andaaz Restaurant](https://andaazrestaurant.com/) — Restored heritage haveli opposite Lahore's Badshahi Mosque offering reservation-only rooftop Pakistani fine dining.
+- [Salt'n Pepper](https://saltnpepper.com.pk/) — Pioneering Lahore hospitality empire spanning classic Pakistani dining, Salt'n Pepper Village live buffets, and express outlets nationwide.
+- [Butt Karahi](https://butt-karahi.com/) — Iconic Lahori desi-ghee and butter karahi destination with popular branches in Lahore and Islamabad.
+- [Lal Qila](https://lalqila.com/) — Mughlai fortress-themed Karachi landmark renowned for live tandoori BBQ, traditional Pakistani buffets, and hi-tea spreads.
+- [Student Biryani](https://studentbiryani.com/) — Iconic Karachi biryani institution founded in 1969, serving classic spicy Sindhi-style biryani across Pakistan and abroad.
+- [Javed Nihari](https://javednihari.com/) — Karachi's legendary Federal B Area institution famous for slow-cooked beef nihari and maghaz nihari.
+- [Shaheen Shinwari](https://shaheenshinwari.pk/) — Popular Karachi Super Highway Pashtun and Afghani dining landmark known for dumba karahi, rosh, and charcoal BBQ.
+
+### Middle Eastern & Turkish Dining
+- [Mandi House](https://mandihouse.pk/) — Karachi favorite for authentic Arabian mandi, madbee, and charcoal-grilled Middle Eastern kebabs.
+- [Zeytin](https://zeytin.pk/) — Upscale Turkish restaurant in Karachi serving charcoal-grilled kebabs, pide, mezze, and Turkish desserts.
+- [Ala Rahi](https://alarahi.com.pk/) — Karachi Turkish and Mediterranean restaurant popular for grand mixed-meat platters, kebabs, and kunafa.
+
+### American, Steakhouses, Burgers & Pizza
+- [Roadhouse Kitchen](https://roadhousekitchen.com/) — Karachi American-style kitchen known for burgers, pizzas, pastas, and cheese-stuffed steaks.
+- [Meat The Cheese](https://meatthecheese.pk/) — Karachi and Lahore steakhouse specializing in weighed Angus ribeye and T-bone cuts, wood-smoked brisket, and cheesy pastas.
+- [California Pizza](https://californiapizza.com.pk/) — Major Pakistani pizza chain known for loaded cheesy crusts and nationwide delivery across Karachi, Lahore, and beyond.
+- [OPTP](https://www.optp.pk/) — One Potato Two Potato; Pakistan's homegrown fast-food favorite famous for hand-cut fries and smashed beef burgers.
+- [Cheezious](https://cheezious.com/) — Islamabad-born local pizza and fast-food powerhouse famed nationwide for Crown Crust pizza and Bihari rolls.
+- [Ranchers](https://rancherscafe.com/) — Wildly popular cowboy-themed Pakistani burger and pizza chain spanning Islamabad, Rawalpindi, and Lahore.
+- [Kababjees Fried Chicken](https://kababjeesfriedchicken.com/) — Rapidly expanding homegrown Pakistani fried chicken and zinger chain rivaling global fast-food giants.
+- [Brim Burgers](https://brimburgers.blinkco.io/) — Trending Lahore and multi-city smash-burger hotspot praised for lacy Oklahoma-style beef patties.
+- [Daily Deli Co.](https://www.dailydelico.com/) — Lahore-born gourmet beef burger favorite consistently ranked at the top of Pakistan's smash-burger scene.
+- [Burger Lab](https://burgerlab.com.pk/) — Karachi-born gourmet smashed-burger pioneer scaled nationwide with signature Doppler and Quadra burgers.
+
+### Fine Dining, Modern Cafés & Brunch
+- [Xander's](https://xanders.pk/) — Beloved Karachi and Islamabad modern café famous for sourdough sandwiches, wood-fired pizzas, pastas, and all-day brunch.
+- [Café Aylanto](https://obhospitalitygroup.com/cafe-aylanto/) — Upscale Mediterranean and European fine-dining mainstay across Karachi, Lahore, and Islamabad since 1996.
+- [Colette](https://colette.pk/) — Chic Karachi all-day café and brunch spot by the Xander's team, known for crepes, pastries, and steaks.
+- [Arcadian Café](https://arcadiancafe.com/) — Top-rated Lahore contemporary dining destination famed for Asian-fusion and continental plates at Gulberg and Raya.
+
+### Chinese, Thai & Pan-Asian
+- [Asian Wok](https://asianwok.pk/) — Monal Group's flagship Chinese, Thai, and Japanese fine-dining chain across Islamabad, Rawalpindi, Lahore, and Murree.
+- [Bam-Bou](https://bam-bou.com/) — Contemporary Chinese restaurant in Karachi known for family-style classics, fresh wok dishes, and reliable delivery.
+- [Cocochan](https://www.foodpanda.pk/restaurant/t0iv/cocochan) — Popular Pan-Asian restaurant in Karachi (Tipu Sultan & Clifton) serving Thai, Chinese, and sushi.
+- [Su Jing](https://sujing.com.pk/) — Karachi Chinese and fusion eatery offering classic wok dishes and signature burgers.
+- [Ginsoy](https://ginsoy.com/) — Pakistan's iconic "Extreme Chinese" restaurant chain famous for chow mein, hot-and-sour soup, and spicy desi-Chinese staples.
+- [Sumo](https://order.sumo.pk/) — Premier Karachi Japanese dining and live teppanyaki restaurant serving sushi, robata grill, and wagyu cuts.
+- [Chop Chop Wok](https://www.chopchopwok.pk/) — Trending Pan-Asian fast-casual favorite across Karachi, Lahore, and Islamabad for customizable wok bowls and sushi.
+
+### Desserts, Ice Cream, Bakeries & Mithai
+- [The Waffle Bar](https://wafflebar.pk/) — Karachi dessert bar specializing in freshly made Belgian waffles, mini pancakes, ice creams, and shakes.
+- [Soft Swirl](https://softswirlpk.com/) — Pakistan's nationwide soft-serve ice cream chain spanning Karachi, Lahore, Islamabad, and major cities.
+- [Creamello](https://creamello.pk/) — Karachi ice cream and dessert parlor famous for jumbo softies, sundaes, and specialty flavor cups.
+- [Khalid Sweets & Bakers](https://khalidfoods.com/) — Classic Karachi bakery and mithai house (Bahadurabad & Jail Road) famed for gulab jamun, rabri, jalebi, and Hyderabadi cakes.
+- [Dhamthal Sweets, Bakers & Nimco](https://dhamthal.com/) — Heritage Karachi mithai, halwa puri, nimco, and traditional bakery institution.
+- [Mahmood Sweets](https://mahmoodsweets.com/) — Traditional Pakistani sweets, mithai, and bakery brand.
+- [Hafiz Ka Multani Sohan Halwa](https://hafizhalwa.com/) — Multan's legendary sweet house crafting authentic desi-ghee and dry-fruit Sohan Halwa since 1930 with nationwide shipping.
+- [Tehzeeb Bakers](https://www.tehzeeb.com/) — Iconic Islamabad, Rawalpindi, and Lahore heritage bakery famed for biscuits, puffs, pizzas, coffee fudge cake, and gift baskets.
+- [Layers Bakeshop](https://layers.pk/) — Viral nationwide cake and cupcake chain celebrated for Three Milk, Lotus, and Belgian chocolate cakes.
+- [United King](https://unitedkingonline.com/) — Karachi powerhouse bakery, mithai, cake, and nimco chain with over three decades of heritage.
+- [Rehmat-e-Shereen](https://rehmateshereen.com/) — Beloved Karachi mithai and halwa institution famous for traditional sweets and festive gifting boxes.
+- [Loafology Bakery & Café](https://loafology.com/) — Premier Islamabad and Lahore artisan 24-hour sourdough bakery, Viennoiserie, specialty coffee, and brunch café.
+
+### Chai, Specialty Coffee & Iconic Pakistani Drinks
+- [Chaayé Khana](https://www.chaayekhana.com/) — Beloved Islamabad-born tea house and all-day Pakistani breakfast café chain renowned for specialty teas and nationwide branches.
+- [Third Culture Coffee](https://enjoythirdculture.com/) — Leading Pakistani third-wave specialty coffee roaster and café driving the modern espresso movement.
+- [Pakola](https://pakola.com.pk/) — Pakistan's iconic green Ice Cream Soda and homegrown beverage brand since 1950.
+- [Hamdard (Rooh Afza)](https://www.hamdard.com.pk/) — Historic Pakistani herbal house and maker of Rooh Afza, South Asia's iconic rose-and-herb summer syrup.
+- [Tapal Tea](https://tapaltea.com/) — Pakistan's largest homegrown tea brand behind Tapal Danedar, Family Mixture, and Kashmiri green teas.
+- [Cola Next](https://colanext.com/) — Fast-rising homegrown Pakistani cola and soft-drink brand surging in nationwide retail and restaurant adoption.
+
+### Hotels & Resorts
+- [Serena Hotels Pakistan](https://www.serenahotels.com/) — Luxury 5-star city hotels (including the flagship Islamabad Serena Hotel) and restored heritage properties across Peshawar, Quetta, Faisalabad, Hunza (Altit Fort), and Gilgit-Baltistan.
+- [Pearl-Continental Hotels & Resorts](https://www.pchotels.com/) — Pakistan's flagship 5-star hotel and resort chain spanning Lahore, Karachi, Rawalpindi, Bhurban, Malam Jabba (Swat), Attabad Lake (Hunza), and Rumanza (Multan).
+- [Shangrila Resort Skardu](https://shangrilaresorts.com.pk/) — Iconic lakeside mountain resort around heart-shaped Lower Kachura Lake in Baltistan, home to the Pagoda restaurant.
+- [Luxus Hunza](https://luxushunza.com/) — Premier luxury lakeside resort sitting directly on the turquoise waters of Attabad Lake in Hunza Valley.
+- [Legend Hotels & Resorts](https://legendhotels.com.pk/) — Boutique mountain hotel and dining group spanning Skardu, Hunza, Kachura, Kalam, and Islamabad.
+
+### Malls & Dining Guides
+- [The Centaurus Mall](https://thecentaurusmall.com/) — Islamabad's landmark shopping, dining, and entertainment complex housing 250+ national and international brands.
+- [Packages Mall](https://www.packagesmall.com/) — Major Lahore retail, cinema, and dining destination featuring 200+ local and international brands.
+- [Emporium Mall (Nishat Emporium)](https://nishatemporium.com/) — Massive Johar Town, Lahore shopping complex and entertainment hub housing 300+ brands under one roof.
+- [F9Park Islamabad Dining Guide](https://f9park.com/restaurants/) — Regularly updated local directory indexing 300+ Islamabad restaurants and cafés by sector and cuisine.
+
+[↑ Back to Top](#one-nomad)
+
 [↑ Back to Top](#one-nomad)
 
 
@@ -4018,7 +4270,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 
 
-
 ## Startup Investment and Crowdfunding
 
 ### Equity Crowdfunding & Private Investing
@@ -4184,6 +4435,40 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 [↑ Back to Top](#one-nomad)
 
+## Türkiye
+
+### Food, Dining & Heritage Sweets
+- [Hafız Mustafa 1864](https://www.hafizmustafa.com/en) — Historic Istanbul confectionery founded in 1864, world-famous for handcrafted pistachio baklava, Turkish delight, and international delivery.
+- [Seven Hills Restaurant](https://www.sevenhillsrestaurant.com/) — Iconic Sultanahmet rooftop restaurant in Istanbul offering panoramic Hagia Sophia and Blue Mosque views with traditional Turkish breakfast and fresh seafood.
+- [Karaköy Güllüoğlu](https://www.karakoygulluoglu.com/en) — Legendary Istanbul baklava house by Nadir Güllü, widely regarded as a gold standard for handcrafted pistachio baklava.
+- [Kurukahveci Mehmet Efendi](https://www.mehmetefendi.com/) — Iconic Turkish coffee roaster serving freshly ground traditional coffee from Eminönü since 1871.
+- [Yemeksepeti](https://www.yemeksepeti.com/en/) — Türkiye's foundational online food and quick-grocery delivery platform covering 50,000+ restaurants.
+- [Getir](https://getir.com/) — Istanbul-born pioneer of ultrafast 10-minute grocery and daily-essentials delivery.
+
+### E-Commerce, Classifieds & Price Comparison
+- [Trendyol](https://www.trendyol.com/) — Türkiye's largest e-commerce marketplace and fashion super-app with same-day Trendyol Express logistics.
+- [Hepsiburada](https://www.hepsiburada.com/) — NASDAQ-listed Turkish e-commerce leader spanning electronics, retail, and Hepsipay BNPL.
+- [Sahibinden](https://www.sahibinden.com/) — Türkiye's dominant classifieds marketplace for real estate, used cars, rentals, and local services.
+- [Akakçe](https://www.akakce.com/) — Leading Turkish price-comparison search engine tracking live and historical prices across local retailers.
+- [Çiçeksepeti](https://www.ciceksepeti.com/) — Major Turkish online marketplace for same-day flowers, gift boxes, and local lifestyle goods.
+
+### Travel & Aviation
+- [Turkish Airlines](https://www.turkishairlines.com/) — Flagship national carrier flying to more countries than any other airline in the world.
+- [Pegasus Airlines](https://www.flypgs.com/en) — Türkiye's leading low-cost airline connecting domestic destinations, Europe, and the Middle East.
+- [Obilet](https://www.obilet.com/en) — Top Turkish travel booking platform for intercity buses, domestic flights, ferries, and car rentals.
+- [Enuygun](https://www.enuygun.com/) — Major Turkish comparison and booking site for flights, hotels, buses, and personal finance.
+
+### Fashion, Fragrance & Lifestyle
+- [Nishane](https://nishane.com/) — Istanbul's acclaimed luxury niche perfumery famous for extrait-strength fragrances like Hacivat and Ani.
+- [Mavi](https://www.mavi.com/) — Flagship Istanbul-born denim and contemporary apparel brand with global retail stores.
+- [LC Waikiki](https://www.lcw.com/) — Türkiye's largest international accessible fashion and family apparel retailer.
+
+### Government & Community
+- [e-Devlet](https://www.turkiye.gov.tr/) — Official digital gateway of the Republic of Türkiye unifying citizen services, tax, and public records.
+- [Ekşi Sözlük](https://eksisozluk.com/) — Türkiye's most influential collaborative hypertext dictionary, cultural forum, and grassroots community since 1999.
+
+[↑ Back to Top](#one-nomad)
+
 
 ## Travel
 
@@ -4314,6 +4599,64 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
  
 
 ## United Arab Emirates
+
+### Super-Apps, Delivery & Mobility
+- [Careem](https://www.careem.com/) — Dubai's everything app for Hala Taxis, food delivery, groceries, intercity rides, and home services.
+- [Talabat](https://www.talabat.com/uae) — Leading UAE food, pharmacy, and 20-minute Talabat Mart grocery delivery platform.
+- [Deliveroo UAE](https://deliveroo.ae/) — Popular Dubai and Abu Dhabi restaurant and specialty grocery delivery app.
+- [InstaShop](https://instashop.com/) — Fast UAE on-demand delivery from Carrefour, Spinneys, Waitrose, pharmacies, and bakeries.
+- [CAFU](https://www.cafu.com/) — On-demand UAE app that delivers petrol, car washes, and battery changes straight to your parked car.
+- [Washmen](https://www.washmen.com/) — Popular Dubai and Abu Dhabi on-demand laundry, dry cleaning, and shoe-care pickup service.
+- [Emirates](https://www.emirates.com/) — Dubai's flagship international airline and Skywards loyalty program.
+- [Etihad Airways](https://www.etihad.com/) — National airline of the UAE based in Abu Dhabi operating global long-haul routes.
+
+### E-Commerce, Luxury & Classifieds
+- [Noon](https://www.noon.com/uae-en/) — Middle East's homegrown e-commerce giant offering Noon Minutes ultra-fast delivery across the UAE.
+- [Amazon.ae](https://www.amazon.ae/) — Amazon's official UAE storefront with same-day Prime delivery in Dubai and Abu Dhabi.
+- [Ounass](https://www.ounass.ae/) — Premier Middle Eastern luxury fashion platform offering 2-hour delivery across Dubai.
+- [Namshi](https://en-ae.namshi.com/) — Leading UAE and GCC online fashion, sneakers, and beauty retailer owned by Noon.
+- [Dubizzle](https://dubai.dubizzle.com/) — UAE's dominant classifieds marketplace for used cars, apartments, furniture, and jobs.
+- [YallaMotor](https://uae.yallamotor.com/) — Leading UAE automotive portal for comparing new car prices, used listings, and specs.
+
+### Real Estate Portals & PropTech
+- [Property Finder](https://www.propertyfinder.ae/) — Leading UAE real estate portal for verified residential sales, rentals, and SuperAgent listings.
+- [Bayut](https://www.bayut.com/) — Major UAE property marketplace featuring TruCheck verified listings and Dubai Land Department transaction data.
+- [DXBinteract](https://dxbinteract.com/) — Live Dubai real estate transaction database tracking official Dubai Land Department sales and rental indices.
+- [PRYPCO](https://www.prypco.com/) — Dubai PropTech ecosystem spanning mortgages, Golden Visas, and fractional real estate investment.
+- [Stake](https://getstake.com/) — DFSA-regulated Dubai fractional real estate investing platform letting investors buy shares in rental properties.
+- [Huspy](https://www.huspy.com/) — Leading UAE digital mortgage and home-buying platform backed by Sequoia.
+
+### Real Estate Developers
+- [Emaar](https://www.emaar.com/) — Flagship Dubai master developer behind the Burj Khalifa, Dubai Mall, and Downtown Dubai.
+- [Meraas](https://meraas.com/en) — Dubai lifestyle and destination developer behind City Walk, Bluewaters, and La Mer.
+- [Nakheel](https://www.nakheel.com/) — Iconic Dubai master developer behind Palm Jumeirah, Palm Jebel Ali, and Dubai Islands.
+- [Aldar Properties](https://www.aldar.com/) — Abu Dhabi's flagship real estate developer behind Yas Island, Saadiyat Island, and Al Reem.
+- [Sobha Realty](https://www.sobharealty.com/) — Luxury Dubai real estate developer known for backward-integrated construction quality.
+- [DAMAC Properties](https://www.damacproperties.com/en/) — Major luxury residential and branded-residence developer in Dubai.
+- [Omniyat](https://www.omniyat.com/) — Ultra-luxury architectural residential and commercial developer in Dubai.
+- [Binghatti](https://www.binghatti.com/) — High-profile Dubai developer known for Bugatti, Mercedes-Benz, and Jacob & Co. branded towers.
+- [Arada](https://www.arada.com/) — Fast-growing UAE master developer expanding across Sharjah and Dubai luxury communities.
+- [Dubai Properties](https://www.dp.ae/) — Master developer behind JBR, Business Bay, and Mudon.
+- [Deyaar](https://www.deyaar.ae/en/) — Prominent Dubai real estate development and property management company.
+
+### Fintech, Banking & Payments
+- [Wio Bank](https://www.wio.io/) — UAE's leading Abu Dhabi-backed digital bank for high-yield personal savings, investing, and SME business accounts.
+- [Tabby](https://tabby.ai/) — MENA's dominant interest-free Buy Now, Pay Later (BNPL) and shopping rewards unicorn.
+- [Tamara](https://tamara.co/) — Major GCC split-payments and consumer fintech platform widely accepted across UAE retail.
+- [Sarwa](https://www.sarwa.co/) — Regulated UAE wealth-building platform for automated portfolios, zero-commission US stocks, and high-yield cash.
+- [Alaan](https://www.alaan.com/) — Leading Middle East corporate spend-management platform and smart business cards for UAE companies.
+
+### Government, Dining & Lifestyle
+- [UAE PASS](https://selfcare.uaepass.ae/) — Official national digital identity and document-signing app required across UAE government portals.
+- [DubaiNow](https://dubainow.dubai.ae/) — Official unified Dubai government app for paying DEWA bills, Salik tolls, and residency services.
+- [TAMM](https://www.tamm.abudhabi/) — Official unified Abu Dhabi government portal for visas, utilities, driving, and citizen services.
+- [RTA Dubai (S'hail)](https://www.rta.ae/) — Official Roads & Transport Authority portal for Dubai Metro, nol card top-ups, and parking.
+- [The Entertainer](https://www.theentertainerme.com/) — UAE 2-for-1 dining, beach club, and attraction savings membership.
+- [Viya](https://www.viya.ae/) — Dubai lifestyle rewards app offering cashback across golf courses, luxury dining, and beach clubs.
+- [Visit Dubai](https://www.visitdubai.com/) — Official Dubai tourism guide, attraction directory, and Dubai Calendar of live events.
+- [Time Out Dubai](https://www.timeoutdubai.com/) — Local guide to Dubai's best restaurants, beach clubs, brunches, and openings.
+
+[↑ Back to Top](#one-nomad)
 
 - [Careem](https://www.careem.com/) — Dubai's everything app for Hala Taxis, food delivery, groceries, and home services.
 - [Talabat](https://www.talabat.com/uae) — Leading UAE food, pharmacy, and 20-minute Talabat Mart grocery delivery platform.
