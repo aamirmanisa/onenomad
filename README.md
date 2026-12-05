@@ -1,4 +1,4 @@
-# One Nomad
+r# One Nomad
 One Nomad is a curated directory of the internet's best websites, tools, apps, and brands—organized into 88 categories spanning AI, software, finance, travel, tech, and everyday life.
 
 ❓[Suggestions and Feedback](https://docs.google.com/forms/d/e/1FAIpQLSftS-21R9QOYEZi1phnTvqxf0--9lWGTgvYrYh7hjnqTY7PNQ/viewform?usp=preview) 
@@ -3299,6 +3299,34 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 
 ## Pakistan
+
+### Fintech, Banking & Freelancer Payments
+- [SadaPay](https://sadapay.pk/) — Modern Pakistani digital wallet and Mastercard debit card with low-fee international payments.
+- [NayaPay](https://www.nayapay.com/) — Popular Pakistani fintech wallet offering Visa virtual/physical cards, Raast transfers, and bill pay.
+- [JazzCash](https://www.jazzcash.com.pk/) — Pakistan's largest mobile wallet and branchless banking network.
+- [Easypaisa](https://easypaisa.com.pk/) — Widely used Pakistani digital bank, money transfer, and utility payment app.
+- [nsave](https://www.nsave.com/) — Offshore USD, GBP, and EUR accounts widely used by Pakistani remote workers and freelancers to receive global payments.
+- [PostEx](https://postex.pk/) — Leading Pakistani e-commerce logistics and revenue-based financing platform for online merchants.
+
+### E-Commerce, Classifieds & Delivery
+- [Daraz](https://www.daraz.pk/) — Pakistan's largest online e-commerce marketplace owned by Alibaba Group.
+- [PriceOye](https://priceoye.pk/) — Verified Pakistani online marketplace for smartphones, laptops, and consumer electronics.
+- [OLX Pakistan](https://www.olx.com.pk/) — Major local classifieds platform for secondhand electronics, vehicles, furniture, and rentals.
+- [foodpanda Pakistan](https://www.foodpanda.pk/) — Dominant food, grocery (pandamart), and local delivery platform across Pakistani cities.
+- [Bazaar Technologies](https://www.bazaartech.com/) — Pakistani B2B commerce and supply-chain platform digitizing retail procurement and industrial sourcing.
+- [Telemart](https://www.telemart.pk/) — Omnichannel Pakistani e-commerce retailer for electronics, gadgets, and appliances.
+
+### Real Estate
+- [Zameen.com](https://www.zameen.com/) — Leading Pakistani real estate portal for buying, selling, and renting residential and commercial property.
+
+### Automotive, Travel, Jobs, Health & Media
+- [PakWheels](https://www.pakwheels.com/) — Pakistan's premier automotive marketplace, car inspection service, and enthusiast forum.
+- [Bookme.pk](https://bookme.pk/) — All-in-one Pakistani e-ticketing platform for buses, flights, cinemas, and events.
+- [Sastaticket.pk](https://www.sastaticket.pk/) — Leading Pakistani online travel agency for domestic/international flights and hotel bookings.
+- [Rozee.pk](https://www.rozee.pk/) — Pakistan's largest online job board and recruitment platform.
+- [Marham](https://www.marham.pk/) — Leading Pakistani healthcare platform for booking verified doctors, teleconsultations, and lab tests.
+- [Tamasha](https://tamashaweb.com/) — Pakistan's leading legal live TV, cricket, and local entertainment streaming app.
+- [Dawn](https://www.dawn.com/) — Pakistan's oldest and most respected English-language newspaper and digital newsroom.
 
 - [Daraz](https://www.daraz.pk/) — Pakistan's largest online e-commerce marketplace owned by Alibaba Group.
 - [PakWheels](https://www.pakwheels.com/) — Pakistan's premier automotive marketplace, car inspection service, and enthusiast forum.
