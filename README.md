@@ -269,6 +269,8 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Alo Yoga](https://www.aloyoga.com/) — Luxury yoga clothing and studio-to-street athleisure.
 - [Athleta](https://athleta.gap.com/) — Women's performance activewear and lifestyle apparel.
 - [Alphalete](https://alphaleteathletics.com/) — Fitness and gym apparel brand.
+- [Pure Champ](https://www.amazon.com/stores/PureChamp/page/AE17E51B-B756-43DF-90EB-6F36B6753B2B) — Budget-friendly multi-pack fleece joggers, hoodies, and everyday athletic essentials.
+- [ODODOS](https://www.amazon.com/stores/ODODOS/page/4EE07D3A-483C-4E62-A43F-1E8D9A75F92A) — Affordable athleisure, yoga leggings, belt bags, and popular Lululemon/Vuori alternatives.
 - [HYLETE](https://www.hylete.com/) — Cross-training and performance athletic apparel.
 - [CRZ Yoga](https://us.crzyoga.com/) — Budget-friendly activewear and Lululemon alternatives.
 - [Vorzani](https://vorzani.com/) — Athletic and lifestyle apparel.
@@ -1247,6 +1249,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 ### Game Marketplaces & Repacks
 - [Z2U](https://www.z2u.com/) — Digital marketplace for gaming accounts, top-ups, and in-game items.
 - [FitGirl Repacks](https://fitgirl-repacks.site/popular-repacks/) — Highly compressed PC game repacks *(unofficial/piracy)*.
+- [Unfrozen Studio](https://unfrozen.studio/) - Independent game development studio behind Heroes of Might & Magic: Olden Era and Iratus: Lord of the Dead. 
 - [UnionCrax](https://union-crax.xyz/) — PC game download site *(unofficial/piracy)*.
 
 [↑ Back to Top](#one-nomad)
@@ -1309,6 +1312,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Options Profit Calculator](https://www.optionsprofitcalculator.com/) — Visual calculator for estimating options strategy profit and loss.
 - [OptionSizzle](https://www.optionsizzle.com/) — Options order flow, education, and trading strategies.
 - [Equity Clock (Commodities)](https://charts.equityclock.com/category/commodities) — Seasonal charts and historical timing analysis for commodity futures.
+- [Investing.com — Gasoline RBOB Futures](https://www.investing.com/commodities/gasoline-rbob) - Live RBOB gasoline futures prices, interactive charts, and commodities market data. 
 - [AidedTrade](https://www.aidedtrade.com/) — Trading tools and market analysis platform.
 
 ### Research, Analytics & Market News
@@ -2493,6 +2497,9 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Matter](https://csa-iot.org/all-solutions/matter/) — Open, interoperable smart home connectivity standard backed by major ecosystems.
 - [Zigbee](https://csa-iot.org/all-solutions/zigbee/) — Low-power, local mesh wireless protocol widely used for smart sensors and lighting.
 - [Aliro](https://csa-iot.org/all-solutions/aliro/) — Standardized digital access protocol for smart locks and mobile credentials.
+
+### Reviews & Guides
+- [SmartHomeScene](https://smarthomescene.com/) - In-depth Home Assistant guides, Zigbee/Matter device reviews, and DIY smart home tutorials.   
 
 [↑ Back to Top](#one-nomad)
 
