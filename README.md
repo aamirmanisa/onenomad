@@ -4040,6 +4040,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ### Tech, Culture & Media
 - [Samsung](https://www.samsung.com/) — South Korea's flagship global electronics, semiconductor, OLED display, and smartphone powerhouse.
+- [SK hynix](https://www.skhynix.com/) — South Korean global memory semiconductor leader pioneering High Bandwidth Memory (HBM) for AI, DRAM, and NAND flash storage. 
 - [Hyundai Motor Group](https://www.hyundaimotorgroup.com/) — Automotive and robotics conglomerate behind Hyundai, Kia, Genesis, and Boston Dynamics.
 - [WEBTOON](https://www.webtoons.com/) — Naver's global digital comics platform that pioneered vertical-scroll manhwa and adapted hit K-dramas.
 - [The Korea Herald](https://www.koreaherald.com/) — South Korea's largest English-language daily newspaper covering business, tech, K-culture, and policy.
