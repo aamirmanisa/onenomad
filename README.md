@@ -138,7 +138,72 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 ## Africa
 
 - [Jumia](https://www.jumia.com/) — Leading e-commerce and marketplace platform across Africa.
-- [Asaak](https://www.asaak.com/) — Asset financing and financial services platform for small businesses in East Africa.
+- [Asaak](https://www.asaak.com/) — Asset financing and financial services platform for small businesses in East Africa.     
+
+### Fintech, Digital Banks & Payments
+- [OPay](https://www.opayweb.com/) — Dominant Nigerian mobile payments, instant transfers, debit cards, and agent banking platform (50M+ users).
+- [PalmPay](https://www.palmpay.com/) — Full-stack digital bank, free-transfer wallet, and merchant payments network across West and East Africa.
+- [Moniepoint](https://moniepoint.com/) — All-in-one business banking, POS terminal network, and credit unicorn powering millions of Nigerian SMEs.
+- [Flutterwave](https://flutterwave.com/) — Leading African payment infrastructure connecting global and local businesses to multi-currency payouts.
+- [Paystack](https://paystack.com/) — Modern developer-friendly online payment gateway for African businesses (owned by Stripe).
+- [M-Pesa](https://www.safaricom.co.ke/m-pesa) — East Africa's foundational mobile money, payments, and micro-financing network by Safaricom.
+- [GoTyme Bank](https://gotyme.co.za/) — Profitable zero-fee South African digital bank with in-store retail kiosks *(rebranded from TymeBank in 2026)*.
+- [Capitec Bank](https://www.capitecbank.co.za/) — South Africa's largest retail bank by customer count, known for simple, low-fee digital banking.
+- [Paymob](https://www.paymob.com/) — Cairo-based payment gateway and POS infrastructure serving 390,000+ merchants across Egypt and MENA.
+- [Wave Mobile Money](https://www.wave.com/en/) — Low-fee mobile money and remittance app dominant across Francophone West Africa.
+- [PiggyVest](https://www.piggyvest.com/) — Automated savings and micro-investing platform used by millions in Nigeria.
+- [Chipper Cash](https://chippercash.com/) — Cross-border P2P money transfers and virtual USD cards across Africa.
+- [Asaak](https://www.asaak.com/) — Asset financing and financial services platform for small businesses and riders in East Africa.
+
+### Oil, Gas & Energy
+- [Dangote Petroleum Refinery](https://refinery.dangote.com/) — Africa's largest single-train merchant refinery and petrochemical complex in Lagos (700K+ bpd, listed on NGX).
+- [Seplat Energy](https://www.seplatenergy.com/) — Nigeria's leading independent upstream oil and midstream gas producer listed in Lagos and London.
+- [Aradel Holdings](https://www.aradel.com/) — Integrated Nigerian energy group spanning upstream oil and gas production, modular refining, and distribution.
+- [NNPC Limited](https://nnpcgroup.com/) — Nigeria's state-owned integrated oil, gas, and energy corporation.
+- [Sasol](https://www.sasol.com/) — South African global integrated chemicals and synthetic fuels energy company.
+- [Sonatrach](https://sonatrach.com/) — Algeria's national oil and gas company and Africa's largest hydrocarbon exporter to Europe.
+- [Azule Energy](https://www.azule-energy.com/) — Angola's largest independent equity oil and gas producer (bp–Eni joint venture).
+- [Africa Oil+Gas Report](https://africaoilgasreport.com/) — Independent industry publication covering upstream exploration, deepwater rigs, and African hydrocarbon deals.
+- [African Energy Chamber](https://energychamber.org/) — Continental advocacy organization tracking African oil, gas, LNG, and power infrastructure projects.
+- [Energy Capital & Power](https://energycapitalpower.com/) — Pan-African energy investment platform, deal tracker, and conference organizer.
+
+### Real Estate & PropTech
+- [Property24](https://www.property24.com/) — South Africa's largest residential and commercial real estate portal with area price data and auctions.
+- [Private Property](https://www.privateproperty.co.za/) — Major South African property marketplace known for neighborhood guides and private seller listings.
+- [Nawy](https://www.nawy.com/) — Egypt's leading PropTech platform indexing 15,000+ properties across 800+ compounds with move-now-pay-later financing.
+- [BuyRentKenya](https://www.buyrentkenya.com/) — Kenya's most visited real estate portal for residential rentals, homes for sale, and developments.
+- [Nigeria Property Centre](https://nigeriapropertycentre.com/) — Market-leading Nigerian real estate directory for houses, apartments, land, and commercial spaces.
+- [Mubawab](https://www.mubawab.ma/) — Largest real estate listing portal across Morocco and Tunisia.
+- [Meqasa](https://meqasa.com/) — Leading Ghana and West Africa property marketplace for rentals, sales, and new developments.
+- [Estate Intel](https://estateintel.com/) — Institutional African real estate data platform tracking property prices, vacancy rates, and project pipelines.
+- [Spleet](https://spleet.africa/) — Flexible monthly rental marketplace, rent-now-pay-later financing, and tenant verification across Africa.
+- [Dwelns](https://dwelns.com/) — Verified, escrow-protected short-term rental (shortlet) booking platform in Nigeria.
+
+### E-Commerce, Classifieds & Creator Economy
+- [Jumia](https://www.jumia.com/) — Pan-African e-commerce marketplace and logistics network operating across major African markets.
+- [Takealot](https://www.takealot.com/) — South Africa's largest online retail marketplace with fast nationwide pickup points.
+- [Konga](https://www.konga.com/) — Major Nigerian online marketplace, retail chain, and logistics network.
+- [Jiji](https://jiji.ng/) — Leading African online classifieds marketplace for cars, electronics, jobs, and local real estate.
+- [Selar](https://selar.com/) — Africa's largest creator commerce platform (3.3M+ users) for selling ebooks, courses, tickets, and digital goods globally.
+- [Chowdeck](https://chowdeck.com/) — Fast-growing on-demand food, pharmacy, and grocery delivery platform across Nigeria.
+
+### Mobility, Logistics & Breakout Startups
+- [Moove](https://moove.io/) — Revenue-based vehicle financing platform for African ride-hailing, delivery, and commercial drivers.
+- [Spiro](https://www.spironet.com/) — Africa's largest electric motorbike and battery-swapping mobility network.
+- [BuuPass](https://buupass.com/) — East African mobility marketplace for comparing and booking intercity bus, train, and flight tickets.
+- [WorkPay](https://www.myworkpay.com/) — Cloud HR, payroll, and employer-of-record platform serving distributed teams across 30+ African countries.
+- [Terra Industries](https://www.terraindustries.co/) — African defense-tech startup building autonomous surveillance drones and critical-infrastructure security systems.
+- [Remedial Health](https://remedial.health/) — Healthtech supply-chain platform digitizing medicine procurement, inventory, and financing for African pharmacies.
+
+### News, Media, Social & Entertainment
+- [Nairaland](https://www.nairaland.com/) — Africa's largest grassroots discussion forum (3.3M+ members) covering Nigerian news, tech, business, and culture.
+- [TechCabal](https://techcabal.com/) — Premier African technology publication covering startups, venture funding, fintech, and digital policy.
+- [Techpoint Africa](https://techpoint.africa/) — Independent media and research hub tracking Africa's startup, fintech, and creator ecosystems.
+- [Boomplay](https://www.boomplay.com/) — Leading African music streaming and download platform focused on Afrobeats, Amapiano, and local artists.
+- [Showmax](https://www.showmax.com/) — African video streaming service featuring local originals, Nollywood, international series, and Premier League mobile streams.
+
+[↑ Back to Top](#one-nomad)
+
 
 [↑ Back to Top](#one-nomad)  
 
