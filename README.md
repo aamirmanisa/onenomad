@@ -1,7 +1,7 @@
 # One Nomad
-One Nomad is a curated directory of the internet's best websites, tools, apps, and brands—organized into 88 categories spanning AI, software, finance, travel, tech, and everyday life.
+One Nomad is a curated directory of the internet's best websites, tools, apps, and brands—organized into 92 categories spanning AI, software, finance, travel, tech, and everyday life.
 
-❓[Suggestions and Feedback](https://docs.google.com/forms/d/e/1FAIpQLSftS-21R9QOYEZi1phnTvqxf0--9lWGTgvYrYh7hjnqTY7PNQ/viewform?usp=preview) 
+❓ [Suggestions and Feedback](https://docs.google.com/forms/d/e/1FAIpQLSftS-21R9QOYEZi1phnTvqxf0--9lWGTgvYrYh7hjnqTY7PNQ/viewform?usp=preview)
 
 ***
 
@@ -36,7 +36,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [🎓 Education and Courses](#education-and-courses)
 - [⚡ Electricity](#electricity)
 - [🎬 Entertainment](#entertainment)
-- [EU Europe and United Kingdom](#europe-and-united-kingdom)
+- [🇪🇺 Europe and United Kingdom](#europe-and-united-kingdom)
 - [🗓️ Events](#events)
 - [💵 Finance](#finance)
 - [📈 Financial Markets and Trading](#financial-markets-and-trading)
@@ -69,9 +69,9 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [📧 Newsletters](#newsletters)
 - [💻 Open Source](#open-source)
 - [🇵🇰 Pakistan](#pakistan)
+- [💻 Piracy](#piracy)
 - [🎙️ Podcasts and Software](#podcasts-and-software)
 - [🔒 Privacy](#privacy)
-- [💻 Piracy](#piracy)
 - [📅 Productivity](#productivity)
 - [🎲 Random](#random)
 - [📖 Read it Later](#read-it-later)
@@ -88,7 +88,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [🔧 Tools](#tools)
 - [🚂 Toys and Games](#toys-and-games)
 - [✈️ Travel](#travel)
-- [🇹🇷 Turkiye](#turkiye) 
+- [🇹🇷 Turkiye](#turkiye)
 - [🇦🇪 United Arab Emirates](#united-arab-emirates)
 - [🇺🇸 US and Government](#us-and-government)
 - [🚗 Vehicles](#vehicles)
@@ -106,7 +106,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Empower](https://www.empower.com/) — Free personal wealth management and net worth tracking *(formerly Personal Capital)*.
 - [Monarch Money](https://www.monarchmoney.com/) — Modern personal budgeting and financial tracking app.
 - [Quicken](https://www.quicken.com/) — Personal finance, budgeting, and bill management software.
-- [Budget Tracking Spreadsheet Tool](https://themeasureofaplan.com/budget-tracking-tool/)
+- [Budget Tracking Spreadsheet Tool](https://themeasureofaplan.com/budget-tracking-tool/) — Free, customizable personal budget and expense tracking spreadsheet.
 - [PocketGuard](https://pocketguard.com/) — Personal budget tracker focused on showing how much spendable cash is left after bills.
 - [Rocket Money](https://www.rocketmoney.com/) — Recurring subscription tracker, bill negotiator, and spending monitor.
 - [Quicken Simplifi](https://www.quicken.com/products/simplifi/) — Real-time spending plan, projected cash flow, and investment tracking.
@@ -125,7 +125,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Banktivity](https://www.banktivity.com/) — Native macOS and iOS personal finance, budgeting, and portfolio manager.
 - [Origin](https://www.useorigin.com/) — All-in-one net worth, budgeting, and financial planning platform.
 - [Splitwise](https://www.splitwise.com/) — Shared expense tracking and group bill splitting for roommates and trips.
-- [Sure](https://github.com/we-promise/sure) — Open-source personal finance and wealth management web app on GitHub.     
+- [Sure](https://github.com/we-promise/sure) — Open-source personal finance and wealth management web app on GitHub.
 
 ### Business Accounting
 - [Wave](https://www.waveapps.com/) — Free starter accounting and invoicing software for small businesses.
@@ -137,14 +137,13 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [FreeAgent](https://www.freeagent.com/) — Cloud accounting software tailored to freelancers and UK/US small businesses.
 - [NetSuite](https://www.netsuite.com/) — Cloud ERP and enterprise accounting platform by Oracle.
 
-[↑ Back to Top](#one-nomad)         
+[↑ Back to Top](#one-nomad)     
 
 ## Africa
 
 ### Fintech, Digital Banks & Payments
 - [OPay](https://www.opayweb.com/) — Dominant Nigerian mobile payments, instant transfers, debit cards, and agent banking platform (50M+ users).
 - [PalmPay](https://www.palmpay.com/) — Full-stack digital bank, free-transfer wallet, and merchant payments network across West and East Africa.
-- [Asaak](https://www.asaak.com/) — Asset financing and financial services platform for small businesses in East Africa. 
 - [Moniepoint](https://moniepoint.com/) — All-in-one business banking, POS terminal network, and credit unicorn powering millions of Nigerian SMEs.
 - [Flutterwave](https://flutterwave.com/) — Leading African payment infrastructure connecting global and local businesses to multi-currency payouts.
 - [Paystack](https://paystack.com/) — Modern developer-friendly online payment gateway for African businesses (owned by Stripe).
@@ -205,74 +204,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Showmax](https://www.showmax.com/) — African video streaming service featuring local originals, Nollywood, international series, and Premier League mobile streams.
 
 [↑ Back to Top](#one-nomad)
-         
-
-### Fintech, Digital Banks & Payments
-- [OPay](https://www.opayweb.com/) — Dominant Nigerian mobile payments, instant transfers, debit cards, and agent banking platform (50M+ users).
-- [PalmPay](https://www.palmpay.com/) — Full-stack digital bank, free-transfer wallet, and merchant payments network across West and East Africa.
-- [Moniepoint](https://moniepoint.com/) — All-in-one business banking, POS terminal network, and credit unicorn powering millions of Nigerian SMEs.
-- [Flutterwave](https://flutterwave.com/) — Leading African payment infrastructure connecting global and local businesses to multi-currency payouts.
-- [Paystack](https://paystack.com/) — Modern developer-friendly online payment gateway for African businesses (owned by Stripe).
-- [M-Pesa](https://www.safaricom.co.ke/m-pesa) — East Africa's foundational mobile money, payments, and micro-financing network by Safaricom.
-- [GoTyme Bank](https://gotyme.co.za/) — Profitable zero-fee South African digital bank with in-store retail kiosks *(rebranded from TymeBank in 2026)*.
-- [Capitec Bank](https://www.capitecbank.co.za/) — South Africa's largest retail bank by customer count, known for simple, low-fee digital banking.
-- [Paymob](https://www.paymob.com/) — Cairo-based payment gateway and POS infrastructure serving 390,000+ merchants across Egypt and MENA.
-- [Wave Mobile Money](https://www.wave.com/en/) — Low-fee mobile money and remittance app dominant across Francophone West Africa.
-- [PiggyVest](https://www.piggyvest.com/) — Automated savings and micro-investing platform used by millions in Nigeria.
-- [Chipper Cash](https://chippercash.com/) — Cross-border P2P money transfers and virtual USD cards across Africa.
-- [Asaak](https://www.asaak.com/) — Asset financing and financial services platform for small businesses and riders in East Africa.
-
-### Oil, Gas & Energy
-- [Dangote Petroleum Refinery](https://refinery.dangote.com/) — Africa's largest single-train merchant refinery and petrochemical complex in Lagos (700K+ bpd, listed on NGX).
-- [Seplat Energy](https://www.seplatenergy.com/) — Nigeria's leading independent upstream oil and midstream gas producer listed in Lagos and London.
-- [Aradel Holdings](https://www.aradel.com/) — Integrated Nigerian energy group spanning upstream oil and gas production, modular refining, and distribution.
-- [NNPC Limited](https://nnpcgroup.com/) — Nigeria's state-owned integrated oil, gas, and energy corporation.
-- [Sasol](https://www.sasol.com/) — South African global integrated chemicals and synthetic fuels energy company.
-- [Sonatrach](https://sonatrach.com/) — Algeria's national oil and gas company and Africa's largest hydrocarbon exporter to Europe.
-- [Azule Energy](https://www.azule-energy.com/) — Angola's largest independent equity oil and gas producer (bp–Eni joint venture).
-- [Africa Oil+Gas Report](https://africaoilgasreport.com/) — Independent industry publication covering upstream exploration, deepwater rigs, and African hydrocarbon deals.
-- [African Energy Chamber](https://energychamber.org/) — Continental advocacy organization tracking African oil, gas, LNG, and power infrastructure projects.
-- [Energy Capital & Power](https://energycapitalpower.com/) — Pan-African energy investment platform, deal tracker, and conference organizer.
-
-### Real Estate & PropTech
-- [Property24](https://www.property24.com/) — South Africa's largest residential and commercial real estate portal with area price data and auctions.
-- [Private Property](https://www.privateproperty.co.za/) — Major South African property marketplace known for neighborhood guides and private seller listings.
-- [Nawy](https://www.nawy.com/) — Egypt's leading PropTech platform indexing 15,000+ properties across 800+ compounds with move-now-pay-later financing.
-- [BuyRentKenya](https://www.buyrentkenya.com/) — Kenya's most visited real estate portal for residential rentals, homes for sale, and developments.
-- [Nigeria Property Centre](https://nigeriapropertycentre.com/) — Market-leading Nigerian real estate directory for houses, apartments, land, and commercial spaces.
-- [Mubawab](https://www.mubawab.ma/) — Largest real estate listing portal across Morocco and Tunisia.
-- [Meqasa](https://meqasa.com/) — Leading Ghana and West Africa property marketplace for rentals, sales, and new developments.
-- [Estate Intel](https://estateintel.com/) — Institutional African real estate data platform tracking property prices, vacancy rates, and project pipelines.
-- [Spleet](https://spleet.africa/) — Flexible monthly rental marketplace, rent-now-pay-later financing, and tenant verification across Africa.
-- [Dwelns](https://dwelns.com/) — Verified, escrow-protected short-term rental (shortlet) booking platform in Nigeria.
-
-### E-Commerce, Classifieds & Creator Economy
-- [Jumia](https://www.jumia.com/) — Pan-African e-commerce marketplace and logistics network operating across major African markets.
-- [Takealot](https://www.takealot.com/) — South Africa's largest online retail marketplace with fast nationwide pickup points.
-- [Konga](https://www.konga.com/) — Major Nigerian online marketplace, retail chain, and logistics network.
-- [Jiji](https://jiji.ng/) — Leading African online classifieds marketplace for cars, electronics, jobs, and local real estate.
-- [Selar](https://selar.com/) — Africa's largest creator commerce platform (3.3M+ users) for selling ebooks, courses, tickets, and digital goods globally.
-- [Chowdeck](https://chowdeck.com/) — Fast-growing on-demand food, pharmacy, and grocery delivery platform across Nigeria.
-
-### Mobility, Logistics & Breakout Startups
-- [Moove](https://moove.io/) — Revenue-based vehicle financing platform for African ride-hailing, delivery, and commercial drivers.
-- [Spiro](https://www.spironet.com/) — Africa's largest electric motorbike and battery-swapping mobility network.
-- [BuuPass](https://buupass.com/) — East African mobility marketplace for comparing and booking intercity bus, train, and flight tickets.
-- [WorkPay](https://www.myworkpay.com/) — Cloud HR, payroll, and employer-of-record platform serving distributed teams across 30+ African countries.
-- [Terra Industries](https://www.terraindustries.co/) — African defense-tech startup building autonomous surveillance drones and critical-infrastructure security systems.
-- [Remedial Health](https://remedial.health/) — Healthtech supply-chain platform digitizing medicine procurement, inventory, and financing for African pharmacies.
-
-### News, Media, Social & Entertainment
-- [Nairaland](https://www.nairaland.com/) — Africa's largest grassroots discussion forum (3.3M+ members) covering Nigerian news, tech, business, and culture.
-- [TechCabal](https://techcabal.com/) — Premier African technology publication covering startups, venture funding, fintech, and digital policy.
-- [Techpoint Africa](https://techpoint.africa/) — Independent media and research hub tracking Africa's startup, fintech, and creator ecosystems.
-- [Boomplay](https://www.boomplay.com/) — Leading African music streaming and download platform focused on Afrobeats, Amapiano, and local artists.
-- [Showmax](https://www.showmax.com/) — African video streaming service featuring local originals, Nollywood, international series, and Premier League mobile streams.
-
-[↑ Back to Top](#one-nomad)
-
-
-[↑ Back to Top](#one-nomad)  
 
 ## Amazon
 
@@ -280,7 +211,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [CamelCamelCamel](https://camelcamelcamel.com/) — Free Amazon price history tracker and price drop alerts.
 - [Keepa](https://keepa.com/) — Detailed Amazon price history charts and tracking browser extension.
 - [Vipon](https://www.myvipon.com/) — Amazon coupons and promo codes for discounted products.
-- [Koupon](YOUR_EXISTING_URL) — Amazon promo codes and daily deals finder.
+- [Koupon](https://www.koupon.ai/) — Amazon promo codes and daily deals finder.
 - [Amazon Today's Deals](https://www.amazon.com/gp/goldbox) — Official hub for Amazon's daily and lightning deals.
 - [Amazon Outlet](https://www.amazon.com/outlet) — Official storefront for markdowns, clearance, and overstock items.
 
@@ -297,8 +228,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 ## Android
 
 ### Utilities & Productivity
-- [Speechify](https://speechify.com/) — Text-to-speech app that reads PDFs, docs, emails, and articles aloud.
-- [Passport Photo Editor](YOUR_EXISTING_URL) — Create and format passport-size photos at home.
 - [F-Droid](https://f-droid.org/) — Official repository and catalog of free and open-source Android apps.
 - [Droid-ify](https://github.com/Droid-ify/client) — Fast, Material You F-Droid client with built-in third-party repo support.
 - [Obtainium](https://obtainium.imranr.dev/) — Pulls and auto-updates Android APKs directly from GitHub, GitLab, and official release pages.
@@ -312,32 +241,25 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [NetGuard](https://netguard.me/) — No-root Android firewall that blocks per-app internet access.
 - [RethinkDNS](https://rethinkdns.com/) — Open-source Android firewall, DNS ad blocker, and WireGuard VPN client in one.
 - [Solid Explorer](https://neatbytes.com/solidexplorer/) — Dual-pane Android file manager with SMB, SFTP, and cloud storage support.
-- [Volume](YOUR_EXISTING_URL) — Bite-sized magazines and curated reading app.
 
 ### Customization & System
-- [Wallberry](YOUR_EXISTING_URL) — Wallpaper app for Android.
-- [Video to Wallpaper](YOUR_EXISTING_URL) — Set any video clip as a live phone wallpaper.
-- [Samsung Font Installer](YOUR_EXISTING_URL) — Install custom fonts on Samsung devices *(replace with exact app name)*.
+- [zFont 3](https://play.google.com/store/apps/details?id=com.htetznaing.zfont2) — Install custom fonts and emojis on Samsung and Android devices.
 - [Niagara Launcher](https://niagaralauncher.app/) — Ergonomic, minimalist one-handed home screen launcher.
 - [Lawnchair](https://lawnchair.app/) — Open-source Pixel-style launcher with deep icon and grid customization.
 - [Shizuku](https://shizuku.rikka.app/) — Lets power-user Android apps access system APIs safely without root.
 - [GrapheneOS](https://grapheneos.org/) — Hardened, privacy- and security-focused open-source Android OS for Pixel devices.
-- [Cometin](YOUR_EXISTING_URL) — Modular Android tweaks, including work profile management.
-- [Samsung Band Selection](YOUR_EXISTING_URL) — Switch between 5G, 4G, and 3G bands on compatible Samsung devices *(older One UI versions)*.
 
 ### Media & Downloaders
 - [NewPipe](https://newpipe.net/) — Lightweight, open-source YouTube frontend with background play and downloads.
 - [Seal](https://github.com/JunkFood02/Seal) — Open-source audio and video downloader powered by yt-dlp.
-- [Snaptube](YOUR_EXISTING_URL) — Video and audio downloader for Android.
+- [Snaptube](https://www.snaptube.com/) — Video and audio downloader for Android.
 - [Grayjay](https://grayjay.app/) — Creator-first video app unifying YouTube, Twitch, Rumble, and PeerTube in one feed.
 - [AntennaPod](https://antennapod.org/) — Free, open-source, ad-free podcast manager and player.
 - [Mihon](https://mihon.app/) — Open-source manga and comic reader (active community successor to Tachiyomi).
-- [Video Downloader](YOUR_EXISTING_URL) — *(Replace with actual app name + 1-line description, or remove if redundant with Seal/Snaptube.)*
 
 ### Power Users, Patching & Emulation
 - [Termux-Hacklab](https://github.com/techjarves/termux-hacklab) — Turns Android into a Linux penetration-testing lab with Nmap, SQLMap, and Hydra (no root required).
 - [Morphe Patches](https://morphe.software/) — Community-maintained patch bundles for the Morphe Android app modification tool.
-- [Shizuku](https://github.com/rikkaapps/shizuku) - Using system APIs directly with adb/root privileges from normal apps through a Java process  
 - [ReVanced](https://revanced.app/) — Open-source modular patching tool for customizing Android apps and removing ads.
 - [Spawndroid](https://spawndroid.io/) — Run Android APKs directly in the browser or CI pipelines without a full emulator.
 - [touchHLE](https://touchhle.org/) — High-level emulator for running early iPhone OS apps and games on Android.
@@ -347,7 +269,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Pikashow](https://pikashow.com.ro/) — Unofficial movie and TV streaming app.
 - [HDO](https://hdoboxapkpro.com/) — Unofficial movie and TV streaming app.
 - [Rapid Streamz](https://rapidstream.stream/) — Unofficial live TV streaming app.
-- [Live NetTV](https://livenettv.su/) — Unofficial live TV streaming app.
 
 ### Modded APKs
 - [Modyolo](https://modyolo.com/) — Modded Android apps and games repository.
@@ -378,7 +299,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 ### IDEs, Editors & Terminals
 - [Windsurf](https://windsurf.com/) — AI-powered code editor and SWE-1 software engineering models *(formerly Codeium)*.
 - [Ghostty](https://ghostty.org/) — Fast, GPU-accelerated, native cross-platform terminal emulator by Mitchell Hashimoto.
-- [Rmux](https://rmux.app/) — Lightweight, GPU-rendered open-source terminal workspace written in Rust on top of Ghostty's terminal engine. 
+- [Rmux](https://rmux.app/) — Lightweight, GPU-rendered open-source terminal workspace written in Rust on top of Ghostty's terminal engine.
 - [Kiro](https://kiro.dev/) — Agentic AI IDE for spec-driven software development.
 - [Visual Studio](https://visualstudio.microsoft.com/) — Microsoft's full-featured IDE for .NET, C++, and web development.
 - [Firebase Studio](https://firebase.studio/) — Cloud-based AI development workspace *(formerly Google Project IDX)*.
@@ -394,8 +315,8 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Vite](https://vite.dev/) — Next-generation frontend build tool and instant dev server.
 - [Tauri](https://v2.tauri.app/) — Lightweight Rust-powered framework for building tiny cross-platform desktop and mobile apps.
 - [Storybook](https://storybook.js.org/) — Frontend workshop for building, documenting, and testing UI components in isolation.
-- [Docusaurus](https://docusaurus.io/) — Open-source static site generator built specifically for technical documentation.  
-- [tldraw](https://tldraw.dev/) — Open-source SDK for building infinite canvas and whiteboard experiences in React.
+- [Docusaurus](https://docusaurus.io/) — Open-source static site generator built specifically for technical documentation.
+- [tldraw SDK](https://tldraw.dev/) — Open-source SDK for building infinite canvas and whiteboard experiences in React.
 - [Builder.io](https://www.builder.io/) — Visual headless CMS and AI design-to-code platform.
 - [Pencil](https://openpencil.dev/) — Design-to-code tool for developers.
 - [Lumos Framework](https://lumosframework.com/) — CSS and layout framework for Astro development.
@@ -426,7 +347,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Codeberg](https://codeberg.org/) — Nonprofit, privacy-focused European Git hosting platform powered by Forgejo.
 - [GitLab](https://about.gitlab.com/) — Complete open-core DevOps, Git repository, issue tracking, and CI/CD platform.
 - [LiveKit](https://livekit.io/) — Open-source WebRTC infrastructure for real-time audio and video streaming.
-- [Kasm Workspaces](https://www.kasmweb.com/) — Containerized browser and desktop streaming platform for isolated work and safely opening untrusted links. 
+- [Kasm Workspaces](https://www.kasmweb.com/) — Containerized browser and desktop streaming platform for isolated work and safely opening untrusted links.
 - [Resend](https://resend.com/) — Developer-focused transactional email API.
 - [Magic.link](https://magic.link/) — Passwordless authentication platform using email magic links and WebAuthn.
 - [MuleSoft](https://www.mulesoft.com/) — Enterprise API management and system integration platform.
@@ -459,7 +380,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [WordPress](https://wordpress.org/) — Open-source CMS powering a huge share of the web.
 - [Shopify](https://www.shopify.com/) — E-commerce platform for online stores and retail point-of-sale.
 - [BigCommerce](https://www.bigcommerce.com/) — Scalable SaaS e-commerce platform.
-- [Square](https://squareup.com/) — Payments, POS, and online storefront platform.
 - [Squarespace](https://www.squarespace.com/) — All-in-one website builder and hosting platform.
 - [Wix](https://www.wix.com/) — Drag-and-drop website builder.
 - [Weebly](https://www.weebly.com/) — Simple website and online store builder by Square.
@@ -476,13 +396,13 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [W3Schools](https://www.w3schools.com/) — Beginner-friendly web development tutorials and references.
 - [GeeksforGeeks](https://www.geeksforgeeks.org/) — Computer science tutorials, DSA guides, and interview prep.
 - [Codédex](https://www.codedex.io/) — Gamified, beginner-friendly coding courses.
-- [MDN Web Docs](https://developer.mozilla.org/) — Authoritative open documentation for HTML, CSS, JavaScript, and Web APIs.  
+- [MDN Web Docs](https://developer.mozilla.org/) — Authoritative open documentation for HTML, CSS, JavaScript, and Web APIs.
 - [LeetCode](https://leetcode.com/) — Coding challenges and technical interview preparation.
 - [HackerRank](https://www.hackerrank.com/) — Coding practice, certifications, and technical assessments.
 - [Codewars](https://www.codewars.com/) — Community-created coding katas for practicing algorithms.
 - [Hacksplaining](https://www.hacksplaining.com/) — Interactive web security and vulnerability training for developers.
 
-[↑ Back to Top](#one-nomad)  
+[↑ Back to Top](#one-nomad)
 
 
 ## Apparel
@@ -491,14 +411,14 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Lululemon](https://shop.lululemon.com/) — Premium athletic apparel and yoga wear.
 - [Vuori](https://vuoriclothing.com/) — Performance-driven activewear and athleisure.
 - [Alo Yoga](https://www.aloyoga.com/) — Luxury yoga clothing and studio-to-street athleisure.
-- [Gymshark](https://www.gymshark.com/) — Global fitness apparel and gym-wear brand.  
+- [Gymshark](https://www.gymshark.com/) — Global fitness apparel and gym-wear brand.
 - [Athleta](https://athleta.gap.com/) — Women's performance activewear and lifestyle apparel.
 - [Alphalete](https://alphaleteathletics.com/) — Fitness and gym apparel brand.
 - [Pure Champ](https://www.amazon.com/stores/PureChamp/page/AE17E51B-B756-43DF-90EB-6F36B6753B2B) — Budget-friendly multi-pack fleece joggers, hoodies, and everyday athletic essentials.
 - [ODODOS](https://www.amazon.com/stores/ODODOS/page/4EE07D3A-483C-4E62-A43F-1E8D9A75F92A) — Affordable athleisure, yoga leggings, belt bags, and popular Lululemon/Vuori alternatives.
 - [HYLETE](https://www.hylete.com/) — Cross-training and performance athletic apparel.
 - [CRZ Yoga](https://us.crzyoga.com/) — Budget-friendly activewear and Lululemon alternatives.
-- [Vorzani](https://vorzani.com/) — Athletic and lifestyle apparel.
+- [Vorzani](https://vorzani.com/) — Athletic performance apparel and travel-ready activewear.
 - [Going, Going, Gone!](https://www.goinggoinggone.com/) — DICK'S Sporting Goods' outlet for discounted athletic gear and apparel.
 
 ### Casual & Formal
@@ -511,7 +431,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Colorful Standard](https://colorfulstandard.com/) — European organic cotton tees, hoodies, and merino knitwear in 50+ garment-dyed colors.
 - [Wool&Prince](https://woolandprince.com/) — Odor-resistant, travel-ready merino wool button-downs, tees, and basics.
 - [Sunspel](https://www.sunspel.com/) — Heritage British luxury basics, Sea Island cotton tees, and Riviera polos.
-- [Marine Layer](https://www.marinelayer.com/) — Ultra-soft California casualwear built around custom micro-modal blends.  
+- [Marine Layer](https://www.marinelayer.com/) — Ultra-soft California casualwear built around custom micro-modal blends.
 - [COS](https://www.cos.com/) — Minimalist, architectural contemporary wardrobe staples from London.
 - [ARKET](https://www.arket.com/) — Nordic modern market for elevated everyday basics and outerwear.
 - [Mango](https://shop.mango.com/) — Contemporary Mediterranean-inspired fashion and essentials.
@@ -531,7 +451,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Los Angeles Apparel](https://losangelesapparel.net/) — Vertically integrated, USA-made heavyweight streetwear blanks and basics.
 - [Lady White Co.](https://ladywhiteco.com/) — Los Angeles-made jersey t-shirts and sportswear knitted from custom yarns.
 - [3sixteen](https://www.3sixteen.com/) — Cult-favorite New York brand for Japanese selvedge denim and heavyweight menswear.
-- [Taylor Stitch](https://www.taylorstitch.com/) — San Francisco menswear focused on durable workwear, selvedge, and recycled fabrics. 
+- [Taylor Stitch](https://www.taylorstitch.com/) — San Francisco menswear focused on durable workwear, selvedge, and recycled fabrics.
 - [Billabong](https://www.billabong.com/) — Surf, skate, and beach lifestyle apparel.
 - [The Normal Brand](https://thenormalbrand.com/) — Rugged, comfortable everyday menswear and womenswear.
 - [MUJI](https://www.muji.us/) — Minimalist, high-quality Japanese apparel and household goods.
@@ -543,7 +463,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Fjällräven](https://www.fjallraven.com/) — Swedish outdoor gear and Expedition Series down outerwear.
 - [REI](https://www.rei.com/) — Major outdoor recreation co-op for clothing and gear.
 - [Mountain Warehouse](https://www.mountainwarehouse.com/us/) — Value-focused outdoor apparel, footwear, and camping gear retailer.
-- [Arc'teryx](https://arcteryx.com/) — High-performance Canadian alpine shells and technical outerwear.  
+- [Arc'teryx](https://arcteryx.com/) — High-performance Canadian alpine shells and technical outerwear.
 - [Backcountry](https://www.backcountry.com/) — Online retailer for outdoor apparel and technical gear.
 - [Salomon](https://www.salomon.com/) — Trail running footwear, winter sports, and outdoor apparel.
 - [Merrell](https://www.merrell.com/) — Hiking boots, trail shoes, and outdoor apparel.
@@ -551,16 +471,15 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Aclima](https://www.aclima.com/) — Norwegian merino wool base layers and cold-weather apparel.
 - [First Lite](https://www.firstlite.com/) — Technical hunting apparel and merino wool layering systems.
 - [KUIU](https://www.kuiu.com/) — Ultralight technical hunting gear and outerwear.
-- [Better Trail](https://bettertrail.com/) — Outdoor gear and apparel.
+- [Better Trail](https://bettertrail.com/) — Independent outdoor gear reviews, curated adventure kits, and brand sustainability ratings.
 
 ### Wholesale, Luxury & Other
-- [Alphabroder](https://www.alphabroder.com/) — Wholesale blank apparel distributor *(merged with S&S Activewear)*.
+- [S&S Activewear](https://www.ssactivewear.com/) — Wholesale blank apparel distributor *(merged with Alphabroder)*.
 - [SHEIN](https://www.shein.com/) — Ultra-fast-fashion online retailer with budget trends.
 - [Quince](https://www.quince.com/) — Direct-to-consumer cashmere, silk, linen, and leather staples at transparent factory pricing.
 - [Grailed](https://www.grailed.com/) — Curated peer-to-peer marketplace for archival designer, menswear, and streetwear.
 - [Depop](https://www.depop.com/) — Social secondhand marketplace for vintage fashion, Y2K, and indie streetwear.
 - [Italic](https://italic.com/) — Direct-to-consumer luxury apparel and home goods without brand markups.
-- [Jomashop](https://www.jomashop.com/) — Discounted luxury watches, handbags, sunglasses, and apparel.
 - [VIE LORIE](https://vielorie.com/) — New York luxury handbag brand with Italian-crafted leather bags.
 
 [↑ Back to Top](#one-nomad)
@@ -568,6 +487,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ## Architecture
 
+### Publications & Databases
 - [ArchDaily](https://www.archdaily.com/) — World's largest daily database of global architecture projects, floor plans, and Building of the Year awards.
 - [Dezeen](https://www.dezeen.com/) — Influential architecture, interiors, and design magazine and global awards platform.
 - [designboom](https://www.designboom.com/) — Long-running Milan-based digital magazine covering architecture, design, and art.
@@ -618,14 +538,13 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Xiaomi MiMo Studio](https://aistudio.xiaomimimo.com/) — Interactive studio for testing Xiaomi's MiMo language, multimodal, and voice models.
 - [Google Gemini](https://gemini.google.com/) — Google's flagship multimodal AI assistant across search, Workspace, and coding.
 - [NotebookLM](https://notebooklm.google.com/) — Google's source-grounded AI research workspace with Audio Overviews and document synthesis.
-- [MausBot](https://mausbot.com/) — Open-source local AI agent team for running automated desktop workflows.    
 - [DeepSeek](https://www.deepseek.com/) — Frontier open-weight reasoning and conversational AI models.
 - [Microsoft Copilot](https://copilot.microsoft.com/) — Microsoft's AI assistant across web and Windows/Office.
 - [Kimi](https://www.kimi.com/en) — Long-context AI assistant and K2 thinking models by Moonshot AI.
 - [Z.ai](https://chat.z.ai/) — Free conversational AI chatbot and model platform.
 - [Mistral AI](https://mistral.ai/) — European frontier AI lab and Le Chat assistant.
 - [Phind](https://www.phind.com/) — AI search engine tailored for developers and technical questions.
-- [Character.AI](https://beta.character.ai/) — Create and chat with interactive AI characters.
+- [Character.AI](https://character.ai/) — Create and chat with interactive AI characters.
 - [URV AI Chat](https://perchance.org/urv-ai-chat) — Free browser-based AI chat interface.
 
 ### AI Coding, Agents & Orchestration
@@ -638,6 +557,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Replit](https://replit.com/) — Browser IDE and AI agent for building and deploying apps.
 - [Rocket](https://www.rocket.new/) — AI platform for building production-ready apps.
 - [Manus](https://manus.im/) — General-purpose autonomous AI agent.
+- [MausBot](https://mausbot.com/) — Open-source local AI agent team for running automated desktop workflows.
 - [DeerFlow](https://deerflow.tech/) — ByteDance's open-source SuperAgent harness for deep research, coding, and content creation.
 - [MiniMax Agent](https://agent.minimax.io/) — General-purpose AI agent powered by MiniMax M2 for multi-step tasks.
 - [Paperclip](https://paperclip.ing/) — Open-source orchestration platform for AI agent teams with org charts, budgets, and governance.
@@ -702,7 +622,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [NVIDIA Build](https://build.nvidia.com/models) — Platform for testing and deploying AI models using NVIDIA NIMs.
 - [Cohere](https://cohere.com/) — Enterprise LLMs, embeddings, and retrieval models.
 - [Databricks](https://www.databricks.com/) — Data intelligence and enterprise AI platform.
-- [Xiaomi MiMo AI Studio](https://aistudio.xiaomimimo.com/#/) — Xiaomi's AI model playground and studio.
 - [vLLM](https://github.com/vllm-project/vllm) — High-throughput, memory-efficient open-source LLM inference and serving engine.
 - [AnythingLLM](https://anythingllm.com/) — All-in-one desktop and self-hosted AI app for local models and RAG.
 - [AirLLM](https://github.com/lyogavin/airllm) — Run large language models on consumer GPUs with minimal VRAM.
@@ -787,7 +706,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 ### Business, Sales & Marketing AI
 - [Jasper](https://www.jasper.ai/) — AI marketing and copywriting platform.
 - [Semrush](https://www.semrush.com/) — AI-powered SEO and digital marketing platform.
-- [Apollo](https://www.apollo.io/) — AI sales intelligence and outreach platform.
 - [Lusha](https://www.lusha.com/) — B2B contact and sales lead finder.
 - [Prospect](https://www.prospectai.co/) — AI-powered lead generation and contact enrichment.
 - [Intercom](https://www.intercom.com/) — AI-first customer service and support platform.
@@ -795,9 +713,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Airia](https://airia.com/) — Enterprise AI orchestration and governance platform.
 - [Alethia AI](https://www.alethia.ai/) — Enterprise knowledge management and information retrieval.
 - [MeetKai](https://meetkai.com/) — Scalable conversational AI and enterprise platform.
-- [Accio](https://www.accio.com/) — Alibaba's AI-powered B2B product sourcing engine.
 - [Omakase.ai](https://omakaseai.com/) — Turn any store URL into an AI shopping agent.
-- [Vetted](https://vetted.ai/) — AI shopping assistant for product research.
 - [RealAI](https://realai.com/) — Real estate AI analyst.
 - [Stowaway](https://www.stowaway.io/) — AI-powered business operations tool.
 
@@ -842,7 +758,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ### Audio Production, Editing & AI
 - [FL Studio (Image-Line)](https://www.image-line.com/) — Full-featured digital audio workstation (DAW) for music production.
-- [Captions](https://www.captions.ai/) — AI video and audio editing platform for captions, dubbing, and content creation.  
 - [REAPER](https://www.reaper.fm/) — Ultra-fast, lightweight, infinitely customizable professional digital audio workstation (DAW).
 - [Ableton](https://www.ableton.com/) — Industry-standard DAW (Ableton Live) for electronic music production and live performance.
 - [Bitwig Studio](https://www.bitwig.com/) — Cross-platform modular DAW built for sound design and modern music production.
@@ -859,7 +774,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Artlist](https://artlist.io/) — Royalty-free music, SFX, stock footage, and AI creative tools for video creators.
 
 ### Listening, Radio & Reviews
-- [Radio Garden](http://radio.garden/?r=1) — Interactive 3D globe for streaming live radio stations worldwide.
+- [Radio Garden](https://radio.garden/) — Interactive 3D globe for streaming live radio stations worldwide.
 - [Poolsuite](https://poolsuite.net/) — Retro-styled internet radio and curated summer playlists.
 - [Bandcamp](https://bandcamp.com/) — Artist-first music store and discovery platform for lossless downloads, vinyl, and indie labels.
 - [Rate Your Music](https://rateyourmusic.com/) — Deepest community-built music database, genre charts, and album rating archive.
@@ -929,18 +844,17 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [VesselFinder](https://www.vesselfinder.com/) — Real-time AIS ship, vessel, and container tracking worldwide.
 - [MarineTraffic](https://www.marinetraffic.com/) — Global real-time AIS ship tracking map, port congestion data, and vessel database.
 - [MyShipTracking](https://www.myshiptracking.com/) — Real-time vessel positions, port arrivals, and marine traffic map.
-- [FleetMon](https://www.fleetmon.com/) — Live AIS maritime tracking, vessel schedules, and satellite ship monitoring.
 - [ShipXplorer](https://www.shipxplorer.com/) — Global ship tracker and maritime fleet explorer by AirNav Systems.
 - [Global Fishing Watch](https://globalfishingwatch.org/) — Open-data interactive map tracking commercial fishing vessels and ocean activity worldwide.
-- [AISHub](https://www.aishub.net/) — Free community AIS data-sharing network for maritime enthusiasts and developers.     
+- [AISHub](https://www.aishub.net/) — Free community AIS data-sharing network for maritime enthusiasts and developers.
 
 ### Aviation Databases
 - [Airline Pilot Central](https://www.airlinepilotcentral.com/) — Airline career database with hiring status, pay scales, and fleet comparisons.
 - [Planespotters.net](https://www.planespotters.net/) — Comprehensive commercial aircraft fleet database, airframe histories, and spotter photos.
 - [JetPhotos](https://www.jetphotos.com/) — Massive community-curated aviation photography database powering Flightradar24 aircraft photos.
-- [Aviation Safety Network](https://asn.flightsafety.org/) — Authoritative global database of aviation accidents, incidents, and safety reports.      
+- [Aviation Safety Network](https://asn.flightsafety.org/) — Authoritative global database of aviation accidents, incidents, and safety reports.
 
-[↑ Back to Top](#one-nomad)  
+[↑ Back to Top](#one-nomad)
 
 ## Bath and Beauty
 
@@ -956,7 +870,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Burt's Bees](https://www.burtsbees.com/) — Natural personal care, lip balms, and skincare products.
 - [SheaMoisture](https://www.sheamoisture.com/) — Natural hair care and bath products formulated with shea butter.
 - [Native](https://www.nativecos.com/) — Aluminum-free deodorants, body washes, and clean personal care.
-- [Myro](https://www.mymyro.com/) — Refillable, plant-based deodorant cases and pods.
 - [hello](https://www.hello-products.com/) — Naturally friendly toothpastes, mouthwashes, and oral care.
 - [Raw Sugar Living](https://rawsugarliving.com/) — Cold-pressed, plant-derived body washes, scrubs, and hair care.
 - [Method](https://methodproducts.com/) — Eco-friendly hand soaps, body washes, and household cleaners.
@@ -1002,7 +915,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [EWG Skin Deep](https://www.ewg.org/skindeep/) — Public safety database rating 100,000+ cosmetics and personal care products for toxicity.
 - [Panasonic Nanoe Salon Hair Dryer (EH-ANA6HN)](https://www.amazon.com/Panasonic-Quick-Dry-Oscillating-Attachment-EH-ANA6HN/dp/B0CCGHXNGX) — 1875W hair dryer with nanoe moisture-infusing technology and oscillating quick-dry nozzle.
 
-[↑ Back to Top](#one-nomad)        
+[↑ Back to Top](#one-nomad)    
 
 
 
@@ -1035,7 +948,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Nectar](https://www.nectarsleep.com/) — Budget-friendly memory foam mattresses with a 365-night trial.
 - [DreamCloud](https://www.dreamcloudsleep.com/) — Luxury hybrid mattresses at a mid-range price point.
 - [Nest Bedding](https://www.nestbedding.com/) — Customizable foam, hybrid, and organic mattresses with replaceable comfort layers.
-- [Luma Sleep](https://lumasleep.com/) — Modular latex hybrid mattresses with interchangeable toppers.
 - [Cocoon by Sealy](https://www.cocoonbysealy.com/) — Cooling memory foam and hybrid bed-in-a-box mattresses by Sealy.
 - [Allswell](https://allswellhome.com/) — Budget-friendly hybrid mattresses and bedding.
 - [Zinus](https://www.zinus.com/) — Affordable memory foam mattresses and bed frames.
@@ -1055,7 +967,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Red Land Cotton](https://www.redlandcotton.com/) — Farm-to-bed heirloom cotton sheets grown and sewn entirely in the USA.
 - [Matouk](https://www.matouk.com/) — Luxury monogrammed Egyptian cotton bed and bath linens made in Massachusetts.
 - [Frette](https://www.frette.com/) — Iconic Italian luxury linens supplying five-star hotels worldwide.
-- [RH (Restoration Hardware)](https://rh.com/) — High-end designer bedding, linens, and bedroom furnishings.
 - [Ethan Allen](https://www.ethanallen.com/) — Classic luxury home furnishings and bedding.
 - [Dusk](https://us.dusk.com/) — Affordable luxury cotton and linen bedding.
 - [California Design Den](https://www.californiadesignden.com/) — High-thread-count 100% cotton sheets at value prices.
@@ -1064,7 +975,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ### Resources
 - [Sleep Like The Dead](https://www.sleeplikethedead.com/) — Independent, data-driven mattress and sleep product reviews based on owner ratings.
-- [NapLab](https://naplab.com/) — Objective, lab-tested mattress reviews with cooling, motion, and bounce scores.    
+- [NapLab](https://naplab.com/) — Objective, lab-tested mattress reviews with cooling, motion, and bounce scores.
 
 [↑ Back to Top](#one-nomad)
 
@@ -1103,7 +1014,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Arc Institute](https://arcinstitute.org/) — Nonprofit biomedical research institute funding curiosity-driven biology.
 - [Broad Institute](https://www.broadinstitute.org/) — MIT and Harvard genomic research powerhouse.
 - [STAT News](https://www.statnews.com/) — Leading independent journalism covering biotech, pharma, and life sciences.
-- [Endpoints News](https://endpts.com/) — Breaking news and analysis on global biotech R&D and clinical trials.  
+- [Endpoints News](https://endpts.com/) — Breaking news and analysis on global biotech R&D and clinical trials.
 
 [↑ Back to Top](#one-nomad)
 
@@ -1114,7 +1025,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 ### Libraries, Summaries & Reading Apps
 - [Open Library](https://openlibrary.org/) — Open, editable library catalog and free digital book lending by the Internet Archive.
 - [Project Gutenberg](https://gutenberg.org/) — Library of over 75,000 free public-domain eBooks.
-- [Internet Sacred Text Archive](https://sacred-texts.com/index.htm) — Largest free online archive of religion, mythology, and folklore texts.
+- [Internet Sacred Text Archive](https://sacred-texts.com/) — Largest free online archive of religion, mythology, and folklore texts.
 - [Goodreads](https://www.goodreads.com/) — World's largest social book catalog, review community, and reading challenge tracker.
 - [The StoryGraph](https://www.thestorygraph.com/) — Independent book tracker featuring mood tags, half-star ratings, and deep reading analytics.
 - [Hardcover](https://hardcover.app/) — Modern, social book tracking platform and community built as a fast Goodreads alternative.
@@ -1143,13 +1054,13 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [ReadEra](https://readera.org/) — Fast, ad-free offline eBook and PDF reader for mobile.
 - [HackerBooks](https://hackerbooks.org/) — Searchable catalog of the most frequently recommended books across Hacker News discussions.
 - [OpenDB](https://opendb.app/) — Directory of 15,000+ HN-recommended books with AI-extracted insights.
-- [BookLore](https://github.com/booklore-app/booklore) — Self-hosted, multi-user digital library for EPUBs, PDFs, and comics with smart shelves, OPDS, and Kobo/KOReader sync. 
+- [BookLore](https://github.com/booklore-app/booklore) — Self-hosted, multi-user digital library for EPUBs, PDFs, and comics with smart shelves, OPDS, and Kobo/KOReader sync.
 - [SoBrief](https://sobrief.com/) — Concise 10-minute book summaries.
 - [Foliate](https://johnfactotum.github.io/foliate/) — Clean, open-source eBook reader for Linux.
 - [Calibre](https://calibre-ebook.com/) — Free, open-source eBook library manager, converter, and reader.
 
 ### Shadow Libraries & Downloads
-- [Anna's Archive](https://annas-archive.org/) — Search engine aggregating major open and shadow libraries.
+- [Anna's Archive](https://annas-archive.gl/) — Search engine aggregating major open and shadow libraries *(check SLUM below if mirrors rotate)*.
 - [LibGen](https://libgen.li/) — Library Genesis search engine for books and academic papers.
 - [Z-Library](https://z-lib.cv/) — Free eBook and article library.
 - [MagazineLib](https://magazinelib.com/) — Digital archive for downloading magazines.
