@@ -205,6 +205,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 ### Power Users, Patching & Emulation
 - [Termux-Hacklab](https://github.com/techjarves/termux-hacklab) — Turns Android into a Linux penetration-testing lab with Nmap, SQLMap, and Hydra (no root required).
 - [Morphe Patches](https://morphe.software/) — Community-maintained patch bundles for the Morphe Android app modification tool.
+- [Shizuku](https://github.com/rikkaapps/shizuku) - Using system APIs directly with adb/root privileges from normal apps through a Java process  
 - [ReVanced](https://revanced.app/) — Open-source modular patching tool for customizing Android apps and removing ads.
 - [Spawndroid](https://spawndroid.io/) — Run Android APKs directly in the browser or CI pipelines without a full emulator.
 - [touchHLE](https://touchhle.org/) — High-level emulator for running early iPhone OS apps and games on Android.
