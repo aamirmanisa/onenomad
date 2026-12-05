@@ -2608,7 +2608,22 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 [↑ Back to Top](#one-nomad)
 
-## India
+## India 
+
+### Quick Commerce, Food & Local Services
+- [Blinkit](https://blinkit.com/) — India's leading 10-minute quick-commerce app delivering groceries, electronics, and daily essentials.
+- [Zepto](https://www.zeptonow.com/) — Ultra-fast Indian quick-commerce platform delivering groceries and D2C brands in minutes.
+- [Swiggy](https://www.swiggy.com/) — Major Indian food delivery, dining-out, and Instamart quick-commerce platform.
+- [Zomato](https://www.zomato.com/) — India's dominant restaurant discovery, food delivery, and dining reservations ecosystem.
+- [Urban Company](https://www.urbancompany.com/) — India's largest on-demand home services marketplace for repairs, cleaning, and salon care.
+
+### Fintech, UPI & Investing
+- [Zerodha](https://zerodha.com/) — India's largest retail stockbroker and financial education hub (Varsity).
+- [Groww](https://groww.in/) — Popular Indian investing platform for stocks, mutual funds, IPOs, and UPI payments.
+- [PhonePe](https://www.phonepe.com/) — Leading Indian UPI digital payments, bill-pay, and financial services super-app.
+- [Razorpay](https://razorpay.com/) — Leading Indian online payment gateway, UPI infrastructure, and business banking suite.
+- [Jupiter](https://jupiter.money/) — Modern Indian digital banking app with smart spend insights and wealth tracking.
+
 
 ### Indian Clothing & Ethnic Wear
 - [Manyavar](https://www.manyavar.com/) — Leading Indian ethnic and wedding wear brand for men and women.
@@ -2628,10 +2643,22 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ### Real Estate & Construction
 - [Oberoi Realty](https://www.oberoirealty.com/) — Luxury residential, commercial, and hospitality real estate developer in Mumbai.
+- [NoBroker](https://www.nobroker.in/) — India's leading brokerage-free real estate marketplace connecting owners, tenants, and buyers directly.
+- [99acres](https://www.99acres.com/) — Major Indian property portal for buying, selling, and renting residential and commercial real estate.
+- [Housing.com](https://housing.com/) — Map-first Indian real estate platform for verified apartments, plots, and rental listings.  
 - [House of Hiranandani](https://www.houseofhiranandani.com/) — Major Indian real estate developer known for integrated townships.
 - [Rustomjee](https://www.rustomjee.com/) — Prominent Mumbai residential and commercial real estate developer.
 - [K Raheja Corp](https://www.krahejacorp.com/) — Indian real estate conglomerate spanning residences, commercial parks, and retail.
 - [L&T Realty](https://www.lntrealty.com/) — Real estate development arm of Larsen & Toubro.
+
+### Mobility, Shopping, Beauty & Entertainment
+- [Rapido](https://www.rapido.bike/) — India's largest bike-taxi, auto, and cab-hailing mobility platform.
+- [Spinny](https://www.spinny.com/) — Full-stack Indian used-car buying and selling platform with fixed pricing and inspections.
+- [Myntra](https://www.myntra.com/) — Leading Indian online marketplace for fashion, footwear, and lifestyle brands.
+- [Nykaa](https://www.nykaa.com/) — India's premier omnichannel beauty, skincare, and fashion e-commerce platform.
+- [Minimalist](https://beminimalist.co/) — Fast-growing Indian science-backed, transparent-ingredient skincare brand.
+- [JioHotstar](https://www.hotstar.com/) — India's dominant OTT streaming platform for live cricket, Bollywood, regional cinema, and HBO/Disney content.
+- [BookMyShow](https://in.bookmyshow.com/) — India's primary ticketing platform for movie theaters, concerts, comedy, and live sports.   
 
 ### Fragrances & Other
 - [S H Kelkar (Keva)](https://kffindia.com/) — Leading Indian fragrance, flavor, and aroma ingredients manufacturer.
