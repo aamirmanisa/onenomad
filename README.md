@@ -2333,6 +2333,15 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Warby Parker](https://www.warbyparker.com/) — Direct-to-consumer prescription glasses, contacts, and home try-on.
 - [Zenni Optical](https://www.zennioptical.com/) — Ultra-affordable online prescription eyeglasses and lenses.
 - [EyeBuyDirect](https://www.eyebuydirect.com/) — Budget-friendly online prescription glasses and blue-light lenses.
+- [MOSCOT](https://moscot.com/) — Fifth-generation New York City heritage optical shop famous for the Lemtosh frame.
+- [Oliver Peoples](https://www.oliverpeoples.com/) — Handcrafted California-inspired luxury optical frames and classic sunglasses.
+- [Garrett Leight](https://www.garrettleight.com/) — Venice Beach independent eyewear studio known for refined acetates and clip-ons.
+- [Jacques Marie Mage](https://www.jacquesmariemage.com/) — Ultra-luxury, numbered small-batch Japanese-crafted thick acetate eyewear.
+- [Kuboraum](https://www.kuboraum.com/) — Berlin-designed, Italian-handmade sculptural eyewear.
+- [Pair Eyewear](https://paireyewear.com/) — Prescription glasses with snap-on magnetic top frames for instant style and sun-clip changes.
+- [Firmoo](https://www.firmoo.com/) — Ultra-affordable online prescription glasses and blue-light eyewear retailer.
+- [Payne Glasses](https://www.payneglasses.com/) — Low-cost direct-to-consumer prescription glasses and high-index lenses.
+- [Caddis](https://caddislife.com/) — Design-forward reading glasses and progressive eyewear with bold frames. 
 - [KITS](https://www.kits.com/) — Fast-shipping online prescription glasses and contact lenses.
 - [GlassesUSA](https://www.glassesusa.com/) — Large online retailer for designer and house-brand prescription eyewear.
 - [Lenskart](https://www.lenskart.us/) — Direct-to-consumer prescription eyewear and frames.
@@ -2345,6 +2354,17 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Ray-Ban](https://www.ray-ban.com/usa) — Iconic sunglasses brand known for Wayfarer, Aviator, and Meta smart glasses.
 - [Oakley](https://www.oakley.com/en-us) — High-performance sports sunglasses and Prizm lens eyewear.
 - [Persol](https://www.persol.com/usa) — Heritage Italian handcrafted sunglasses.
+- [Gentle Monster](https://www.gentlemonster.com/) — Avant-garde South Korean eyewear brand dominating global acetate and statement sunglasses.
+- [Maui Jim](https://www.mauijim.com/) — Hawaiian polarized sunglasses prized for PolarizedPlus2 glass lenses and glare reduction.
+- [Randolph Engineering](https://www.randolphusa.com/) — Heritage Massachusetts maker of mil-spec aviation sunglasses worn by US military pilots.
+- [Serengeti](https://www.serengeti-eyewear.com/) — Italian luxury eyewear specializing in photochromic mineral-glass driving lenses.
+- [Revo](https://revo.com/) — High-contrast polarized performance sunglasses built on NASA-derived lens coatings.
+- [CHIMI](https://chimi-online.com/) — Minimalist Stockholm eyewear brand known for clean silhouettes and bold colorways.
+- [Le Specs](https://lespecs.com/) — Accessible Australian fashion sunglasses popular for on-trend oval and cat-eye shapes.
+- [Sunski](https://sunski.com/) — Lightweight, polarized recycled-frame sunglasses backed by a lifetime warranty.
+- [goodr](https://goodr.com/) — Affordable, no-slip, no-bounce polarized running and everyday sunglasses.
+- [Knockaround](https://knockaround.com/) — Budget-friendly, customizable everyday polarized sunglasses from San Diego.
+- [Pit Viper](https://www.pitviper.com/) — Retro-styled, wraparound performance and extreme-sports sunglasses. 
 - [Costa Del Mar](https://www.costadelmar.com/en-us) — Polarized performance sunglasses built for fishing and water sports.
 - [Smith Optics](https://www.smithoptics.com/en-us/collections/sunglasses) — Outdoor and snow-sport sunglasses with ChromaPop lenses.
 - [RAEN](https://raen.com/) — Handmade California-designed acetate sunglasses.
@@ -2382,6 +2402,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 ### Health Resources
 - [Healthline](https://www.healthline.com/) — Medically reviewed health, nutrition, and wellness articles.
 - [Ada Health](https://ada.com/) — AI-powered symptom assessment and personal health guide app.
+- [Function Health](https://www.functionhealth.com/) — Membership-based preventive longevity platform offering 100+ annual blood biomarkers. 
 - [MyAccessHealth](https://www.myaccesshealth.org/) — Health education and patient access resources.
 
 ### Pharmacy & Prescription Savings
@@ -2417,6 +2438,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ### Security Cameras
 - [Ubiquiti UniFi Protect](https://ui.com/us/en) — Local-storage, subscription-free prosumer security cameras and NVR systems.
+- [Litmus NVR](https://litmusnvr.com/) — Local AI network video recorder that tracks people across multiple home security cameras. 
 - [Reolink](https://reolink.com/) — PoE, Wi-Fi, and solar security cameras with local recording.
 - [Amcrest](https://amcrest.com/) — IP security cameras, NVRs, and video doorbells.
 - [Lorex](https://www.lorex.com/) — Wired and wireless 4K security camera systems with no monthly fees.
@@ -2436,6 +2458,8 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ### Building, Decking & Landscaping
 - [Builders FirstSource](https://www.bldr.com/) — Major US supplier of structural building materials, trusses, and millwork.
+- [Trex](https://www.trex.com/) — Leading manufacturer of low-maintenance composite decking and outdoor railing systems.
+- [TimberTech](https://www.timbertech.com/) — Premium capped polymer and composite decking built for durability and heat resistance. 
 - [ProWood](https://www.prowood.com/) — Pressure-treated lumber for decks, fences, and outdoor construction.
 - [Deckorators](https://www.deckorators.com/) — Composite decking, railings, and outdoor building materials.
 - [UFP-Edge](https://www.ufpedge.com/) — Interior and exterior wood siding, shiplap, and trim.
@@ -2451,6 +2475,24 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 ### Home Care, Comfort & DIY
 - [Vornado](https://www.vornado.com/) — Whole-room air circulators, fans, heaters, and humidifiers.
 - [TOTO (Amazon Store)](https://www.amazon.com/stores/TOTO/page/81EFEFBD-555C-463D-A8AD-60974A483576) — Japanese toilets, Washlet bidets, and bathroom fixtures.
+- [This Old House](https://www.thisoldhouse.com/) — Gold-standard library of step-by-step home repair, remodeling, plumbing, and electrical guides.
+- [Family Handyman](https://www.familyhandyman.com/) — Practical DIY home maintenance tutorials, carpentry plans, and troubleshooting guides.
+- [Fine Homebuilding](https://www.finehomebuilding.com/) — Pro-level residential construction, framing, and woodworking techniques.
+- [GreenBuildingAdvisor](https://www.greenbuildingadvisor.com/) — Deep building-science resource for insulation, heat pumps, air sealing, and high-performance homes.
+- [Houzz](https://www.houzz.com/) — Massive photo inspiration database and local contractor directory for home renovations.
+- [RepairClinic](https://www.repairclinic.com/) — Free appliance troubleshooting videos and OEM replacement parts for washers, fridges, and HVAC.
+- [AppliancePartsPros](https://www.appliancepartspros.com/) — Exploded-view parts diagrams and DIY repair videos for major home appliances.
+- [Sherwin-Williams](https://www.sherwin-williams.com/) — Pro-grade interior and exterior architectural paints, stains, and color-matching tools.
+- [Benjamin Moore](https://www.benjaminmoore.com/) — High-end residential paints prized by designers for coverage and color accuracy.
+- [Farrow & Ball](https://www.farrow-ball.com/) — Heritage British luxury paint and handcrafted wallpaper maker known for deep pigment finishes.
+- [Dyson](https://www.dyson.com/) — Cordless stick vacuums, HEPA air purifiers, and floor-care engineering.
+- [SEBO](https://sebo.us/) — German-engineered, Buy-It-For-Life commercial and residential bagged vacuum cleaners.
+- [Coway (Airmega)](https://cowaymega.com/) — Top-rated, quiet HEPA air purifiers and Bidetmega bathroom fixtures.
+- [Blueair](https://www.blueair.com/) — Swedish high-CADR air purifiers designed for bedrooms and large living spaces.
+- [Kohler](https://www.kohler.com/) — Classic American kitchen and bath fixtures, faucets, smart toilets, and standby generators.
+- [Hansgrohe](https://www.hansgrohe-usa.com/) — Precision German-engineered showerheads, thermostatic valves, and bathroom faucets.
+- [Moen](https://www.moen.com/) — Reliable residential faucets, shower systems, and Flo smart water shutoff valves.
+- [DumbAssets](https://github.com/DumbWareio/dumbassets) — Lightweight self-hosted home and physical asset tracker for serial numbers, receipts, warranties, and maintenance alerts. 
 - [Hommey](https://us.gethommey.com/) — Plush home textiles, pillows, robes, and bathroom essentials.
 - [TUO Life](https://www.thetuolife.com/) — Circadian-tuned smart LED bulbs for sleep and energy alignment.
 - [WLED Knowledge Base](https://kno.wled.ge/) — Documentation for open-source ESP32/ESP8266 addressable LED strip control.
@@ -2470,6 +2512,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ### Ceiling Fans
 - [Hunter Fan Company](https://www.hunterfan.com/) — Classic and modern indoor/outdoor ceiling fans.
+- [Big Ass Fans](https://bigassfans.com/) — High-volume, whisper-quiet residential (Haiku) and industrial ceiling fans. 
 - [Casablanca Fan Co.](https://www.hunterfan.com/pages/casablanca) — Premium designer ceiling fan line by Hunter.
 - [Hampton Bay](https://thehamptonbay.com/) — Home Depot's house brand for affordable ceiling fans and lighting.
 
@@ -2487,6 +2530,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 ### Editing, AI & Utilities
 - [Photoroom](https://www.photoroom.com/) — AI photo editor and background generator for product photography.
 - [remove.bg](https://www.remove.bg/) — Instant one-click AI image background remover.
+- [Upscayl](https://upscayl.org/) — Free, open-source AI image upscaler that runs locally on Windows, macOS, and Linux. 
 - [ImagineArt Camera Angles](https://www.imagine.art/apps/camera-angles) — AI camera angle editor for photos.
 - [Pixelhunter](https://pixelhunter.io/) — Free AI image resizer optimized for social media dimensions.
 - [Pro Image Tool](https://proimagetool.com/) — Free online image resizer and converter.
@@ -2546,6 +2590,26 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 ## Jewelry
 
 - [Brilliant Earth](https://www.brilliantearth.com/) — Ethically sourced fine jewelry, lab-grown diamonds, and engagement rings.
+- [Mejuri](https://mejuri.com/) — Direct-to-consumer everyday 14k gold and vermeil fine jewelry with weekly drops.
+- [Catbird](https://www.catbirdnyc.com/) — Brooklyn studio known for delicate recycled-gold stacking rings and permanent bracelets.
+- [Gorjana](https://www.gorjana.com/) — Laguna Beach brand specializing in layerable gold necklaces, hoops, and fine essentials.
+- [Kendra Scott](https://www.kendrascott.com/) — Austin-born lifestyle jewelry brand known for colorful natural stones and customizable pieces.
+- [Missoma](https://www.missoma.com/) — London-based demi-fine jewelry house famous for chunky chains and sculptural hoops.
+- [Monica Vinader](https://www.monicavinader.com/) — Sustainable British demi-fine jewelry featuring engravable pendants and recycled silver/gold.
+- [Ana Luisa](https://www.analuisa.com/) — Accessible, carbon-neutral everyday jewelry crafted in New York.
+- [David Yurman](https://www.davidyurman.com/) — Iconic American luxury jewelry house celebrated for its signature sculpted Cable bracelets.
+- [Cartier](https://www.cartier.com/) — Historic Parisian haute joaillerie maison behind the Love Bracelet, Juste un Clou, and Tank.
+- [Tiffany & Co.](https://www.tiffany.com/) — Iconic New York luxury jeweler famed for diamond solitaires and sterling silver classics.
+- [Van Cleef & Arpels](https://www.vancleefarpels.com/) — Ultra-luxury French jewelry maison renowned for its Alhambra clover motif.
+- [Bulgari](https://www.bulgari.com/) — Roman luxury jewelry house celebrated for bold gemstones and Serpenti designs.
+- [James Allen](https://www.jamesallen.com/) — Major online engagement ring retailer featuring 360-degree HD diamond inspection videos.
+- [Frank Darling](https://frankdarling.com/) — Modern bespoke engagement ring studio offering free home try-on kits and transparent pricing.
+- [Ritani](https://www.ritani.com/) — Online diamond retailer known for transparent cost-breakdown pricing on lab and natural stones.
+- [Grown Brilliance](https://www.grownbrilliance.com/) — Direct-to-consumer lab-grown diamond engagement rings and tennis bracelets.
+- [Menē](https://mene.com/) — Sells pure 24k gold and platinum investment jewelry priced transparently by gram weight plus a flat fee.
+- [Jacoje](https://jacoje.com/) — Well-regarded online retailer for solid 14k/18k Italian-made gold chains and pendants.
+- [Hawaii Rope Chains](https://hawaiiropechains.com/) — Popular direct retailer for solid gold Miami Cuban, Franco, and rope chains at low markups.
+- [GIA (Gemological Institute of America)](https://www.gia.edu/) — Nonprofit global authority on diamond grading, gemstone education, and certificate verification. 
 - [Blue Nile](https://www.bluenile.com/) — Major online retailer for GIA-certified diamonds and engagement rings.
 - [VRAI](https://www.vrai.com/) — Direct-to-consumer sustainable lab-grown diamond jewelry.
 - [Gabriel & Co.](https://www.gabrielny.com/) — New York fine jewelry house for bridal and fashion pieces.
@@ -2563,6 +2627,21 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Victorinox](https://www.victorinox.com/en-US/) — Swiss-made chef's knives, kitchen cutlery, and multi-tools.
 - [Corelle](https://corelle.com/) — Lightweight, break- and chip-resistant Vitrelle glass dinnerware.
 - [Mr. Mixer](https://www.mrmixer.store/parts) — Replacement parts, upgrades, and repair guides for KitchenAid stand mixers.
+- [All-Clad](https://www.all-clad.com/) — Iconic American-made bonded tri-ply (D3/D5) stainless steel cookware built to last decades.
+- [Made In Cookware](https://madeincookware.com/) — Direct-to-consumer restaurant-grade clad stainless, carbon steel, and CeramiClad pans.
+- [Le Creuset](https://www.lecreuset.com/) — Heirloom French enameled cast-iron Dutch ovens and colorful stoneware.
+- [Staub](https://www.zwilling.com/us/staub/) — French enameled cast-iron cocottes prized by chefs for self-basting lids and matte interiors.
+- [Lodge Cast Iron](https://www.lodgecastiron.com/) — Affordable, Tennessee-made heirloom cast-iron skillets and griddles since 1896.
+- [Smithey Ironware](https://smithey.com/) — Charleston-crafted, satin-smooth polished cast iron and hand-forged carbon steel skillets.
+- [de Buyer](https://debuyer-usa.com/) — Historic French manufacturer of Mineral B carbon steel frying pans and pastry tools.
+- [Matfer Bourgeat](https://matferbourgeatusa.com/) — Classic French commercial-kitchen carbon steel pans and heavy-duty cookware.
+- [Caraway](https://www.carawayhome.com/) — Design-forward, PTFE-free ceramic nonstick cookware sets with built-in cabinet organizers.
+- [GreenPan](https://www.greenpan.us/) — Pioneer of PFAS-free Thermolon ceramic nonstick cookware.
+- [Tramontina](https://www.tramontina.com/) — High-value Brazilian tri-ply stainless steel cookware.
+- [OXO](https://www.oxo.com/) — Ergonomic Good Grips kitchen gadgets, POP food storage containers, and precision coffee gear.
+- [ThermoWorks](https://www.thermoworks.com/) — Industry-standard instant-read digital thermometers (Thermapen ONE).
+- [WebstaurantStore](https://www.webstaurantstore.com/) — Massive commercial restaurant supply warehouse open to home cooks.
+- [Knifewear](https://knifewear.com/) — Specialist retailer and educational hub for hand-forged Japanese chef knives and whetstones. 
 - [Babish Cookware](https://www.babi.sh/) — Cookware, knives, and kitchen essentials by Binging with Babish.
 - [Cook Well](https://www.cookwell.com/shop) — Kitchen tools and cookware curated by Ethan Chlebowski.
 - [Sam the Cooking Guy (STCG)](https://shopstcg.com/) — Knives, cookware, and kitchen gear by Sam the Cooking Guy.
@@ -2573,6 +2652,9 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 ### Appliances
 - [Vitamix](https://www.vitamix.com/us/en_us) — Commercial-grade high-performance home blenders.
 - [KitchenAid](https://www.kitchenaid.com/) — Iconic stand mixers and countertop kitchen appliances.
+- [Breville](https://www.breville.com/) — Innovative countertop espresso machines, smart ovens, and food processors.
+- [Technivorm Moccamaster](https://us.moccamaster.com/) — Handmade Dutch SCA-certified drip coffee brewers engineered for repairability.
+- [Zojirushi](https://www.zojirushi.com/) — Japanese fuzzy-logic rice cookers, electric water boilers, and vacuum-insulated mugs. 
 - [Ankarsrum](https://www.ankarsrum.com/us/) — Heavy-duty Swedish stand mixer built for bread dough and baking.
 - [La Marzocco USA](https://lamarzoccousa.com/) — Italian commercial and prosumer home espresso machines.
 - [Dualit](https://www.dualit.com/) — Classic British heavy-duty toasters, kettles, and coffee machines.
@@ -2582,6 +2664,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 ### BBQ & Grilling
 - [All Things Barbecue (ATBBQ)](https://www.atbbq.com/) — Smokers, grills, rubs, sauces, and barbecue accessories.
 - [BBQGuys](https://www.bbqguys.com/) — Outdoor kitchens, grills, smokers, and patio appliances.
+- [Ooni](https://ooni.com/) — Portable outdoor gas, wood, and electric pizza ovens reaching 950°F.    
 
 ### Pantry Ingredients
 - [King Arthur Baking](https://www.kingarthurbaking.com/) — Premium baking flours, mixes, ingredients, and recipes.
@@ -2603,6 +2686,8 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ### Resources
 - [SuperCook](https://www.supercook.com/#/desktop) — Zero-waste recipe search engine based on the ingredients you already have.
+- [America's Test Kitchen](https://www.americastestkitchen.com/) — Rigorously tested kitchen equipment reviews, ingredient taste tests, and recipes.
+     
 
 [↑ Back to Top](#one-nomad)
 
@@ -2616,6 +2701,28 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Dank Linux](https://danklinux.com/) — Modern Linux desktop project and dotfiles setup.
 - [Nicotine+](https://nicotine-plus.org/) — Open-source graphical client for the Soulseek peer-to-peer file sharing network.
 - [SpotX-Bash](https://github.com/SpotX-Official/SpotX-Bash) — Ad-blocker and customization patch for the Spotify Linux desktop client.
+- [Fedora](https://fedoraproject.org/) — Cutting-edge, rock-solid community Linux distribution sponsored by Red Hat.
+- [Linux Mint](https://linuxmint.com/) — Beginner-friendly Ubuntu-based desktop distribution known for its familiar Cinnamon interface.
+- [Pop!_OS](https://pop.system76.com/) — System76's Linux distro built around its custom Rust-based COSMIC desktop with native auto-tiling.
+- [Bazzite](https://bazzite.gg/) — Immutable Fedora-based Linux distribution purpose-built for PC and handheld gaming.
+- [NixOS](https://nixos.org/) — Declarative, reproducible Linux distribution configured entirely from a single version-controlled file.
+- [Arch Linux](https://archlinux.org/) — Minimalist, rolling-release distribution backed by the renowned Arch Wiki.
+- [EndeavourOS](https://endeavouros.com/) — Terminal-centric, Arch-based distribution with an easy graphical installer.
+- [CachyOS](https://cachyos.org/) — Fast-rising Arch-based Linux distribution compiling packages with modern CPU optimizations and tuned kernels.
+- [Talos Linux](https://www.siderolabs.com/talos-linux) — Immutable, minimal, API-only open-source Linux OS purpose-built for bare-metal Kubernetes clusters.
+- [Zorin OS](https://zorin.com/os/) — Polished Ubuntu-based distro designed for effortless switching from Windows or macOS.
+- [Debian](https://www.debian.org/) — Universal, rock-solid open-source operating system powering servers and desktops worldwide.
+- [MX Linux](https://mxlinux.org/) — Lightweight Debian-based distribution ideal for reviving older laptops and low-RAM hardware.
+- [Flathub](https://flathub.org/) — Primary universal app store for sandboxed Linux desktop applications via Flatpak.
+- [Distrobox](https://distrobox.it/) — Run any Linux distribution seamlessly inside your terminal using Docker or Podman containers.
+- [Lutris](https://lutris.net/) — Open-source Linux gaming platform unifying Steam, GOG, Epic, Wine, and retro emulators.
+- [Heroic Games Launcher](https://heroicgameslauncher.com/) — Open-source Linux/Steam Deck launcher for Epic Games, GOG, and Amazon Prime Gaming.
+- [Timeshift](https://github.com/linuxmint/timeshift) — Essential Linux system-restore utility creating incremental RSYNC or BTRFS snapshots.
+- [Btop++](https://github.com/aristocratos/btop) — Fast terminal resource monitor displaying CPU, RAM, disk, and network stats.
+- [Starship](https://starship.rs/) — Minimal, blazing-fast, cross-shell customizable terminal prompt written in Rust.
+- [Tmux](https://github.com/tmux/tmux) — Classic terminal multiplexer for managing persistent split-pane sessions over SSH.
+- [Arch Wiki](https://wiki.archlinux.org/) — Comprehensive, up-to-date technical documentation for all things Linux.
+- [DistroWatch](https://distrowatch.com/) — Long-running tracker of Linux and BSD releases, package versions, and popularity rankings.     
 
 [↑ Back to Top](#one-nomad)
    
@@ -2635,6 +2742,23 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 ### Video Conferencing & Collaboration
 - [Zoom](https://www.zoom.com/) — Video conferencing, webinars, and team collaboration platform.
 - [Google Meet](https://meet.google.com/landing) — Browser-based video meetings integrated with Google Workspace.
+- [Jitsi Meet](https://meet.jit.si/) — Free, open-source, encrypted browser video conferencing requiring zero accounts or downloads.
+- [Whereby](https://whereby.com/) — Clean, browser-based video meeting rooms with permanent custom URLs.
+- [Around](https://www.around.co/) — Lightweight, floating-bubble video calls designed for collaborative screen work without covering your desktop.
+- [Discord](https://discord.com/) — Low-latency voice channels, screen sharing, and community servers for teams and friends.
+- [Slack](https://slack.com/) — Workplace messaging platform with instant audio/video Huddles and screen drawing.
+- [Webex](https://www.webex.com/) — Cisco's enterprise video conferencing, webinar, and cloud calling suite.
+- [BigBlueButton](https://bigbluebutton.org/) — Open-source virtual classroom and webinar platform built for online teaching.
+- [MiroTalk](https://mirotalk.com/) — Free, open-source WebRTC peer-to-peer video calls, screen sharing, and whiteboarding.
+- [Element Call](https://call.element.io/) — Open-source, end-to-end encrypted group video calling built on the Matrix protocol.
+- [LiveKit](https://livekit.io/) — Open-source WebRTC infrastructure for building real-time video and audio rooms.
+- [Gather](https://www.gather.town/) — Interactive 2D virtual office and spatial video-chat environment for remote teams.
+- [Granola](https://www.granola.ai/) — Bot-free AI meeting notepad that transcribes device audio and enhances your own notes.
+- [Fathom](https://www.fathom.ai/) — Free bot-free AI meeting notetaker and summarizer with native ChatGPT and Claude MCP integration.
+- [Cal.com](https://cal.com/) — Open-source scheduling infrastructure and Calendly alternative.
+- [Calendly](https://calendly.com/) — Automated meeting scheduling links synced directly to your calendar availability.
+- [Doodle](https://doodle.com/) — Fast group scheduling polls for finding common meeting times across external teams.
+- [World Time Buddy](https://www.worldtimebuddy.com/) — Visual multi-timezone meeting planner and overlapping-hours converter.  
 - [Microsoft Teams](https://www.microsoft.com/en-us/microsoft-teams/group-chat-software) — Team chat, video meetings, and file collaboration by Microsoft.
 - [3CX](https://www.3cx.com/try/) — Business phone system with video conferencing and live chat.
 - [Confer](https://confer.to/) — Collaborative online meeting tool.
@@ -2642,10 +2766,26 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ### Screen Recording
 - [Loom](https://www.loom.com/) — Quick async screen and camera recording with instant share links.
+- [Petal](https://petal.live/) — Open-source, low-latency, multi-window pair programming and remote-control screen-sharing app.
+1- [USBridge Remote](https://github.com/USBridge-Technologies/USBridge-Remote) — Open-source remote desktop tool bundling Sunshine/Moonlight and Tailscale with zero registration.
+- [Parsec](https://parsec.app/) — Ultra-low-latency remote desktop and collaborative screen-sharing app for creatives and gamers.
+- [AnyDesk](https://anydesk.com/) — Fast, lightweight cross-platform remote desktop software for IT support.
+- [TeamViewer](https://www.teamviewer.com/) — Widely used remote desktop access and unattended device support platform.
+- [Chrome Remote Desktop](https://remotedesktop.google.com/) — Free, zero-config browser-based remote access to your own computers.  
+- [Hopp](https://github.com/gethopp/hopp) — Self-hostable, open-source pair programming and screen-sharing alternative.
+- [Tuple](https://tuple.app/) — Low-latency, high-resolution remote pair-programming app for developers.
+- [VDO.Ninja](https://vdo.ninja/) — Free, zero-latency browser tool for pulling remote cameras and screens directly into OBS Studio.
+- [Riverside.fm](https://riverside.fm/) — Studio-quality local-track remote video and podcast recording in the browser.
+- [StreamYard](https://streamyard.com/) — Browser-based live streaming studio for multi-guest interviews across YouTube and LinkedIn.  
 - [Screen Studio](https://screen.studio/) — macOS screen recorder with automatic zoom and polished animations.
 
 ### Remote Desktop Support
 - [RustDesk](https://rustdesk.com/) — Open-source, self-hostable remote desktop alternative to TeamViewer and AnyDesk.
+- [USBridge Remote](https://github.com/USBridge-Technologies/USBridge-Remote) — Open-source remote desktop tool bundling Sunshine/Moonlight and Tailscale with zero registration.
+- [Parsec](https://parsec.app/) — Ultra-low-latency remote desktop and collaborative screen-sharing app for creatives and gamers.
+- [AnyDesk](https://anydesk.com/) — Fast, lightweight cross-platform remote desktop software for IT support.
+- [TeamViewer](https://www.teamviewer.com/) — Widely used remote desktop access and unattended device support platform.
+- [Chrome Remote Desktop](https://remotedesktop.google.com/) — Free, zero-config browser-based remote access to your own computers.  
 - [HelpWire](https://www.helpwire.app/) — Free cross-platform remote desktop support with peer-to-peer connections.
 
 [↑ Back to Top](#one-nomad)
@@ -2670,6 +2810,25 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ### Streaming Guides & Subtitles
 - [JustWatch](https://www.justwatch.com/) — Official streaming availability guide showing where to watch movies and shows legally.
+- [TMDB (The Movie Database)](https://www.themoviedb.org/) — Community-built open database of movies, TV shows, cast, and artwork powering most media apps.
+- [IMDb](https://www.imdb.com/) — World's largest database of film/TV credits, trivia, ratings, and box office data.
+- [Trakt](https://trakt.tv/) — Automatic scrobbler and cross-platform tracker for every movie and TV episode you watch.
+- [Simkl](https://simkl.com/) — Unified watchlist and history tracker for TV shows, movies, and anime.
+- [Serializd](https://www.serializd.com/) — Letterboxd-style social diary, review community, and episode tracker built specifically for TV shows.
+- [Rotten Tomatoes](https://www.rottentomatoes.com/) — Aggregator of critic Tomatometer scores and verified audience reviews.
+- [Metacritic](https://www.metacritic.com/) — Weighted average critic scores for movies, TV shows, albums, and video games.
+- [Box Office Mojo](https://www.boxofficemojo.com/) — Authoritative tracker of domestic and worldwide theatrical box office grosses.
+- [DoesTheDogDie](https://www.doesthedogdie.com/) — Crowdsourced content-warning database flagging emotional triggers in movies and TV shows.
+- [RunPee](https://runpee.com/) — Tells you the exact best minutes to take a bathroom break during theatrical movies without missing plot points.
+- [Criterion Channel](https://www.criterionchannel.com/) — Curated streaming service for classic cinema, world film, and director commentary.
+- [MUBI](https://mubi.com/) — Hand-picked global arthouse, indie, and festival cinema streaming platform.
+- [Kanopy](https://www.kanopy.com/) — Ad-free streaming of indie films, classics, and documentaries free with a public library card.
+- [Tubi](https://tubitv.com/) — Largest free, ad-supported legal streaming library of cult classics, movies, and TV series.
+- [Plex](https://www.plex.tv/) — Personal media server software plus free ad-supported live TV and on-demand streaming.
+- [VLC Media Player](https://www.videolan.org/vlc/) — Free, open-source cross-platform media player that plays virtually any video or audio format.
+- [mpv](https://mpv.io/) — Lightweight, minimalist, scriptable open-source video player beloved by power users.
+- [OpenSubtitles](https://www.opensubtitles.org/) — Massive multilingual community database of downloadable movie and TV subtitle files.
+- [Radarr & Sonarr (*arr Stack)](https://wiki.servarr.com/) — Open-source self-hosted media collection managers for organizing personal movie and TV libraries.  
 - [SubtitleCat](https://subtitlecat.com/) — Multilingual subtitle search and download directory.
 
 ### Movies & TV Streaming (Unofficial)
@@ -2722,6 +2881,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ### Live TV, Cable & IPTV
 - [TheTVApp](https://thetvapp.to/) — Live US cable and broadcast TV streaming.
+- [Pluto TV](https://pluto.tv/) — Free, ad-supported live cable-style streaming channels and on-demand movies. 
 - [TVpass](https://tvpass.org/) — Live TV channel streaming.
 - [DaddyLive](https://daddylivehd.sx/24-7-channels.php) — 24/7 live TV and sports channels.
 - [IPTV Web](https://iptv-web.app/US/) — Browser-based US IPTV player.
@@ -2754,17 +2914,22 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ### Navigation & Open Maps
 - [OpenStreetMap](https://www.openstreetmap.org/) — Free, editable community-built map of the world.
+- [HERE WeGo](https://wego.here.com/) — Turn-by-turn navigation app known for reliable offline maps and public transit routing.
+- [Waze](https://www.waze.com/) — Crowdsourced real-time traffic, hazard, and speed-trap navigation app.  
 - [OsmAnd](https://osmand.net/) — Open-source offline maps and GPS navigation app powered by OpenStreetMap.
 - [Magic Earth](https://www.magicearth.com/) — Privacy-focused free maps and turn-by-turn navigation.
 
 ### GIS & Developer Mapping
 - [ArcGIS](https://www.arcgis.com/index.html) — Esri's GIS mapping and spatial analytics platform.
 - [Protomaps](https://protomaps.com/) — Open-source map tiles built from OpenStreetMap as single-file self-hostable PMTiles archives.
+- [Felt](https://felt.com/) — Collaborative browser-based GIS platform for creating and sharing interactive maps.
+- [deck.gl](https://deck.gl/) — Open-source WebGL/WebGPU library for large-scale 3D geospatial and data visualizations.  
 - [TopoExport](https://topoexport.com/) — Export vector maps and 3D terrain models for architecture and planning.
 - [MapCN](https://mapcn.dev/) — Interactive map components for React and Next.js developers.
 
 ### Interactive, Historical & Visual Maps
 - [Earth Nullschool](https://earth.nullschool.net/) — Interactive global map of live wind, weather, and ocean conditions.
+- [isometric.nyc](https://isometric.nyc/) — Giant interactive isometric pixel-art map of New York City.  
 - [The True Size Of](https://www.thetruesize.com/) — Compare the true geographic size of countries without Mercator projection distortion.
 - [City Roads](https://anvaka.github.io/city-roads/) — Renders every single road within any city in the world.
 - [Soar](https://soaratlas.com/discover) — Global digital atlas of satellite imagery, drone maps, and cartography.
@@ -2777,6 +2942,12 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ### Self-Hosting, Servers & Monitoring
 - [Hetzner Cloud](https://www.hetzner.com/cloud) — Affordable European cloud hosting with VPS servers and block storage.
+- [Pingularity](https://pingularity.dev/) — Single-binary self-hosted dashboard for scheduled Ookla/iperf3 speed tests, bufferbloat, latency, and outage heatmaps.
+- [Pangolin](https://pangolin.net/homelab) — Free, self-hosted WireGuard reverse proxy and zero-trust VPN exposing homelab apps behind SSO without opening ports.
+- [Pi-hole](https://pi-hole.net/) — Self-hosted network-wide DNS ad and tracker blocker.
+- [AdGuard Home](https://adguard.com/en/adguard-home/overview.html) — Network-wide DNS ad blocker with encrypted DNS and per-client controls.
+- [Technitium DNS](https://technitium.com/dns/) — Self-hosted authoritative DNS server with built-in ad and tracker blocking.
+- [Caddy](https://caddyserver.com/) — Modern Go web server and reverse proxy with automatic HTTPS.  
 - [Dockhand](https://dockhand.pro/#features) — Modern Docker container management GUI with Compose stack support.
 - [Termix](https://termix.site/) — Self-hosted web-based server management platform with an SSH terminal.
 - [Beszel](https://beszel.dev/) — Lightweight, self-hosted server and Docker resource monitoring hub.
@@ -2821,6 +2992,13 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 ### Major News & Investigative Journalism
 - [Reuters](https://www.reuters.com/) — Global wire service known for fast, neutral breaking news and financial reporting.
 - [Associated Press (AP News)](https://apnews.com/) — Independent global news agency covering breaking world and US news.
+- [Ground News](https://ground.news/) — News aggregator comparing media bias, ownership, and blindspots across left, center, and right outlets.
+- [AllSides](https://www.allsides.com/) — Presents top daily stories side-by-side from multiple political perspectives with media bias ratings.
+- [Semafor](https://www.semafor.com/) — Global newsroom separating verified facts from reporters' analysis and contrasting viewpoints.
+- [Axios](https://www.axios.com/) — Concise, bullet-pointed reporting on politics, business, and tech.
+- [Bloomberg](https://www.bloomberg.com/) — Premier global financial markets, business, and macroeconomic newsroom.
+- [Bellingcat](https://www.bellingcat.com/) — Independent international open-source intelligence (OSINT) investigative journalism collective.
+- [Poynter](https://www.poynter.org/) — Nonprofit journalism institute tracking media ethics, fact-checking, and press trends. 
 - [The New York Times](https://www.nytimes.com/) — Major US newspaper covering global news, politics, and culture.
 - [The Wall Street Journal](https://www.wsj.com/) — Business, markets, and international economic journalism.
 - [Financial Times](https://www.ft.com/) — Global business, finance, and geopolitical reporting.
@@ -2835,6 +3013,20 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ### Aggregators, Tech & Long-Form Reading
 - [Hacker News](https://news.ycombinator.com/) — Y Combinator's social news aggregator for tech, startups, and computer science.
+- [Ars Technica](https://arstechnica.com/) — Deep-dive, technically rigorous journalism covering computing, space, science, and policy.
+- [The Verge](https://www.theverge.com/) — Consumer technology, gadgets, science, and digital culture reporting.
+- [404 Media](https://www.404media.co/) — Independent, journalist-owned tech publication breaking investigative stories on hacking and digital culture.
+- [LWN.net](https://lwn.net/) — Authoritative, in-depth weekly journalism covering the Linux kernel and free software ecosystem.
+- [Lobsters](https://lobste.rs/) — Invite-only, tag-filtered computing and software engineering link aggregator.
+- [Slashdot](https://slashdot.org/) — Historic technology and open-source discussion community.
+- [daily.dev](https://daily.dev/) — Developer news aggregator and engineering community feed surfacing curated tech articles and open-source launches.
+- [Quanta Magazine](https://www.quantamagazine.org/) — Pulitzer-winning nonprofit science magazine covering mathematics, physics, biology, and computer science.
+- [Aeon](https://aeon.co/) — Free digital magazine publishing deep essays on philosophy, psychology, and culture.
+- [Longreads](https://longreads.com/) — Curated archive of long-form investigative journalism and essays.
+- [Works in Progress](https://worksinprogress.co/) — Illustrated online magazine of deep historical and technical essays on human progress.
+- [The Atlantic](https://www.theatlantic.com/) — Long-form journalism covering culture, politics, technology, and society.
+- [The New Yorker](https://www.newyorker.com/) — Weekly magazine for investigative reporting, profiles, criticism, and fiction.
+- [Feedly](https://feedly.com/) — Clean, cross-platform RSS reader for following newsrooms, blogs, and journals without algorithms. 
 - [Wikipedia: Current Events](https://en.wikipedia.org/wiki/Portal:Current_events) — Daily crowdsourced summary of major world events.
 - [News Minimalist](https://www.newsminimalist.com/) — AI-ranked daily news filtered by significance to cut out noise.
 - [Slower News](https://www.slowernews.com/) — Weekly digest of major world stories without the 24/7 news cycle.
@@ -2865,6 +3057,26 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 - [TLDR](https://tldr.tech/) — Concise daily newsletter covering tech, startups, and programming.
 - [Morning Brew](https://www.morningbrew.com/) — Daily business, finance, and tech news digest.
+- [The Pragmatic Engineer](https://newsletter.pragmaticengineer.com/) — Software engineering industry and tech leadership newsletter by Gergely Orosz.
+- [ByteByteGo](https://blog.bytebytego.com/) — Visual system-design breakdowns and scalable architecture diagrams by Alex Xu.
+- [Console.dev](https://console.dev/) — Weekly curated roundup of the best new developer tools and beta releases.
+- [Bytes](https://bytes.dev/) — Fast, witty twice-weekly JavaScript and frontend ecosystem newsletter.
+- [Pointer](https://www.pointer.io/) — Curated twice-weekly reading list specifically for engineering managers and tech leads.
+- [Cooperpress](https://cooperpress.com/) — Publisher of staple developer weeklies including JavaScript Weekly, Postgres Weekly, and Golang Weekly.
+- [Stratechery](https://stratechery.com/) — Tech business strategy and aggregation-theory analysis by Ben Thompson.
+- [Money Stuff (Matt Levine)](https://www.bloomberg.com/account/newsletters/money-stuff) — Daily Wall Street, finance, and corporate-law commentary.
+- [The Generalist](https://www.generalist.com/) — Deep-dive profiles of venture capital firms, founders, and transformative companies.
+- [Not Boring](https://www.notboring.co/) — Long-form business strategy and frontier-tech essays by Packy McCormick.
+- [Lenny's Newsletter](https://www.lennysnewsletter.com/) — Actionable product management, growth, and career advice backed by founder benchmarks.
+- [Dense Discovery](https://www.densediscovery.com/) — Weekly curated dispatch of indie web design, apps, books, and culture.
+- [Kottke.org](https://kottke.org/) — Daily curated link blog spanning science, design, and culture.
+- [Recomendo](https://www.recomendo.com/) — Six brief, personal weekly recommendations of cool tools, books, and tips.
+- [Why Is This Interesting?](https://whyisthisinteresting.substack.com/) — Daily deep-dive essays explaining one unexpectedly fascinating topic from any field.
+- [1440 Daily Digest](https://join1440.com/) — Impartial, fact-focused 5-minute daily news briefing.
+- [Tangle](https://www.readtangle.com/) — Independent non-partisan US politics newsletter presenting arguments from left, right, and center.
+- [Finimize](https://www.finimize.com/) — Bite-sized daily financial markets and global investing briefing.
+- [Kill the Newsletter!](https://kill-the-newsletter.com/) — Free utility that converts any email newsletter into a private RSS feed.
+- [InboxReads](https://inboxreads.co/) — Searchable directory for discovering top independent newsletters by niche.  
 - [Quartz Daily Brief](https://qz.com/emails/daily-brief) — Morning briefing on the global economy and business.
 - [The Rundown AI](https://www.therundown.ai/) — Daily newsletter covering the latest AI news and tools.
 - [AlphaSignal](https://alphasignal.ai/) — Curated newsletter highlighting top AI research papers and repositories.
@@ -2881,11 +3093,41 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ### Directories & Discovery
 - [Awesome Self-Hosted](https://awesome-selfhosted.net/) — Comprehensive community directory of free, self-hostable software.
+- [selfh.st](https://selfh.st/apps/) — Premier directory, weekly newsletter, and annual user survey tracking the self-hosted software ecosystem.
+- [AlternativeTo](https://alternativeto.net/) — Crowdsourced software discovery platform for finding free and open-source alternatives to any paid app.  
 - [OpenSourceAlternative.to](https://www.opensourcealternative.to/) — Discover open-source alternatives to popular SaaS tools.
 - [Open Source Projects](https://opensourceprojects.dev/) — Platform for discovering and showcasing open-source projects.
 
 ### Self-Hosted & Open-Source Apps
 - [Coolify](https://coolify.io/) — Open-source, self-hostable Heroku/Netlify/Vercel alternative.
+- [Jellyfin](https://jellyfin.org/) — Fully free, open-source self-hosted media server replacing Plex with zero paywalls.
+- [Karakeep](https://karakeep.app/) — Self-hosted AI-tagged bookmark, note, and archive manager *(formerly Hoarder)*.
+- [Navidrome](https://www.navidrome.org/) — Lightweight Go-based self-hosted music streaming server compatible with Subsonic apps.
+- [Pocket ID](https://github.com/pocket-id/pocket-id) — Lightweight, passkey-only self-hosted OIDC authentication provider for homelabs.
+- [Forgejo](https://forgejo.org/) — Community-governed, lightweight self-hosted Git forge *(open-source fork of Gitea)*.
+- [Authentik](https://goauthentik.io/) — Open-source, self-hosted identity provider supporting SSO, OIDC, SAML, and LDAP for homelabs and teams.
+- [Komodo](https://komo.do/) — Fast, Rust-based open-source platform for building and deploying Docker containers across multiple servers.
+- [RomM](https://romm.app/) — Self-hosted retro video game ROM manager and browser-playable library.
+- [AdventureLog](https://adventurelog.app/) — Self-hosted travel tracker, itinerary planner, and world-map trip journal.
+- [LubeLogger](https://lubelogger.com/) — Self-hosted vehicle maintenance, fuel economy, and service history tracker.
+- [Suwayomi](https://github.com/Suwayomi/Suwayomi-Server) — Free, open-source self-hosted manga server compatible with Tachiyomi/Mihon extensions.
+- [Matrix / Element](https://matrix.org/) — Open, federated, end-to-end encrypted real-time chat and VoIP protocol.
+- [Rocket.Chat](https://www.rocket.chat/) — Open-source, self-hostable team communication platform replacing Slack.
+- [Mattermost](https://mattermost.com/) — Secure, open-source team messaging and DevOps workflow hub.
+- [Colanode](https://github.com/colanode/colanode) — Open-source, local-first, self-hostable Slack and Notion alternative with real-time sync.
+- [Plane](https://plane.so/) — Open-source, self-hostable Linear and Jira alternative for agile project management.
+- [Vikunja](https://vikunja.io/) — Open-source, self-hostable to-do list and Kanban task manager.
+- [OpenTodo](https://open-todo.app/) — Free, open-source, self-hosted task manager.
+- [BookStack](https://www.bookstackapp.com/) — Simple, self-hosted, book-structured wiki and documentation platform.
+- [Outline](https://www.getoutline.com/) — Fast, collaborative open-source team knowledge base and Notion alternative.
+- [Joplin](https://joplinapp.org/) — Open-source, end-to-end encrypted note-taking and to-do app with WebDAV and Nextcloud sync.
+- [Gitea](https://about.gitea.com/) — Painless, lightweight self-hosted Git service written in Go.
+- [Grafana](https://grafana.com/) — Industry-standard open-source observability, metrics, and dashboard visualization platform.
+- [Zabbix](https://www.zabbix.com/) — Enterprise-grade open-source infrastructure, network, and server monitoring suite.
+- [Homebox](https://github.com/sysadminsmedia/homebox) — Fast, lightweight self-hosted home inventory and organization system.
+- [Grocy](https://grocy.info/) — Self-hosted ERP for household groceries, chores, and pantry stock.
+- [Tandoor Recipes](https://tandoor.dev/) — Open-source self-hosted recipe manager, meal planner, and shopping list app.
+- [IT-Tools](https://it-tools.tech/) — Collection of 100+ handy, self-hostable browser utilities for developers and sysadmins.  
 - [Supabase](https://supabase.com/) — Open-source Postgres backend and Firebase alternative.
 - [Nextcloud](https://nextcloud.com/) — Self-hosted cloud storage, calendar, and collaboration suite.
 - [AppFlowy](https://appflowy.com/) — Open-source, privacy-first Notion alternative.
@@ -2903,8 +3145,27 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ## Pakistan
 
+- [Daraz](https://www.daraz.pk/) — Pakistan's largest online e-commerce marketplace owned by Alibaba Group.
+- [PakWheels](https://www.pakwheels.com/) — Pakistan's premier automotive marketplace, car inspection service, and enthusiast forum.
+- [OLX Pakistan](https://www.olx.com.pk/) — Major local classifieds platform for secondhand electronics, vehicles, furniture, and rentals.
+- [SadaPay](https://sadapay.pk/) — Modern Pakistani digital wallet and Mastercard debit card with low-fee international payments.
+- [NayaPay](https://www.nayapay.com/) — Popular Pakistani fintech wallet offering Visa virtual/physical cards and bill payments.
+- [JazzCash](https://www.jazzcash.com.pk/) — Pakistan's largest mobile wallet and branchless banking network.
+- [Easypaisa](https://easypaisa.com.pk/) — Widely used Pakistani mobile banking, money transfer, and utility payment app.
+- [foodpanda Pakistan](https://www.foodpanda.pk/) — Dominant food, grocery (pandamart), and local delivery platform across Pakistani cities.
+- [PriceOye](https://priceoye.pk/) — Verified Pakistani online marketplace for smartphones, laptops, and consumer electronics.
+- [Telemart](https://www.telemart.pk/) — Omnichannel Pakistani e-commerce retailer for electronics, gadgets, and appliances.
+- [Tamasha](https://tamashaweb.com/) — Pakistan's leading legal live TV, cricket, and local entertainment streaming app.
+- [Dawn](https://www.dawn.com/) — Pakistan's oldest and most respected English-language newspaper and digital newsroom.
+- [ProPakistani](https://propakistani.pk/) — Premier Pakistani tech, telecom, business, and automotive news portal.
+- [Bookme.pk](https://bookme.pk/) — All-in-one Pakistani e-ticketing platform for buses, flights, cinemas, and events.
+- [Marham](https://www.marham.pk/) — Leading Pakistani healthcare platform for booking verified doctors and lab tests online.   
+
 ### Apparel & Textile Brands
 - [Khaadi](https://us.khaadi.com/) — Iconic Pakistani fashion and home lifestyle brand known for handwoven fabrics.
+- [Maria.B.](https://www.mariab.pk/) — Iconic Pakistani designer fashion house known for bridal, couture, and seasonal lawn.
+- [Baroque](https://baroque.pk/) — Popular Pakistani luxury prêt, embroidered formals, and festive wear brand.
+- [Nishat Linen](https://nishatlinen.com/) — Major Pakistani textile and home-linens brand with international shipping.  
 - [Sapphire](https://sapphire-online.com/) — High-street Pakistani apparel, lawn, and ready-to-wear fashion.
 - [Gul Ahmed](https://www.gulahmedshop.com/) — Major Pakistani textile house for lawn, unstitched fabrics, and home linens.
 - [J. (Junaid Jamshed)](https://www.junaidjamshed.com/) — Popular Pakistani menswear, womenswear, and fragrance brand.
@@ -2930,6 +3191,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 ### Footwear & Leather Goods
 - [Jafferjees](https://jafferjees.com/pages/pk) — Heritage luxury leather wallets, bags, and accessories since 1880.
 - [Bata Pakistan](https://www.bata.com.pk/) — Everyday footwear for men, women, and kids.
+- [Ndure](https://www.ndure.com/) — Fast-growing Pakistani footwear brand for everyday casual, athletic, and formal shoes.  
 - [Stylo](https://stylo.pk/) — Women's footwear, handbags, and accessories.
 - [Unze London](https://unze.com.pk/) — Footwear and bags retailer in Pakistan and the UK.
 - [Almas](https://www.almas.pk/) — Shoes, handbags, and leather accessories.
@@ -2940,6 +3202,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ### Real Estate
 - [Bahria Town](https://bahriatown.com/) — Major privately developed gated residential communities across Pakistan.
+- [Zameen.com](https://www.zameen.com/) — Leading Pakistani real estate portal for buying, selling, and renting residential and commercial property.    
 
 [↑ Back to Top](#one-nomad)
 
@@ -2949,11 +3212,31 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 ### Podcast Creation & Discovery Tools
 - [Podcastle](https://podcastle.ai/) — AI-powered podcast recording, editing, and audio enhancement studio.
 - [Spotify for Creators](https://creators.spotify.com/) — Free podcast hosting, analytics, and distribution platform by Spotify.
+- [Pocket Casts](https://pocketcasts.com/) — Cross-platform, open-source podcast player prized for trim-silence, filters, and web/mobile sync.
+- [Overcast](https://overcast.fm/) — Independent iOS podcast player featuring Smart Speed and Voice Boost audio processing.
+- [Castro](https://castro.fm/) — Triage-based iOS podcast app built around an Inbox/Queue workflow for heavy listeners.
+- [Podcast Addict](https://podcastaddict.com/) — Deeply customizable Android podcast, radio, and audiobook player.
+- [Podbean](https://www.podbean.com/) — Full-featured podcast hosting, monetization, and live audio streaming platform.
+- [Buzzsprout](https://www.buzzsprout.com/) — Beginner-friendly podcast hosting, analytics, and directory distribution service.
+- [Transistor](https://transistor.fm/) — Multi-show podcast hosting and private internal podcasting for companies and creators.
+- [Captivate](https://www.captivate.fm/) — Growth-oriented podcast hosting platform with built-in attribution and listener analytics.
+- [Listen Notes](https://www.listennotes.com/) — Comprehensive podcast search engine indexing millions of shows and individual episodes.
+- [Podchaser](https://www.podchaser.com/) — Podcast database featuring guest credits, episode ratings, and curated listener lists.
+- [Podnews](https://podnews.net/) — Daily industry briefing covering podcasting tech, RSS standards, and creator news.
+- [Hindenburg PRO](https://hindenburg.com/) — Purpose-built audio editing software designed for narrative journalists and podcasters.
+- [Zencastr](https://zencastr.com/) — Browser-based remote studio recording separate local lossless audio and 4K video tracks.  
 - [Snipd](https://www.snipd.com/) — AI podcast player for saving highlights, transcripts, and notes.
 - [Hark](https://harkaudio.com/) — Curated short-form podcast clips and handpicked audio moments.
 
 ### Recommended Podcasts
 - [Acquired](https://www.acquired.fm/) — Deep-dive business histories and playbooks of the world's greatest companies *(also hosts sister show ACQ2)*.
+- [99% Invisible](https://99percentinvisible.org/) — Narrative podcast exploring hidden architecture, industrial design, and urbanism.
+- [Darknet Diaries](https://darknetdiaries.com/) — True stories from the dark side of cybersecurity, hackers, and penetration testing.
+- [Odd Lots](https://www.bloomberg.com/oddlots) — Bloomberg's deep-dive economics, supply-chain, and financial markets podcast.
+- [Invest Like the Best](https://www.joincolossus.com/episodes) — Long-form interviews with investors, operators, and business builders.
+- [Search Engine](https://www.searchengine.show/) — Investigative curiosity podcast answering modern internet and culture questions.
+- [Hard Fork](https://www.nytimes.com/column/hard-fork) — Weekly tech industry and Silicon Valley journalism podcast from The New York Times.
+- [Radiolab](https://radiolab.org/) — Sound-rich investigative storytelling spanning science, philosophy, and human curiosity.   
 - [Founders](https://founderspodcast.com/) — Lessons from biographies of history's greatest entrepreneurs by David Senra.
 - [How I Built This](https://www.npr.org/sections/how-i-built-this/) — Interviews with founders and innovators behind iconic brands.
 - [Y Combinator Podcast](https://www.ycombinator.com/podcast/) — Startup advice, founder interviews, and tech insights from YC.
@@ -2987,6 +3270,26 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 ## Piracy
 
 - [FMHY (Free Media Heck Yeah)](https://fmhy.net/) — Largest community-maintained wiki indexing free media, tools, and streaming resources.
+- [Wotaku](https://wotaku.wiki/) — Clean, community-maintained wiki indexing anime, manga, light novels, and Japanese media resources.
+- [The Index](https://theindex.moe/) — Curated, searchable directory of anime, manga, and visual novel sites and tools.
+- [EverythingMoe](https://everythingmoe.com/) — Ranked, community-voted directory of anime, manga, and comic streaming/reading platforms.
+- [TorrentFreak](https://torrentfreak.com/) — Independent journalism covering file-sharing, copyright law, piracy news, and VPN privacy.
+- [qBittorrent](https://www.qbittorrent.org/) — Free, open-source, ad-free cross-platform BitTorrent client.
+- [Transmission](https://transmissionbt.com/) — Fast, ultra-lightweight open-source BitTorrent client for macOS, Linux, and NAS servers.
+- [Deluge](https://deluge-torrent.org/) — Lightweight, plugin-extensible cross-platform BitTorrent client popular for seedboxes.
+- [Prowlarr](https://prowlarr.com/) — Open-source indexer manager integrating torrent trackers and Usenet indexers with *arr apps.
+- [Jackett](https://github.com/Jackett/Jackett) — API support translating queries across hundreds of torrent trackers for media managers.
+- [JDownloader 2](https://jdownloader.org/) — Free, open-source download manager automating direct downloads, captcha solving, and archive extraction.
+- [Real-Debrid](https://real-debrid.com/) — High-speed unrestricted downloader and cached torrent streaming service.
+- [AllDebrid](https://alldebrid.com/) — Multi-hoster link generator and cached torrent debrid service.
+- [Premiumize](https://www.premiumize.me/) — Cloud downloader combining torrent caching, Usenet access, and built-in VPN.
+- [Mobilism](https://forum.mobilism.org/) — Long-running community forum for Android apps, games, and eBook releases.
+- [CS.RIN.RU](https://cs.rin.ru/forum/) — Steam Underground community forum for PC game discussion and clean game files.
+- [DODI Repacks](https://dodi-repacks.site/) — Popular PC game repack site known for fast installation times.
+- [SteamRIP](https://steamrip.com/) — Direct-download archive for pre-installed PC games.
+- [AudioZ](https://audioz.download/) — Community hub for music production plugins, sample packs, and DAW resources.
+- [Soulseek](https://www.slsknet.org/) — Peer-to-peer file-sharing network for rare, lossless, and niche music collections.
+- [OpenDirectories Search](https://www.reddit.com/r/opendirectories/wiki/index/) — Community tools and dorks for indexing publicly exposed web file directories.   
 - [Awesome Piracy](https://github.com/Igglybuff/awesome-piracy) — Curated GitHub list of piracy guides, trackers, and tools.
 - [Champagne](https://champagne.pages.dev/) — Curated index of free media streaming and download sites.
 - [AhoyList](https://ahoylist.net/) — Link directory indexing streaming, anime, torrent, and piracy resources.
@@ -3003,6 +3306,15 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Signal](https://signal.org/) — Open-source, end-to-end encrypted private messaging and calling app.
 - [Proton](https://proton.me/) — Privacy-first Swiss suite for encrypted email, drive, calendar, and VPN.
 - [Proton Lumo](https://lumo.proton.me/) — Privacy-focused AI assistant by Proton.
+- [SimpleLogin](https://simplelogin.io/) — Open-source email aliasing service by Proton to shield your real inbox from spam and breaches.
+- [Tuta (Tutanota)](https://tuta.com/) — German end-to-end encrypted email, calendar, and contacts suite with post-quantum cryptography.
+- [Fastmail](https://www.fastmail.com/) — Fast, ad-free, privacy-respecting independent email provider with custom domains and masked emails.
+- [StartMail](https://www.startmail.com/) — Dutch private email service offering unlimited disposable aliases and PGP encryption.
+- [Addy.io (AnonAddy)](https://addy.io/) — Open-source anonymous email forwarding and aliasing service (self-hostable).
+- [SimpleX Chat](https://simplex.chat/) — Open-source private messenger with zero user identifiers—not even random numbers or phone numbers.
+- [Session](https://getsession.org/) — Decentralized, onion-routed encrypted messaging app requiring no phone number or email.
+- [Briar](https://briarproject.org/) — Peer-to-peer encrypted messenger that syncs via Tor, Wi-Fi, or Bluetooth without central servers.
+- [Notesnook](https://notesnook.com/) — Open-source, zero-knowledge end-to-end encrypted alternative to Evernote and Apple Notes.    
 - [Standard Notes](https://standardnotes.com/) — End-to-end encrypted, cross-platform private notes app.
 - [Keybase](https://keybase.io/) — Encrypted chat, file sharing, and cryptographic identity verification.
 
@@ -3010,6 +3322,9 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Ente](https://ente.io/) — Open-source, end-to-end encrypted cloud photo and 2FA authenticator storage.
 - [Filen](https://filen.io/about/) — Zero-knowledge, end-to-end encrypted cloud storage based in Germany.
 - [Cryptee](https://crypt.ee/) — Encrypted private storage for documents, notes, and photos.
+- [VeraCrypt](https://www.veracrypt.fr/) — Free, open-source disk encryption software for creating hidden encrypted volumes and drives.
+- [age](https://github.com/FiloSottile/age) — Simple, modern, secure open-source command-line file encryption tool replacing GPG.
+- [Yubico (YubiKey)](https://www.yubico.com/) — Hardware FIDO2/WebAuthn security keys for phishing-resistant two-factor authentication.   
 - [Seafile](https://www.seafile.com/en/home/) — Open-source file syncing and sharing platform with end-to-end encryption.
 - [Syncthing](https://syncthing.net/) — Open-source, continuous peer-to-peer file synchronization without cloud servers.
 - [Cryptomator](https://cryptomator.org/) — Free, open-source client-side encryption for any cloud storage provider.
@@ -3025,6 +3340,11 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ### VPNs & Mesh Networking
 - [WireGuard](https://www.wireguard.com/) — Fast, modern, lightweight open-source VPN protocol.
+- [Mullvad VPN](https://mullvad.net/) — Gold-standard privacy VPN requiring no email, accepting cash/crypto, and independently audited.
+- [IVPN](https://www.ivpn.net/) — Independently audited, privacy-first VPN accepting cash/Monero with anti-tracker DNS.
+- [NextDNS](https://nextdns.io/) — Cloud-based customizable DNS firewall blocking ads, trackers, and malware across all devices.
+- [Control D](https://controld.com/) — Customizable encrypted DNS resolver blocking ads, trackers, and geo-restrictions across devices.
+- [Quad9](https://www.quad9.net/) — Nonprofit Swiss public DNS resolver that blocks malicious domains and logs zero IP addresses.  
 - [Tailscale](https://tailscale.com/) — Zero-config mesh VPN built on WireGuard for connecting devices securely.
 - [OpenVPN](https://openvpn.net/) — Mature, widely supported open-source VPN protocol and server software.
 - [Twingate](https://www.twingate.com/) — Zero-trust network access platform and modern VPN alternative.
@@ -3032,6 +3352,11 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ### OSINT, Security & Tracking Inspection
 - [Blacklight](https://themarkup.org/series/blacklight) — Real-time website privacy inspector showing ad trackers and session recorders.
+- [Have I Been Pwned](https://haveibeenpwned.com/) — Essential breach-monitoring tool to check if your email or passwords appeared in data leaks.
+- [Incogni](https://incogni.com/) — Automated personal data removal service that continuously opts you out of data brokers.
+- [EasyOptOuts](https://easyoptouts.com/) — Affordable automated data-broker removal service that scrubs your personal info from people-search sites.
+- [SearXNG](https://github.com/searxng/searxng) — Privacy-first, self-hosted open-source metasearch engine aggregating 240+ search services with zero tracking.
+- [Brave Search](https://search.brave.com/) — Independent, privacy-preserving search engine built on its own index with zero user profiling.   
 - [DeFlock](https://deflock.me/) — Crowdsourced map of automated license plate reader (ALPR) surveillance cameras.
 - [Eyes on Flock](https://eyesonflock.com/) — Aggregator of Flock Safety transparency portal data.
 - [Sherlock](https://sherlockproject.xyz/) — Open-source OSINT tool to hunt usernames across hundreds of social networks.
@@ -3044,6 +3369,8 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 ### Privacy Directories, Hardware & News
 - [PrivacyTools](https://www.privacytools.io/) — Curated guides and privacy-respecting software recommendations.
 - [PRISM Break](https://prism-break.org/en/) — Directory of open-source alternatives to opt out of global data surveillance.
+- [Privacy Guides](https://www.privacyguides.org/) — Community-vetted, nonprofit gold-standard guide to privacy software and operational security.
+- [AV-Comparatives](https://www.av-comparatives.org/consumer/test-results/) — Independent, lab-verified antivirus and endpoint security testing rankings.  
 - [Awesome Privacy](https://github.com/pluja/awesome-privacy) — Curated GitHub list of privacy-respecting apps and services.
 - [Privacy-Respecting](https://github.com/nikitavoloboev/privacy-respecting) — Curated list of privacy-first software and services.
 - [Priductive](https://priductive.com/) — Directory for discovering privacy-focused apps.
@@ -3059,6 +3386,20 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 ### Notes, PKM & Workspaces
 - [Notion](https://www.notion.com/product) — All-in-one workspace for notes, wikis, databases, and project tracking.
 - [Flylighter](https://flylighter.com/) — Web clipper for capturing articles, highlights, and notes directly into Notion.
+- [Obsidian](https://obsidian.md/) — Local-first Markdown knowledge base and second brain with a massive community plugin ecosystem.
+- [Capacities](https://capacities.io/) — Object-based personal knowledge management studio built as a structured second brain.
+- [Anytype](https://anytype.io/) — Local-first, end-to-end encrypted, open-source Notion alternative.
+- [Logseq](https://logseq.com/) — Open-source, local-first outliner and knowledge graph for networked thought.
+- [Heptabase](https://heptabase.com/) — Spatial visual note-taking workspace using whiteboards and cards for complex research.
+- [Craft](https://www.craft.do/) — Native, design-forward document editor and workspace.
+- [Raindrop.io](https://raindrop.io/) — Cross-platform visual bookmark manager with full-text search and permanent web snapshots.
+- [Workflowy](https://workflowy.com/) — Infinitely nested, minimalist bullet-list outliner for fast brainstorming and project planning.
+- [Dynalist](https://dynalist.io/) — Multi-document nested outliner with Markdown support and date tagging.
+- [Bear](https://bear.app/) — Fast, beautifully designed Markdown notes app for Apple devices with tag-based organization.
+- [iA Writer](https://ia.net/writer) — Distraction-free plain-text Markdown writing app with Focus Mode and syntax highlighting.
+- [Ulysses](https://ulysses.app/) — Long-form writing and publishing studio for authors, bloggers, and journalists on Apple devices.
+- [Scrivener](https://www.literatureandlatte.com/scrivener/overview) — Dedicated corkboard and manuscript studio for novelists, researchers, and screenwriters.
+- [Typora](https://typora.io/) — Seamless live-preview Markdown editor that hides raw syntax as you type.   
 - [Tana](https://tana.inc/) — AI-native outliner and knowledge workspace powered by supertags.
 - [Kortex](https://www.kortex.co/) — Second-brain note-taking and writing workspace for creators.
 - [mymind](https://mymind.com/) — Private visual bookmarking and note-taking space with AI auto-tagging.
@@ -3076,6 +3417,20 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [ClickUp](https://clickup.com/) — All-in-one project management, docs, and team task platform.
 - [Motion](https://www.usemotion.com/) — AI calendar that automatically schedules tasks and projects around meetings.
 - [Lifestack](https://lifestack.ai/) — Calendar and task planner that syncs with wearables to schedule around energy levels.
+- [Morgen](https://www.morgen.so/) — Unified calendar and AI daily planner syncing Google, Outlook, and Apple calendars with tasks.
+- [TickTick](https://ticktick.com/) — Cross-platform to-do list combining tasks, Pomodoro timer, habit tracker, and calendar view.
+- [Things 3](https://culturedcode.com/things/) — Award-winning, minimalist personal task manager crafted exclusively for macOS and iOS.
+- [OmniFocus](https://www.omnigroup.com/omnifocus/) — Industrial-strength Getting Things Done (GTD) task manager for Apple power users.
+- [Toggl Track](https://toggl.com/track/) — Effortless one-click time tracking and billable-hours reporting for freelancers and teams.
+- [Clockify](https://clockify.me/) — Free team timesheet and project time-tracking app across web, desktop, and mobile.
+- [RescueTime](https://www.rescuetime.com/) — Automatic background time tracker showing exact hours spent across apps and websites.
+- [Cold Turkey](https://getcoldturkey.com/) — Unbreakable desktop website and app blocker for deep-focus work sessions.
+- [Freedom](https://freedom.to/) — Cross-device distraction blocker syncing focus sessions across Mac, Windows, iOS, and Android.
+- [Brick](https://getbrick.com/) — Physical NFC puck that locks distracting iPhone and Android apps until you physically tap it again.
+- [one sec](https://one-sec.app/) — Adds a brief breathing pause before opening distracting apps to break reflex scrolling.
+- [Taiga](https://www.taiga.io/) — Free, open-source Agile, Scrum, and Kanban project management tool.
+- [Redmine](https://www.redmine.org/) — Battle-tested, lightweight, plugin-extensible self-hosted issue and project tracker.
+- [Pomofocus](https://pomofocus.io/) — Clean, zero-login browser Pomodoro timer with integrated task tracking.  
 - [Lunatask](https://lunatask.app/) — Encrypted all-in-one ADHD-friendly to-do list, habit tracker, and notes app.
 - [ByDesign](https://www.bydesign.io/) — Visual daily planner combining calendar, tasks, and notes.
 - [Superhuman](https://superhuman.com/) — High-speed, keyboard-first email client with AI features.
@@ -3084,6 +3439,16 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Cap](https://cap.so/) — Open-source, lightweight screen recording and sharing alternative to Loom.
 - [Kite](https://kite.video/) — Screen recorder built for polished product demo videos.
 - [Airpoint](https://www.airpoint.app/) — Presentation and meeting remote control app.
+- [Shottr](https://shottr.cc/) — Ultra-fast native macOS screenshot app with scrolling capture, pixel rulers, OCR, and instant redaction.
+- [IINA](https://iina.io/) — Modern, open-source macOS media player built on mpv.
+- [AltTab](https://alt-tab-macos.netlify.app/) — Open-source Windows-style window switcher for macOS.
+- [Keka](https://www.keka.io/) — Clean, open-source file archiver and extractor for macOS.
+- [Loop](https://github.com/MrKai77/Loop) — Open-source radial macOS window manager.
+- [Tella](https://www.tella.com/) — Browser-based screen and camera recorder for polished demos and tutorials.
+- [Alfred](https://www.alfredapp.com/) — Classic, lightning-fast macOS keyboard launcher, clipboard history, and workflow automator.
+- [AutoHotkey](https://www.autohotkey.com/) — Free, open-source Windows scripting language for custom hotkeys, text expansion, and automation.
+- [Espanso](https://espanso.org/) — Open-source, cross-platform privacy-first text expander written in Rust.
+- [ShareX](https://getsharex.com/) — Free, open-source Windows power-user screenshot, screen recorder, and automated upload toolkit.  
 - [RealVNC](https://www.realvnc.com/en/) — Cross-platform remote desktop access software.
 - [Ioun](https://ioun.it/) — Productivity web workspace.
 
@@ -3100,6 +3465,17 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ### Careers, Resumes & Productivity Utilities
 - [Reactive Resume](https://rxresu.me/) — Free, open-source, privacy-first resume builder.
+- [Staple.horse](https://staple.horse/) — Frictionless pastebin whose share URLs are three memorable words you can type on another computer.
+- [DownDetector](https://downdetector.com/) — Real-time crowdsourced outage map for websites, ISPs, games, and banking apps.
+- [Down For Everyone Or Just Me](https://downforeveryoneorjustme.com/) — Instant one-click check to see if a website is down globally or only for you.
+- [10 Minute Mail](https://10minutemail.com/) — Instant disposable temporary email address to bypass spammy signups.
+- [Fake Name Generator](https://www.fakenamegenerator.com/) — Generates realistic placeholder identities, addresses, and test data for QA and forms.
+- [Mailinator](https://www.mailinator.com/) — Public, no-signup disposable inbox for testing emails and one-time verifications.
+- [Time.is](https://time.is/) — Atomic-clock-synced exact time for any location on Earth with clock-drift diagnostics.
+- [WolframAlpha](https://www.wolframalpha.com/) — Computational knowledge engine answering math, physics, unit, and data queries deterministically.
+- [Omni Calculator](https://www.omnicalculator.com/) — 3,700+ specialized calculators covering finance, physics, cooking, construction, and health.
+- [Convertio](https://convertio.co/) — Fast, clean browser-based converter for 300+ file formats.
+- [PrintFriendly](https://www.printfriendly.com/) — Strips ads and clutter from any web page to create clean printouts or PDFs.  
 - [FlowCV](https://app.flowcv.com/) — Clean, modern online resume and cover letter builder.
 - [Remote OK](https://remoteok.com/) — Major job board for remote tech, design, and marketing roles.
 - [Workona](https://workona.com/) — Browser workspace and tab manager for organizing projects.
@@ -3109,11 +3485,22 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 ### Public Records, Manuals & Consumer Help
 - [ManualsLib](https://www.manualslib.com/) — Massive free searchable library of product and appliance user manuals.
 - [GetHuman](https://gethuman.com/) — Shortcuts and direct numbers to reach a live customer service representative faster.
+- [Wayback Machine](https://web.archive.org/) — Internet Archive's historical snapshot viewer for browsing deleted or older versions of web pages.
+- [JustDeleteMe](https://justdeleteme.xyz/) — Directory of direct links and difficulty ratings for deleting your accounts on major web services.
+- [Terms of Service; Didn't Read (ToS;DR)](https://tosdr.org/) — Community-graded plain-English summaries of website privacy policies and terms of service.  
 - [Arrests.org](https://arrests.org/) — Public US arrest records and mugshot search.
 - [Mugshots.zone](https://mugshots.zone/) — Public mugshot and booking record search.
 
 ### Niche & Miscellaneous
 - [Crystal Age](https://www.crystalage.com/online_store/stone_type/) — Visual encyclopedia and store for crystals, minerals, gemstones, and fossils.
+- [Wall of 2026](https://wallof2026.com/) — Minimalist digital time capsule letting you leave one line about your year before it seals on Dec 31.
+- [Where's The Jump](https://www.wheresthejump.com/) — Database logging exact timestamps of jump scares in horror movies.
+- [Radiooooo](https://radiooooo.com/) — Interactive musical time machine letting you play music from any country and decade since 1900.
+- [A Soft Murmur](https://asoftmurmur.com/) — Customizable ambient background noise mixer (rain, thunder, fire, coffee shop) for focus.
+- [MyNoise](https://mynoise.net/) — Calibrated, high-fidelity background soundscape and tinnitus-masking noise generator.
+- [Random.org](https://www.random.org/) — True random number, coin-flip, and list-shuffling service powered by atmospheric noise.
+- [Wheel of Names](https://wheelofnames.com/) — Simple, customizable spinning wheel picker for raffles, classrooms, and group decisions.
+- [ZoomQuilt](https://zoomquilt.org/) — Classic, mesmerizing infinitely zooming collaborative illustrated artwork.  
 - [ASCII Art Archive](https://www.asciiart.eu/) — Large searchable collection of classic and modern ASCII art.
 - [POV Camera](https://pov.camera/) — Disposable-style collaborative event camera app.
 - [Protector (iOS App)](https://apps.apple.com/us/app/protector-book-armed-agents/id6739101704) — On-demand private security and armed executive protection booking app.
@@ -3128,6 +3515,26 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 - [Readwise Reader](https://readwise.io/read) — All-in-one read-it-later app for articles, newsletters, PDFs, EPUBs, and RSS feeds with highlighting.
 - [Matter](https://hq.getmatter.com/) — Modern reading app for saving articles, newsletters, and threads with audio playback.
+- [GoodLinks](https://goodlinks.app/) — Fast, one-time-purchase native Apple read-it-later app with iCloud sync and offline reading.
+- [Flyleaf](https://flyleafapp.com/) — Clean, minimalist Apple-native read-it-later app with magazine-style columns and page turning.
+- [Quiche Reader](https://quiche.industries/reader/) — Thoughtfully designed iOS/iPadOS read-it-later app with customizable typography.
+- [Wallabag](https://wallabag.org/) — Open-source, self-hostable read-it-later app with clean article extraction and mobile/e-reader sync.
+- [Linkwarden](https://linkwarden.app/) — Open-source, self-hostable collaborative bookmark manager that archives permanent offline copies of pages.
+- [Tuckii](https://tuckii.app/) — Local-first, no-account read-it-later and bookmark saver storing links and screenshots directly on your device.
+- [Plinky](https://plinky.app/) — Fast, clean link-saving app for iPhone, iPad, and Mac with folders and tags.
+- [Pinboard](https://pinboard.in/) — Fast, no-nonsense archival bookmarking service for power users.
+- [Shiori](https://github.com/go-shiori/shiori) — Simple, lightweight open-source Go bookmark manager inspired by Pocket.
+- [Readeck](https://readeck.org/) — Modern, fast, self-hosted open-source read-it-later server built as a Pocket replacement.
+- [ArchiveBox](https://archivebox.io/) — Powerful self-hosted internet archiving tool saving full HTML, PDF, and media snapshots of bookmarks.
+- [Inoreader](https://www.inoreader.com/) — Power-user RSS reader with built-in Save Web Page read-it-later functionality and rules.
+- [NetNewsWire](https://netnewswire.com/) — Free, open-source, ultra-fast native RSS reader for Mac, iPhone, and iPad.
+- [Miniflux](https://miniflux.app/) — Minimalist, blazing-fast self-hosted RSS reader with built-in full-article fetching.
+- [Unread](https://www.goldenhillsoftware.com/unread/) — Typography-obsessed RSS and read-it-later client for iOS and macOS.
+- [Diigo](https://www.diigo.com/) — Web highlighter, sticky-note annotator, and research bookmarking library.
+- [Hypothesis](https://web.hypothes.is/) — Open-source web annotation tool for highlighting and discussing any URL or PDF.
+- [Send to Kindle](https://www.amazon.com/sendtokindle) — Official Amazon web/extension utility for pushing long-form web articles straight to your Kindle.
+- [FiveFilters (Push to Kindle)](https://www.fivefilters.org/push-to-kindle/) — One-click tool that formats web articles and sends them to Kindle or Kobo e-readers.
+- [Karakeep Importer](https://karakeep.app/) — Open-source self-hosted importers for migrating legacy Pocket/Omnivore HTML exports into local archives.  
 - [Instapaper](https://www.instapaper.com/) — Clean, distraction-free bookmarking and offline reading app.
 
 [↑ Back to Top](#one-nomad)
@@ -3150,6 +3557,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ### Land & Rural Property
 - [LandWatch](https://www.landwatch.com/) — Online marketplace for rural land, ranches, farms, and hunting properties.
+- [Unfenced](https://unfenced.land/) — Interactive GIS map indexing 695,000+ US land listings that directly border national forests, parks, and public land.  
 - [Land And Farm](https://www.landandfarm.com/) — Marketplace for rural land, farms, and country estates.
 
 ### News & Industry Coverage
@@ -3164,6 +3572,26 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Paprika](https://www.paprikaapp.com/) — Cross-platform recipe manager, meal planner, and grocery list app.
 - [Mealie](https://github.com/mealie-recipes/mealie) — Self-hosted, open-source recipe manager and meal planner.
 - [Noods](https://noods.io/) — Modern digital recipe collection and organization app.
+- [NYT Cooking](https://cooking.nytimes.com/) — Curated library of 20,000+ rigorously tested recipes and community notes.
+- [RecipeTin Eats](https://www.recipetineats.com/) — Australian recipe site famous for foolproof, flavor-packed everyday dinners.
+- [Budget Bytes](https://www.budgetbytes.com/) — Cost-per-serving recipes designed for delicious, affordable everyday home cooking.
+- [Smitten Kitchen](https://smittenkitchen.com/) — New York home-cooking blog celebrated for reliable comfort food and baking.
+- [Minimalist Baker](https://minimalistbaker.com/) — Simple recipes requiring 10 ingredients or less, 1 bowl, or 30 minutes.
+- [Woks of Life](https://thewoksoflife.com/) — Definitive English-language resource for authentic Chinese and Asian home cooking.
+- [Just One Cookbook](https://www.justonecookbook.com/) — Authoritative step-by-step guide to authentic Japanese home cooking and pantry ingredients.
+- [Maangchi](https://www.maangchi.com/) — Video and written encyclopedia of authentic Korean home cooking.
+- [Swasthi's Recipes](https://www.indianhealthyrecipes.com/) — Reliable, clear step-by-step recipes for authentic North and South Indian dishes.
+- [Sally's Baking Addiction](https://sallysbakingaddiction.com/) — Trusted, thoroughly tested resource for cakes, cookies, and breads.
+- [Brian Lagerstrom](https://www.brianlagerstrom.com/) — Pro-chef techniques simplified into fast, high-impact weeknight meals and breads.
+- [Kenji López-Alt (The Food Lab)](https://www.kenjilopezalt.com/) — Science-driven culinary deep dives and first-person POV cooking guides.
+- [Bon Appétit](https://www.bonappetit.com/recipes) — Modern, test-kitchen-verified recipes and restaurant-inspired cooking guides.
+- [BBC Good Food](https://www.bbcgoodfood.com/) — Massive, free, triple-tested British and international recipe archive.
+- [Allrecipes](https://www.allrecipes.com/) — World's largest community-rated home-cooking recipe database.
+- [Mela](https://mela.recipes/) — Clean, minimalist Apple-native recipe manager with built-in RSS food-blog reader.
+- [Pestle](https://pestlechef.app/) — Modern recipe organizer with hands-free cooking mode and meal planning.
+- [Crouton](https://crouton.app/) — Simple, design-forward recipe manager and weekly meal planner for Apple devices.
+- [JustTheRecipe](https://www.justtherecipe.com/) — Strips life stories and ads from any food blog URL to show only ingredients and steps.
+- [Cooklang](https://cooklang.org/) — Open-source plain-text Markdown-style markup language for storing recipes as local files.  
 - [ClipRecipe](https://cliprecipe.com/) — Strips clutter to pull clean recipes from any website.
 - [Vidcook](https://vidcook.net/) — Extracts written recipes and steps from cooking videos.
 - [Recipescal](https://recipescal.com/) — Random recipe generator for quick meal inspiration.
@@ -3177,6 +3605,14 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 ### Major Carriers
 - [USPS](https://www.usps.com/) — United States Postal Service for domestic and international mail and parcels.
 - [USPS Click-N-Ship](https://cns.usps.com/) — Official USPS online portal for printing shipping labels and scheduling pickups.
+- [USPS Informed Delivery](https://www.usps.com/manage/informed-delivery.htm) — Free official USPS service emailing daily grayscale scans of incoming letter mail and packages.
+- [UPS My Choice](https://www.ups.com/us/en/track/ups-my-choice.page) — Free UPS portal for delivery alerts, rerouting packages, and setting vacation holds.
+- [FedEx Delivery Manager](https://www.fedex.com/en-us/delivery-manager.html) — Free FedEx tool for holding packages at retail locations and customizing delivery instructions.
+- [17TRACK](https://www.17track.net/) — Universal global package tracker supporting 2,500+ international postal and courier carriers.
+- [ParcelsApp](https://parcelsapp.com/) — Fast universal international parcel tracker that automatically detects last-mile handoffs.
+- [AfterShip](https://www.aftership.com/) — Post-purchase shipment tracking, branded tracking pages, and delivery alerts.
+- [Route](https://route.com/) — Consumer package tracking app with visual map updates and shipping protection.
+- [Shop App](https://shop.app/) — Shopify's universal order-tracking app syncing receipts and live carrier maps.  
 - [UPS](https://www.ups.com/us/en/home) — Global package delivery, ground shipping, and freight logistics.
 - [FedEx](https://www.fedex.com/en-us/home.html) — Express, ground, and international parcel and freight carrier.
 - [DHL](https://www.dhl.com/us-en/home.html) — Global leader in international express shipping and logistics.
@@ -3185,6 +3621,18 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ### Discount Postage, Freight & Fulfillment
 - [Pirate Ship](https://www.pirateship.com/) — Free web software for buying deeply discounted USPS and UPS commercial shipping labels.
+- [Shippo](https://goshippo.com/) — Multi-carrier shipping API and web portal offering discounted USPS, UPS, and DHL labels.
+- [EasyPost](https://www.easypost.com/) — Developer-friendly shipping API for rating, label generation, address verification, and tracking.
+- [Stamps.com](https://www.stamps.com/) — High-volume desktop and web postage platform for USPS and UPS business shippers.
+- [ShipBob](https://www.shipbob.com/) — Global third-party logistics (3PL) and e-commerce fulfillment network for DTC brands.
+- [Flexport](https://www.flexport.com/) — Modern global freight forwarding, customs brokerage, and ocean/air supply-chain platform.
+- [MyUS](https://www.myus.com/) — International parcel consolidation and US-address forwarding service for overseas shoppers.
+- [Stackry](https://www.stackry.com/) — Sales-tax-free New Hampshire US package forwarding service for international buyers.
+- [Shipito](https://www.shipito.com/) — Global mail and package forwarding warehouses across the US and Europe.
+- [uShip](https://www.uship.com/) — Online freight marketplace for shipping cars, furniture, boats, and oversized items via independent carriers.
+- [LugLess](https://www.lugless.com/) — Discounted door-to-door luggage shipping service for skipping airport baggage claim.
+- [BikeFlights](https://www.bikeflights.com/) — Specialized discounted bicycle shipping service with custom bike-box kits.
+- [Uline](https://www.uline.com/) — Massive North American wholesale supplier of shipping boxes, poly mailers, tape, and warehouse gear.  
 - [ShipStation](https://www.shipstation.com/) — Multi-carrier e-commerce shipping, order management, and label automation platform.
 - [Veeqo](https://www.veeqo.com/) — Free Amazon-owned multi-channel shipping and inventory management software.
 - [Freightos](https://www.freightos.com/) — Online marketplace for comparing and booking international air, ocean, and trucking freight.
@@ -3199,6 +3647,14 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ### Product Research, Reviews & BIFL
 - [Looria](https://www.looria.com/) — Aggregates Reddit and expert reviews to surface the internet's highest-rated products.
+- [Wirecutter](https://www.nytimes.com/wirecutter/) — Independent, hands-on product testing and buyer's guides from The New York Times.
+- [RTINGS.com](https://www.rtings.com/) — Objective, lab-measured reviews and side-by-side comparison tools for TVs, monitors, headphones, and vacuums.
+- [Consumer Reports](https://www.consumerreports.org/) — Nonprofit, ad-free lab testing and reliability ratings for appliances, cars, and electronics.
+- [Gear Patrol](https://www.gearpatrol.com/) — Editorial product journalism covering watches, outdoor gear, coffee hardware, and everyday carry.
+- [Carryology](https://www.carryology.com/) — Definitive community and review hub for backpacks, travel luggage, slings, and everyday carry.
+- [Uncrate](https://uncrate.com/) — Daily buyer's guide curating design-forward gear, tools, and lifestyle goods.
+- [Trustpilot](https://www.trustpilot.com/) — Global consumer review platform for vetting unfamiliar online stores and DTC brands.
+- [BuyMeOnce](https://buymeonce.com/) — Curated marketplace exclusively featuring durable, repairable, Buy-It-For-Life products.  
 - [Cheap&Cheerful](https://cheerful.cheap/) — Tech reviews, gadget comparisons, and value-focused hardware picks.    
 - [Vetted](https://vetted.ai/) — AI shopping research assistant that summarizes product reviews and tracks prices.
 - [Honest Brand Reviews](https://www.honestbrandreviews.com/) — In-depth reviews of direct-to-consumer (DTC) brands and products.
@@ -3207,6 +3663,18 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ### Marketplaces & Specialty Brands
 - [ShopGoodwill](https://shopgoodwill.com/home) — Official online thrift auction site for Goodwill stores across the US.
+- [Bespoke Post](https://www.bespokepost.com/) — Curated small-batch gear, kitchenware, and outdoor goods from independent makers.
+- [YETI](https://www.yeti.com/) — Heavy-duty rotomolded coolers, vacuum-insulated drinkware, and rugged travel bags.
+- [Peak Design](https://www.peakdesign.com/) — Modular camera bags, travel backpacks, mobile mounts, and tripods backed by a lifetime warranty.
+- [Bellroy](https://bellroy.com/) — Slim leather wallets, tech organizers, and recycled-fabric everyday carry bags.
+- [Aer](https://aersf.com/) — Minimalist San Francisco travel packs, gym-work bags, and slings built with ballistic nylon.
+- [Patagonia Worn Wear](https://wornwear.patagonia.com/) — Official Patagonia marketplace for buying and trading repaired, secondhand technical gear.
+- [REI Re/Supply](https://www.rei.com/used) — Official REI storefront for deeply discounted used and returned outdoor gear.
+- [eBay](https://www.ebay.com/) — Global marketplace for secondhand goods, vintage collectibles, OEM parts, and refurbished tech.
+- [Poshmark](https://poshmark.com/) — Social peer-to-peer secondhand marketplace for clothing, shoes, and home goods.
+- [Mercari](https://www.mercari.com/) — Fast mobile-first resale marketplace for electronics, collectibles, and apparel.
+- [The RealReal](https://www.therealreal.com/) — Authenticated luxury consignment marketplace for designer fashion, watches, and fine jewelry.
+- [Vestiaire Collective](https://www.vestiairecollective.com/) — Global authenticated secondhand marketplace for pre-owned luxury fashion.  
 - [Jomashop](https://www.jomashop.com/) — Discounted luxury watches, sunglasses, fragrances, and handbags.
 - [Faire](https://www.faire.com/) — Online B2B wholesale marketplace for independent retailers.
 - [Onewheel](https://onewheel.com/) — Self-balancing electric single-wheel boardsports.
@@ -3224,6 +3692,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ### Platforms
 - [Home Assistant](https://www.home-assistant.io/) — Open-source, local-first home automation platform supporting thousands of integrations.
+- [NuOrb](https://github.com/Anarki-LNX/nuorb) — Self-hosted local AI voice assistant for your home network with no cloud account or subscription.    
 
 ### Products
 - [Kasa Smart](https://www.kasasmart.com/us) — Affordable smart plugs, light switches, bulbs, and security cameras by TP-Link.
@@ -3243,6 +3712,29 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 
 ## Social
+
+- [Bluesky](https://bsky.app/) — Open-protocol (ATProto) decentralized social network and microblogging platform.
+- [Substack](https://substack.com/) — Independent newsletter, essay, and podcast publishing network.
+- [Mastodon](https://joinmastodon.org/) — Decentralized, open-source, ad-free microblogging network running on the ActivityPub protocol.
+- [Lemmy](https://join-lemmy.org/) — Open-source, federated link aggregator and discussion forum built as a decentralized Reddit alternative.
+- [PieFed](https://piefed.social/) — Fast-growing, ActivityPub-compatible federated link aggregator and community forum.
+- [Threads](https://www.threads.net/) — Meta's text-first real-time conversation and microblogging network.
+- [Reddit](https://www.reddit.com/) — World's largest collection of topic-specific communities, niche advice forums, and megathreads.
+- [Old Reddit](https://old.reddit.com/) — Classic, fast, compact desktop interface for browsing Reddit without modern clutter.
+- [Tumblr](https://www.tumblr.com/) — Long-running visual blogging, fandom, and creative microblogging platform.
+- [Pinterest](https://www.pinterest.com/) — Visual discovery engine for home decor, recipes, fashion, and DIY project boards.
+- [LinkedIn](https://www.linkedin.com/) — Global professional networking, job search, and B2B industry publishing platform.
+- [WhatsApp](https://www.whatsapp.com/) — End-to-end encrypted global messaging, voice, and community groups app.
+- [Telegram](https://telegram.org/) — Fast cloud-based messaging platform known for broadcast channels, bots, and file sharing.
+- [Revolt (Stoat)](https://revolt.chat/) — Open-source, privacy-respecting community chat platform modeled after Discord.
+- [SpaceHey](https://spacehey.com/) — Retro social network recreating the classic 2005 MySpace custom-HTML profile experience.
+- [Neocities](https://neocities.org/) — Free static web hosting and indie-web community reviving personal homepages.
+- [Nekoweb](https://nekoweb.org/) — Modern, fast, ad-free indie web host for handmade personal websites.
+- [Bear Blog](https://bearblog.dev/) — Minimalist, zero-tracker, ultra-fast blogging platform for pure writing.
+- [Micro.blog](https://micro.blog/) — Indie, ad-free microblogging and RSS-friendly social network where you own your domain.
+- [Pixelfed](https://pixelfed.org/) — Decentralized, ad-free, open-source photo-sharing network replacing Instagram.
+- [PeerTube](https://joinpeertube.org/) — Decentralized, federated open-source video hosting network built on ActivityPub.
+- [Twitch](https://www.twitch.tv/) — Dominant live-streaming platform for gaming, music, creative arts, and IRL communities.     
 
 ### Subreddits & Wikis
 - [r/FREEMEDIAHECKYEAH Wiki](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/index/) — Community-maintained index of free media, streaming, software, and tools.
@@ -3338,6 +3830,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ### PC Building, Software & Self-Hosting
 - [Proxmox VE](https://www.proxmox.com/en/) — Open-source enterprise virtualization platform for VMs and LXC containers.
+- [Best of Show HN](https://bestofshowhn.com/) — Searchable archive of the highest-upvoted Show HN launches and indie tools by year, month, and topic.  
 - [NetBird](https://netbird.io/) — Open-source WireGuard-based zero-trust mesh VPN.
 - [Zed](https://zed.dev/) — High-performance, multiplayer code editor written in Rust.
 - [GNU Emacs](https://www.gnu.org/software/emacs/) — Extensible, customizable open-source text editor and computing environment.
@@ -3375,6 +3868,8 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ### Tech Shopping & Accessories
 - [Micro Center](https://www.microcenter.com/) — Premier US retail store for PC parts, bundles, 3D printers, and electronics.
+- [Pelican](https://www.pelican.com/) — Crushproof, waterproof hard cases for cameras, electronics, and travel gear.
+- [Opal Camera](https://opalcamera.com/) — DSLR-quality desktop webcams built for creators and remote teams.  
 - [B&H Photo Video](https://www.bhphotovideo.com/) — Trusted retailer for cameras, audio gear, computers, and pro electronics.
 - [Newegg](https://www.newegg.com/) — Online retailer for PC components, laptops, and gaming hardware.
 - [Swappa](https://swappa.com/) — Safe peer-to-peer marketplace for buying and selling used phones, laptops, and tech.
@@ -3402,6 +3897,8 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ### Power, Hand & Garden Tools
 - [Milwaukee Tool](https://www.milwaukeetool.com/) — Heavy-duty cordless power tools (M18/M12), hand tools, and Packout storage.
+- [Festool](https://www.festoolusa.com/) — German precision woodworking power tools and dust-extraction systems.
+- [Makita](https://www.makitatools.com/) — Durable Japanese cordless power tools and outdoor equipment.  
 - [Dremel Rotary Tools](https://www.dremel.com/us/en/product-categories/rotary) — Official catalog of Dremel rotary tools, attachments, and accessories.    
 - [DeWalt](https://www.dewalt.com/) — Industrial power tools, batteries, and jobsite accessories.
 - [Hilti](https://www.hilti.com/) — Commercial-grade construction power tools, fasteners, and anchoring systems.
@@ -3456,6 +3953,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ### Award & Points Search
 - [PointsYeah](https://www.pointsyeah.com/) — Fast, real-time multi-date award flight search across 200+ airlines.
+- [Seats.aero](https://seats.aero/) — Real-time award flight search engine and seat alert tool for points and miles.  
 - [point.me](https://www.point.me/) — Step-by-step award flight search engine for points and miles redemptions.
 - [Roame](https://roame.travel/) — Live award flight search and alert tool for credit card points.
 - [AwardTool](https://www.awardtool.com/) — Multi-airline award seat availability search engine.
@@ -3467,6 +3965,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ### Flights
 - [Google Flights](https://www.google.com/travel/flights) — Fast flight search engine with price tracking and flexible date grids.
+- [AeroLOPA](https://www.aerolopa.com/) — Accurate, to-scale airline cabin seat maps.   
 - [ITA Matrix](https://matrix.itasoftware.com/search) — Power-user airfare search engine for complex routing and fare codes.
 - [Skyscanner](https://www.skyscanner.com/) — Global flight, hotel, and car rental meta-search engine.
 - [Kayak](https://www.kayak.com/) — Travel search engine comparing flights, stays, and car rentals.
@@ -3553,6 +4052,8 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ### Blogs, Planning Tools & Gear
 - [Frequent Miler](https://frequentmiler.com/) — Deep-dive credit card rewards, points, and miles strategies.
+- [Wanderlog](https://wanderlog.com/) — Collaborative travel itinerary, map, and road-trip planning app.
+- [Polarsteps](https://www.polarsteps.com/) — Automatic GPS travel tracker and visual trip journal app.  
 - [One Mile at a Time](https://onemileatatime.com/) — Airline reviews, luxury hotels, and loyalty program news.
 - [The Points Guy](https://thepointsguy.com/) — Mainstream travel rewards, credit cards, and aviation news.
 - [Upgraded Points](https://upgradedpoints.com/) — Practical guides for earning and redeeming travel rewards.
@@ -3578,6 +4079,27 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ## United Arab Emirates
 
+- [Careem](https://www.careem.com/) — Dubai's everything app for Hala Taxis, food delivery, groceries, and home services.
+- [Talabat](https://www.talabat.com/uae) — Leading UAE food, pharmacy, and 20-minute Talabat Mart grocery delivery platform.
+- [Deliveroo UAE](https://deliveroo.ae/) — Popular Dubai and Abu Dhabi restaurant and specialty grocery delivery app.
+- [InstaShop](https://instashop.com/) — Fast UAE on-demand delivery from Carrefour, Spinneys, Waitrose, pharmacies, and bakeries.
+- [Noon](https://www.noon.com/uae-en/) — Middle East's homegrown e-commerce giant offering Noon Minutes ultra-fast delivery across the UAE.
+- [Amazon.ae](https://www.amazon.ae/) — Amazon's official UAE storefront with same-day Prime delivery in Dubai and Abu Dhabi.
+- [Ounass](https://www.ounass.ae/) — Premier Middle Eastern luxury fashion platform offering 2-hour delivery across Dubai.
+- [Dubizzle](https://dubai.dubizzle.com/) — UAE's dominant classifieds marketplace for used cars, apartments, furniture, and jobs.
+- [Property Finder](https://www.propertyfinder.ae/) — Leading UAE real estate portal for verified residential sales and rentals.
+- [Bayut](https://www.bayut.com/) — Major UAE property marketplace featuring TruCheck verified listings and Dubai transaction data.
+- [CAFU](https://www.cafu.com/) — On-demand UAE app that delivers petrol, car washes, and battery changes straight to your parked car.
+- [The Entertainer](https://www.theentertainerme.com/) — UAE 2-for-1 dining, beach club, and attraction savings membership.
+- [RTA Dubai (S'hail)](https://www.rta.ae/) — Official Roads & Transport Authority portal for Dubai Metro, nol card top-ups, and parking.
+- [DubaiNow](https://dubainow.dubai.ae/) — Official unified Dubai government app for paying DEWA bills, Salik tolls, and residency services.
+- [UAE PASS](https://selfcare.uaepass.ae/) — Official national digital identity and document-signing app required across UAE government portals.
+- [Visit Dubai](https://www.visitdubai.com/) — Official Dubai tourism guide, attraction directory, and Dubai Calendar of live events.
+- [Time Out Dubai](https://www.timeoutdubai.com/) — Local guide to Dubai's best restaurants, beach clubs, brunches, and openings.
+- [Washmen](https://www.washmen.com/) — Popular Dubai and Abu Dhabi on-demand laundry, dry cleaning, and shoe-care pickup service.
+- [Viya](https://www.viya.ae/) — Dubai lifestyle rewards app offering cashback across golf courses, luxury dining, and beach clubs.
+- [Emirates](https://www.emirates.com/) — Dubai's flagship international airline and Skywards loyalty program.    
+
 ### Real Estate Developers
 - [Emaar](https://www.emaar.com/) — Flagship Dubai master developer behind the Burj Khalifa, Dubai Mall, and Downtown Dubai.
 - [Meraas](https://meraas.com/en) — Dubai lifestyle and destination developer behind City Walk, Bluewaters, and La Mer.
@@ -3595,6 +4117,18 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ### Federal Agencies & Public Portals
 - [Library of Congress (LOC)](https://www.loc.gov/) — Largest library in the world, with massive digitized historical collections.
+- [USA.gov](https://www.usa.gov/) — Official web portal of the US federal government connecting citizens to agencies, benefits, and services.
+- [Congress.gov](https://www.congress.gov/) — Official legislative database tracking US federal bills, roll-call votes, and committee hearings.
+- [USAspending.gov](https://www.usaspending.gov/) — Official open-data portal tracking every dollar of federal contracts, grants, and agency spending.
+- [Data.gov](https://data.gov/) — Home of the US government's open data catalog with 300,000+ public datasets.
+- [U.S. Census Bureau](https://www.census.gov/) — Official US demographic, housing, economic, and population data explorer.
+- [Bureau of Labor Statistics (BLS)](https://www.bls.gov/) — Official US inflation (CPI), employment, wage, and occupation outlook statistics.
+- [Federal Register](https://www.federalregister.gov/) — Daily official journal of US federal agency rules, proposed regulations, and executive orders.
+- [CFPB](https://www.consumerfinance.gov/) — Consumer Financial Protection Bureau portal for filing bank/credit complaints and viewing public complaint data.
+- [USAJOBS](https://www.usajobs.gov/) — Official US federal government job board and civil-service application portal.
+- [Benefits.gov](https://www.benefits.gov/) — Official federal benefits finder screening eligibility across 1,000+ assistance programs.
+- [National Park Service (NPS)](https://www.nps.gov/) — Official trail alerts, park passes, and visitor guides for all US National Parks and monuments.
+- [National Do Not Call Registry](https://www.donotcall.gov/) — Official FTC portal to register phone numbers against telemarketing calls and report robocalls.  
 - [NOAA](https://www.noaa.gov/) — National Oceanic and Atmospheric Administration; official US weather, climate, and ocean data.
 - [USPTO](https://www.uspto.gov/) — United States Patent and Trademark Office; search patents and registered trademarks.
 - [SAM.gov](https://sam.gov/) — Official US government portal for federal contracting, grants, and wage determinations.
@@ -3605,10 +4139,18 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ### Legal & Political Tracking
 - [Trellis Law](https://trellis.law/cases/party) — State trial court records, dockets, and judicial analytics search.
+- [GovTrack.us](https://www.govtrack.us/) — Independent platform tracking US Congress legislation, voting records, and bill prognosis.
+- [OpenSecrets](https://www.opensecrets.org/) — Nonprofit research group tracking campaign finance, lobbying, and dark money in US politics.
+- [CourtListener](https://www.courtlistener.com/) — Free, open-source legal research engine indexing millions of US federal and state court opinions.
+- [SCOTUSblog](https://www.scotusblog.com/) — Authoritative independent coverage, docket tracking, and analysis of the US Supreme Court.
+- [MuckRock](https://www.muckrock.com/) — Collaborative platform for filing, tracking, and publishing Freedom of Information Act (FOIA) requests.
+- [Ballotpedia](https://ballotpedia.org/) — Nonpartisan digital encyclopedia of American elections, local ballots, and elected officials.  
 - [POTUS Tracker](https://potustracker.us/) — Tracks the US President's public schedule, travel, and appearances.
 
 ### Military Surplus & Tactical Apparel
 - [Ranger Joe's](https://rangerjoes.com/) — Military gear, uniforms, boots, and tactical supplies.
+- [Varusteleka](https://www.varusteleka.com/) — Finnish military surplus and rugged outdoor gear retailer shipping worldwide.
+- [Americana Pipedream](https://www.americanapipedream.com/) — Modern retailer of authentic global military surplus apparel and field gear.   
 - [Army Surplus World](https://www.armysurplusworld.com/) — Genuine military surplus apparel, packs, and outdoor gear.
 - [Army Surplus Warehouse](https://armysurpluswarehouse.com/) — Surplus military clothing, camping gear, and tactical equipment.
 
@@ -3650,12 +4192,31 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ### Video Editing & Conversion
 - [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve) — Professional video editing, color grading, VFX, and audio post-production suite (generous free version).
+- [Shotcut](https://shotcut.org/) — Free, open-source cross-platform video editor supporting native multi-format timelines and 4K/8K exports with no watermark.
+- [Kdenlive](https://kdenlive.org/) — Deep, multi-track open-source non-linear video editor by KDE for Linux, Windows, and macOS.
+- [OpenShot](https://www.openshot.org/) — Beginner-friendly, free open-source video editor with a simple drag-and-drop timeline.
+- [FFmpeg](https://ffmpeg.org/) — Universal open-source command-line framework powering almost all modern video/audio transcoding.
+- [LosslessCut](https://mifi.no/losslesscut/) — Ultra-fast open-source GUI tool for trimming and cutting video/audio files instantly without re-encoding.
+- [Shutter Encoder](https://www.shutterencoder.com/) — Free, pro-grade GUI video/audio converter built on FFmpeg for editors and colorists.
+- [MKVToolNix](https://mkvtoolnix.download/) — Essential open-source toolkit for inspecting, muxing, and editing Matroska (.mkv) video containers.
+- [Avidemux](https://avidemux.sourceforge.net/) — Simple, free desktop video cutter, filterer, and encoder for quick tasks.
+- [Vimeo](https://vimeo.com/) — Ad-free, high-bitrate video hosting and review platform favored by filmmakers and motion designers.   
 - [VEGAS Pro](https://www.vegascreativesoftware.com/us/vegas-pro/) — Non-linear video and audio editing software for Windows.
 - [HandBrake](https://handbrake.fr/) — Free, open-source video transcoder and compressor for nearly any format.
 
 ### 3D, Animation & Game Engines
 - [Blender](https://www.blender.org/) — Free, open-source 3D modeling, animation, VFX, and rendering suite.
 - [Autodesk Maya](https://www.autodesk.com/products/maya/overview) — Industry-standard 3D animation, modeling, and simulation software.
+- [Godot Engine](https://godotengine.org/) — Fast-rising, completely free MIT-licensed 2D and 3D game and real-time animation engine.
+- [SideFX Houdini](https://www.sidefx.com/) — Industry-standard procedural 3D VFX, fluid simulation, and animation software.
+- [Cinema 4D](https://www.maxon.net/en/cinema-4d) — Premier 3D modeling, motion graphics, and broadcast animation suite by Maxon.
+- [Cavalry](https://cavalry.scenegroup.co/) — Modern procedural 2D motion design software built as a fast alternative to After Effects.
+- [Natron](https://natrongithub.github.io/) — Free, open-source node-based VFX compositing software (Nuke alternative).
+- [OpenToonz](https://opentoonz.github.io/e/) — Free, open-source 2D traditional animation software used by Studio Ghibli.
+- [Synfig Studio](https://www.synfig.org/) — Open-source 2D vector and bitmap tweening animation software.
+- [Moho Animation](https://moho.lostmarble.com/) — Professional 2D rigging and vector animation software used for feature films and TV.
+- [Aseprite](https://www.aseprite.org/) — Animated sprite editor and pixel-art creation studio.
+- [Spine](https://esotericsoftware.com/) — Industry-standard 2D skeletal animation tool for video games and interactive apps.    
 - [Unreal Engine](https://www.unrealengine.com/en-US) — Real-time 3D creation tool for games, film virtual production, and visualization.
 - [Unity](https://unity.com/) — Cross-platform real-time 2D/3D game and interactive content engine.
 
@@ -3666,6 +4227,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ### Stock Video & Audio Assets
 - [Mixkit](https://mixkit.co/) — Free royalty-free stock video clips, music tracks, sound effects, and editing templates.
+- [Coverr](https://coverr.co/) — Free, royalty-free HD and 4K real-camera stock video clips for web backgrounds and edits.    
 
 [↑ Back to Top](#one-nomad)
 
@@ -3757,6 +4319,14 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ### Global Dashboards, Maps & OSINT
 - [WorldWideView](https://worldwideview.dev/) — Open-source real-time geospatial intelligence platform on a CesiumJS 3D globe.
+- [IMF DataMapper](https://www.imf.org/external/datamapper/) — Interactive global choropleth maps for inflation, sovereign debt, and real GDP growth forecasts.
+- [USGS Earthquake Hazards Map](https://earthquake.usgs.gov/earthquakes/map/) — Official real-time global seismic activity and earthquake magnitude map.
+- [NASA Worldview](https://worldview.earthdata.nasa.gov/) — Interactive browser for daily full-resolution NASA satellite imagery of Earth.
+- [Global Forest Watch](https://www.globalforestwatch.org/) — Near-real-time satellite monitoring map of global deforestation, fires, and tree cover change.
+- [Climate TRACE](https://climatetrace.org/) — Independent satellite-tracked global inventory of greenhouse gas emissions down to individual facilities.
+- [Liveuamap](https://liveuamap.com/) — Crowdsourced real-time geopolitical conflict, news, and incident map covering global flashpoints.
+- [Global Firepower](https://www.globalfirepower.com/) — Annual comparative database of national military assets, logistics, and defense budgets worldwide.
+- [Terrasomnia](https://terrasomnia.earth/) — Interactive 3D globe mapping 120,000+ real dream reports from ancient diaries to the present.   
 - [World Monitor](https://world-monitor.com/) — Real-time global intelligence dashboard with live conflict, weather, and OSINT feeds.
 - [Atlas](https://atlas.co/) — Browser-based collaborative GIS and interactive data mapping platform.
 - [David Rumsey Map Collection](https://www.davidrumsey.com/) — Over 150,000 digitized rare historical maps from the 16th to 21st centuries.
@@ -3765,6 +4335,19 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 ### Data Visualization & Demographics
 - [Visual Capitalist](https://www.visualcapitalist.com/) — Data-driven infographics and visual essays on markets, tech, and global trends.
 - [Voronoi](https://www.voronoiapp.com/) — Data storytelling platform by Visual Capitalist featuring verified charts from global creators.
+- [Our World in Data](https://ourworldindata.org/) — Research-backed, interactive open-data charts covering global health, energy, poverty, and demographics.
+- [World Bank Open Data](https://data.worldbank.org/) — Free global development indicators covering GDP, literacy, trade, and infrastructure by country.
+- [Gapminder](https://www.gapminder.org/tools/) — Interactive animated bubble charts debunking global misconceptions with long-term world statistics.
+- [UN Data](https://data.un.org/) — Unified United Nations statistical portal aggregating global databases from WHO, UNESCO, and FAO.
+- [OECD Data Explorer](https://data-explorer.oecd.org/) — Granular cross-country economic, education, and labor statistics across developed economies.
+- [CIA World Factbook](https://www.cia.gov/the-world-factbook/) — Public reference compiling geography, demographics, government, and economy profiles for every nation.
+- [Worldometers](https://www.worldometers.info/) — Real-time live global counters for world population, energy consumption, and economic output.
+- [Observatory of Economic Complexity (OEC)](https://oec.world/) — Interactive treemaps visualizing every country's exact global import and export trade flows.
+- [PopulationPyramid.net](https://www.populationpyramid.net/) — Interactive age-distribution pyramids for every country from 1950 to 2100.
+- [Pew Research Center](https://www.pewresearch.org/) — Nonpartisan global polling, demographic trends, and social-science data reports.
+- [Eurostat](https://ec.europa.eu/eurostat) — Official statistical office of the European Union providing free harmonized European datasets.
+- [The Pudding](https://pudding.cool/) — Visual data journalism essays exploring culture, music, and demographics.
+- [Kaggle Datasets](https://www.kaggle.com/datasets) — Searchable public repository of 300,000+ clean CSV/JSON datasets on virtually any topic.  
 - [Luminocity3D](https://www.luminocity3d.org/) — Interactive 3D population density and demographic maps of the world.
 - [MoveMap](https://www.movemap.io/explore/us) — Interactive tool for exploring and comparing where to live in the US by climate, cost, and demographics.
 - [My Life Elsewhere](https://www.mylifeelsewhere.com/) — Compare cost of living, country size, and quality-of-life statistics globally.
