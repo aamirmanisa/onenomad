@@ -3972,12 +3972,13 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ## Social
 
+### Platforms & Networks
 - [Bluesky](https://bsky.app/) — Open-protocol (ATProto) decentralized social network and microblogging platform.
 - [Substack](https://substack.com/) — Independent newsletter, essay, and podcast publishing network.
 - [Mastodon](https://joinmastodon.org/) — Decentralized, open-source, ad-free microblogging network running on the ActivityPub protocol.
 - [Lemmy](https://join-lemmy.org/) — Open-source, federated link aggregator and discussion forum built as a decentralized Reddit alternative.
 - [PieFed](https://piefed.social/) — Fast-growing, ActivityPub-compatible federated link aggregator and community forum.
-- [Threads](https://www.threads.net/) — Meta's text-first real-time conversation and microblogging network.
+- [Threads](https://www.threads.com/) — Meta's text-first real-time conversation and microblogging network.
 - [Reddit](https://www.reddit.com/) — World's largest collection of topic-specific communities, niche advice forums, and megathreads.
 - [Old Reddit](https://old.reddit.com/) — Classic, fast, compact desktop interface for browsing Reddit without modern clutter.
 - [Tumblr](https://www.tumblr.com/) — Long-running visual blogging, fandom, and creative microblogging platform.
@@ -3985,7 +3986,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [LinkedIn](https://www.linkedin.com/) — Global professional networking, job search, and B2B industry publishing platform.
 - [WhatsApp](https://www.whatsapp.com/) — End-to-end encrypted global messaging, voice, and community groups app.
 - [Telegram](https://telegram.org/) — Fast cloud-based messaging platform known for broadcast channels, bots, and file sharing.
-- [Revolt (Stoat)](https://revolt.chat/) — Open-source, privacy-respecting community chat platform modeled after Discord.
+- [Stoat](https://stoat.chat/) — Open-source, privacy-respecting community chat platform modeled after Discord *(formerly Revolt)*.
 - [SpaceHey](https://spacehey.com/) — Retro social network recreating the classic 2005 MySpace custom-HTML profile experience.
 - [Neocities](https://neocities.org/) — Free static web hosting and indie-web community reviving personal homepages.
 - [Nekoweb](https://nekoweb.org/) — Modern, fast, ad-free indie web host for handmade personal websites.
@@ -3993,7 +3994,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Micro.blog](https://micro.blog/) — Indie, ad-free microblogging and RSS-friendly social network where you own your domain.
 - [Pixelfed](https://pixelfed.org/) — Decentralized, ad-free, open-source photo-sharing network replacing Instagram.
 - [PeerTube](https://joinpeertube.org/) — Decentralized, federated open-source video hosting network built on ActivityPub.
-- [Twitch](https://www.twitch.tv/) — Dominant live-streaming platform for gaming, music, creative arts, and IRL communities.     
+- [Twitch](https://www.twitch.tv/) — Dominant live-streaming platform for gaming, music, creative arts, and IRL communities.
 
 ### Subreddits & Wikis
 - [r/FREEMEDIAHECKYEAH Wiki](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/index/) — Community-maintained index of free media, streaming, software, and tools.
@@ -4010,6 +4011,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 [↑ Back to Top](#one-nomad)
 
 
+
 ## South Korea
 
 ### Daily Super-Apps, Maps & Fintech
@@ -4021,12 +4023,10 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ### E-Commerce, Fashion & Resale
 - [Coupang](https://www.coupang.com/) — South Korea's #1 e-commerce giant known for overnight Rocket Delivery and Coupang Eats.
-- [Olive Young Global](https://global.oliveyoung.com/) — South Korea's dominant health and beauty retailer shipping K-beauty bestsellers worldwide.
 - [Musinsa](https://global.musinsa.com/) — Premier Korean fashion and streetwear e-commerce platform showcasing local Seoul designer labels.
 - [Karrot (Daangn)](https://www.daangn.com/) — Hyperlocal neighborhood marketplace (23M+ users) for verified secondhand buying, selling, and community boards.
 - [KREAM](https://kream.co.kr/) — Naver-backed authenticated resale marketplace for limited-edition sneakers, streetwear, and luxury goods.
 - [Gmarket Global](https://global.gmarket.co.kr/) — English-friendly major South Korean online marketplace with international shipping.
-- [Gentle Monster](https://www.gentlemonster.com/) — Avant-garde Seoul eyewear house famous for sculptural sunglasses and gallery-like retail spaces.
 
 ### Food, Dining & Travel
 - [Baedal Minjok (Baemin)](https://www.baemin.com/) — South Korea's largest food and quick-commerce delivery app.
@@ -4040,7 +4040,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [WEBTOON](https://www.webtoons.com/) — Naver's global digital comics platform that pioneered vertical-scroll manhwa and adapted hit K-dramas.
 - [The Korea Herald](https://www.koreaherald.com/) — South Korea's largest English-language daily newspaper covering business, tech, K-culture, and policy.
 
-### Top 20 Korean Beauty (K-Beauty) Brands
+### Korean Beauty (K-Beauty) Brands
 - [Torriden](https://torriden.us/) — Clean K-beauty leader and #1 2026 Olive Young Award winner for its DIVE-IN Low Molecular Hyaluronic Acid Serum and masks.
 - [Round Lab](https://roundlab.com/) — Gentle mineral-rich skincare beloved for its 1025 Dokdo Toner and Birch Juice Moisturizing Sunscreen.
 - [Biodance](https://biodance.com/) — Collagen-first breakout brand behind the viral Bio-Collagen Real Deep Mask (300M+ hydrogel masks sold globally).
@@ -4049,9 +4049,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Anua](https://anua.com/) — Viral minimalist skincare brand known for Heartleaf 77% Soothing Toner and PDRN Hyaluronic Acid serums.
 - [numbuzin](https://us.numbuzin.com/) — Concern-based numbered skincare line famous for No. 3 Super Glowing Essence Toner and No. 5 Vitamin-Niacinamide pads.
 - [SKIN1004](https://www.skin1004.com/) — Single-origin Madagascar Centella skincare celebrated for its weightless Hyalu-Cica Water-Fit Sun Serum.
-- [Beauty of Joseon](https://beautyofjoseon.com/) — Modern hanbang herbal skincare behind the global cult-favorite Relief Sun: Rice + Probiotics SPF 50+.
-- [COSRX](https://www.cosrx.com/) — Foundational K-beauty staple renowned for Advanced Snail 96 Mucin Power Essence and Master Patch acne care.
-- [Medicube](https://medicube.us/) — Clinical-grade K-beauty skincare paired with viral at-home AGE-R Booster Pro beauty devices.
 - [Laneige](https://us.laneige.com/) — Global hydration powerhouse famous for Lip Sleeping Mask, Cream Skin Toner, and Water Bank Blue Hyaluronic Cream.
 - [Sulwhasoo](https://us.sulwhasoo.com/) — Prestige Korean luxury skincare rooted in 58+ years of ginseng and hanbang research (First Care Activating Serum).
 - [Innisfree](https://us.innisfree.com/) — Jeju Island botanical skincare known for Green Tea Seed Hyaluronic serums and volcanic clay masks.
@@ -4064,6 +4061,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 [↑ Back to Top](#one-nomad)
 
+
 ## Sports
 
 ### Sports News & Journalism
@@ -4073,7 +4071,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 ### Live Sports Streaming (Unofficial)
 - [Streamed](https://streamed.pk/) — Live sports streaming aggregator.
 - [SportSurge](https://v2.sportsurge.net/home5/) — Live sports stream directory for NFL, NBA, UFC, F1, and more.
-- [StreamEast](https://v2.streameast.ga/) — Live sports streaming site for major US and international leagues.
 - [MutStreams](https://mutstreams.live/) — Free live sports streaming for NFL, NBA, NHL, MLB, and UFC.
 - [PPV.to](https://ppv.to/) — Free pay-per-view and live sports event streams.
 - [DLHD](https://dlhd.link/) — 24/7 live sports and TV channel streams.
@@ -4086,11 +4083,12 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Sport71](https://beta.sport71.pro/) — Live sports streaming site.
 - [NTVStream](https://ntvstream.cx/) — Live sports and TV channel streams.
 - [SportyHunter](https://sportyhunter.com/) — Live sports stream index.
-- [CricHD](http://crichd.tv/) — Live cricket and international sports streams.
-- [LiveTV](http://livetv.sx/) — Live sports streams, highlights, and schedules.
+- [CricHD](https://crichd.mobile/) — Live cricket and international sports streams.
+- [LiveTV](https://livetv.sx/) — Live sports streams, highlights, and schedules.
 - [FirstRowSports](https://xn--firstrowsport-8xe.eu/) — Live sports streaming directory.
 
 [↑ Back to Top](#one-nomad)
+
 
 
 
@@ -4106,42 +4104,38 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [OurCrowd](https://www.ourcrowd.com/) — Global venture investing platform for accredited investors.
 - [FundersClub](https://fundersclub.com/) — Online venture capital fund investing in early-stage tech startups.
 - [Crowdcube](https://www.crowdcube.com/) — Leading European equity crowdfunding platform.
-- [SeedInvest](https://www.seedinvest.com/) — Startup equity crowdfunding platform *(acquired by StartEngine)*.
 
 ### Reward & Donation Crowdfunding
 - [Kickstarter](https://www.kickstarter.com/) — All-or-nothing reward crowdfunding platform for creative and hardware projects.
 - [Indiegogo](https://www.indiegogo.com/) — Crowdfunding marketplace for tech gadgets, design, and creative campaigns.
 - [GoFundMe](https://www.gofundme.com/) — Personal, medical, and charitable fundraising platform.
-- [Patreon](https://www.patreon.com/) — Recurring membership and patronage platform for creators.
 - [FundRazr](https://fundrazr.com/) — Crowdfunding platform for nonprofits, personal causes, and social impact.
-- [Fundly](https://fundly.com/) — Online fundraising platform for individuals, teams, and charities.
 
 ### Startup Research & Ideas
-- [IdeaBrowser](https://www.ideabrowser.com/) — Startup idea discovery platform with trending niches, market data, and validation scores.
 - [Loot Drop](https://loot-drop.vercel.app/) — Directory and post-mortems of failed startup ideas.
 
 [↑ Back to Top](#one-nomad)
 
 
 
-## Tech                   
 
-- [jSpreadsheet Online Editor](https://jspreadsheet.com/online-editor) — Interactive browser spreadsheet editor built on the jSpreadsheet library.             
+
+## Tech
 
 ### Hardware, Companies & Frontier Tech
 - [ASML](https://www.asml.com/en) — World's sole supplier of EUV lithography machines for advanced semiconductor manufacturing.
 - [X (The Moonshot Factory)](https://x.company/) — Alphabet's R&D lab developing moonshot technologies.
 - [Framework](https://frame.work/) — Modular, upgradeable, and fully repairable laptops and desktop hardware.
 - [Nuro](https://www.nuro.ai/) — Autonomous driving and self-driving delivery vehicle technology company.
-- [IYO](https://www.iyo.audio/) — Audio computer and AI wearable hardware company.
-- [MEAN WELL](https://www.meanwell.com/index.aspx) — Global manufacturer of 10,000+ standard switching power supply models.
-- [PiKVM](https://pikvm.org/products/) — Open-source Raspberry Pi-based KVM-over-IP for remote BIOS-level server control.
+- [iyO](https://www.iyo.ai/) — Voice-first pocketable AI audio computer hardware company.
+- [MEAN WELL](https://www.meanwell.com/) — Global manufacturer of 10,000+ standard switching power supply models.
+- [PiKVM](https://pikvm.org/) — Open-source Raspberry Pi-based KVM-over-IP for remote BIOS-level server control.
 - [Carbon Computers (CyberDeck)](https://carboncomputers.us/collections/cyberdeck) — Custom portable cyberdeck computers and rugged enclosures.
-- [Artefacto](https://www.artefacto.com/default) — Augmented reality (AR) and 3D visualization platform.
 
 ### PC Building, Software & Self-Hosting
-- [Proxmox VE](https://www.proxmox.com/en/) — Open-source enterprise virtualization platform for VMs and LXC containers.
-- [Best of Show HN](https://bestofshowhn.com/) — Searchable archive of the highest-upvoted Show HN launches and indie tools by year, month, and topic.  
+- [Proxmox VE](https://www.proxmox.com/) — Open-source enterprise virtualization platform for VMs and LXC containers.
+- [jSpreadsheet Online Editor](https://jspreadsheet.com/online-editor) — Interactive browser spreadsheet editor built on the jSpreadsheet library.
+- [Best of Show HN](https://bestofshowhn.com/) — Searchable archive of the highest-upvoted Show HN launches and indie tools by year, month, and topic.
 - [NetBird](https://netbird.io/) — Open-source WireGuard-based zero-trust mesh VPN.
 - [Zed](https://zed.dev/) — High-performance, multiplayer code editor written in Rust.
 - [GNU Emacs](https://www.gnu.org/software/emacs/) — Extensible, customizable open-source text editor and computing environment.
@@ -4149,7 +4143,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [aria2](https://github.com/aria2/aria2/) — Lightweight, multi-protocol, multi-source command-line download utility.
 - [Shlink](https://shlink.io/) — Self-hosted open-source URL shortener with analytics.
 - [Jekyll](https://jekyllrb.com/docs/) — Simple, blog-aware static site generator written in Ruby.
-- [tinygrad](https://tinygrad.org/) — Lightweight, minimalist deep learning framework by George Hotz.
 - [Chatterbox AI](https://github.com/resemble-ai/chatterbox) — Open-source text-to-speech model by Resemble AI.
 - [Awesome Codex Skills](https://github.com/ComposioHQ/awesome-codex-skills) — Curated list of skills and workflows for OpenAI Codex.
 - [Rockbox](https://www.rockbox.org/) — Open-source replacement firmware for digital audio players.
@@ -4157,7 +4150,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [CheckVibe](https://checkvibe.dev/) — Automated security and quality scanner for web apps.
 - [BuildCores](https://www.buildcores.com/) — Browser-based 3D PC part picker with compatibility checks and price comparisons.
 - [PassMark CPU Benchmarks](https://www.cpubenchmark.net/) — Comprehensive CPU performance benchmarks and comparison charts.
-- [Barcode Generator](https://www.barcodesinc.com/generator/index.php) — Free online barcode image generator.
+- [Barcode Generator](https://www.barcodesinc.com/generator/) — Free online barcode image generator.
 - [MagicDVR](https://www.magicdvr.com/downloads/) — DVR surveillance software downloads.
 - [Ito Markets](https://github.com/Ito-Markets) — Open-source GitHub organization and projects.
 
@@ -4180,7 +4173,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 ### Tech Shopping & Accessories
 - [Micro Center](https://www.microcenter.com/) — Premier US retail store for PC parts, bundles, 3D printers, and electronics.
 - [Pelican](https://www.pelican.com/) — Crushproof, waterproof hard cases for cameras, electronics, and travel gear.
-- [Opal Camera](https://opalcamera.com/) — DSLR-quality desktop webcams built for creators and remote teams.  
+- [Opal Camera](https://opalcamera.com/) — DSLR-quality desktop webcams built for creators and remote teams.
 - [B&H Photo Video](https://www.bhphotovideo.com/) — Trusted retailer for cameras, audio gear, computers, and pro electronics.
 - [Newegg](https://www.newegg.com/) — Online retailer for PC components, laptops, and gaming hardware.
 - [Swappa](https://swappa.com/) — Safe peer-to-peer marketplace for buying and selling used phones, laptops, and tech.
@@ -4194,7 +4187,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 ### Projection Mapping & Lighting
 - [MadMapper](https://madmapper.com/) — Professional video projection mapping and DMX/LED lighting software.
 - [VPT 8](https://hcgilje.wordpress.com/vpt/) — Free multi-purpose realtime video projection mapping tool.
-- [LazyLighting](https://www.lazylighting.com/) — Lighting design and control resources.
+- [Lazy Lighting](https://lazylighting.com/) — Mobile projection mapping app for iPhone, iPad, and Android with audio-reactive visuals.
 
 [↑ Back to Top](#one-nomad)
 
@@ -4209,8 +4202,8 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 ### Power, Hand & Garden Tools
 - [Milwaukee Tool](https://www.milwaukeetool.com/) — Heavy-duty cordless power tools (M18/M12), hand tools, and Packout storage.
 - [Festool](https://www.festoolusa.com/) — German precision woodworking power tools and dust-extraction systems.
-- [Makita](https://www.makitatools.com/) — Durable Japanese cordless power tools and outdoor equipment.  
-- [Dremel Rotary Tools](https://www.dremel.com/us/en/product-categories/rotary) — Official catalog of Dremel rotary tools, attachments, and accessories.    
+- [Makita](https://www.makitatools.com/) — Durable Japanese cordless power tools and outdoor equipment.
+- [Dremel Rotary Tools](https://www.dremel.com/us/en/product-categories/rotary) — Official catalog of Dremel rotary tools, attachments, and accessories.
 - [DeWalt](https://www.dewalt.com/) — Industrial power tools, batteries, and jobsite accessories.
 - [Hilti](https://www.hilti.com/) — Commercial-grade construction power tools, fasteners, and anchoring systems.
 - [Ryobi](https://www.ryobitools.com/) — Budget-friendly DIY cordless power tools and lawn equipment (ONE+ system).
@@ -4227,7 +4220,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Knife Aid](https://knifeaid.com/) — Mail-in professional knife sharpening service.
 
 [↑ Back to Top](#one-nomad)
-
 
 
 
@@ -4259,7 +4251,129 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 [↑ Back to Top](#one-nomad)
 
-## Türkiye
+
+## Travel
+
+### Award & Points Search
+- [PointsYeah](https://www.pointsyeah.com/) — Fast, real-time multi-date award flight search across 200+ airlines.
+- [Seats.aero](https://seats.aero/) — Real-time award flight search engine and seat alert tool for points and miles.
+- [point.me](https://www.point.me/) — Step-by-step award flight search engine for points and miles redemptions.
+- [Roame](https://roame.travel/) — Live award flight search and alert tool for credit card points.
+- [AwardTool](https://www.awardtool.com/) — Multi-airline award seat availability search engine.
+- [PointHound](https://www.pointhound.com/) — Beginner-friendly points and miles flight search engine.
+- [Points Path](https://pointspath.com/) — Browser extension showing points prices directly inside Google Flights.
+- [Rooms.aero](https://rooms.aero/) — Search engine for finding hotel award night availability with points.
+- [AwardMapper](https://awardmapper.com/) — Map-based directory of hotel loyalty properties and point tiers.
+- [Monkey Miles](https://monkeymiles.boardingarea.com/) — Points, miles, and award travel blog.
+
+### Flights
+- [Google Flights](https://www.google.com/travel/flights) — Fast flight search engine with price tracking and flexible date grids.
+- [AeroLOPA](https://www.aerolopa.com/) — Accurate, to-scale airline cabin seat maps.
+- [ITA Matrix](https://matrix.itasoftware.com/search) — Power-user airfare search engine for complex routing and fare codes.
+- [Skyscanner](https://www.skyscanner.com/) — Global flight, hotel, and car rental meta-search engine.
+- [Kayak](https://www.kayak.com/) — Travel search engine comparing flights, stays, and car rentals.
+- [Going](https://www.going.com/) — Cheap flight deal alerts and mistake fares *(formerly Scott's Cheap Flights)*.
+- [Skiplagged](https://skiplagged.com/) — Flight search engine highlighting hidden-city ticketing deals.
+- [Cheapflights](https://www.cheapflights.com/) — Flight deal comparison and fare search site.
+- [FlightHub](https://www.flighthub.com/) — Online travel agency for comparing and booking airfare.
+- [Autopilot Travel](https://www.withautopilot.com/) — Automated travel price-drop monitoring and rebooking service.
+- [FlightConnections](https://www.flightconnections.com/) — Interactive global map of all direct airline routes worldwide.
+- [ExpertFlyer](https://www.expertflyer.com/) — Pro tool for seat maps, fare classes, and upgrade/award alerts.
+
+### Hotels, Resorts & Vacation Rentals
+- [Booking.com](https://www.booking.com/) — Global hotel, apartment, and accommodation booking platform.
+- [Expedia](https://www.expedia.com/) — Full-service online travel agency for hotels, flights, and bundles.
+- [Hotels.com](https://www.hotels.com/) — Hotel booking platform with loyalty rewards.
+- [Airbnb](https://www.airbnb.com/) — Short-term vacation rentals, unique stays, and local experiences.
+- [Vrbo](https://www.vrbo.com/) — Whole-home vacation rentals for families and groups.
+- [HiChee](https://hichee.com/) — Compares identical vacation rentals across Airbnb, Vrbo, and Booking.com.
+- [HotelSlash](https://www.hotelslash.com/) — Finds lower hotel rates and tracks price drops after booking.
+- [Costco Travel](https://www.costcotravel.com/) — Member-exclusive vacation packages, resorts, cruises, and rental cars.
+- [Tripadvisor](https://www.tripadvisor.com/) — Traveler reviews, hotel ratings, and restaurant recommendations.
+- [Postcard Cabins](https://www.marriott.com/brands/outdoor-collection/postcard-cabins.mi) — Minimalist off-grid tiny cabin getaways near major US cities *(formerly Getaway; now part of Marriott Bonvoy)*.
+
+### Luxury Hotels, Private Aviation & Concierge
+- [Aman](https://www.aman.com/) — Ultra-luxury secluded resorts and wellness sanctuaries worldwide.
+- [Four Seasons](https://www.fourseasons.com/) — Iconic global luxury hotel and resort brand.
+- [Six Senses](https://www.sixsenses.com/en) — Sustainable luxury wellness resorts and spas.
+- [Mandarin Oriental](https://www.mandarinoriental.com/) — Luxury five-star hotels and resorts known for Asian hospitality.
+- [One&Only Resorts](https://www.oneandonlyresorts.com/) — Ultra-luxury beach, nature, and urban resorts.
+- [Belmond](https://www.belmond.com/) — Luxury hotels, iconic rail journeys (Orient Express), and river cruises.
+- [Quintessentially](https://www.quintessentially.com/) — Members-only global luxury lifestyle and travel concierge.
+- [Skylark](https://skylark.com/) — Luxury hotel booking platform with VIP perks and travel advisors.
+- [Cuvée](https://www.cuvee.com/) — Curated private luxury villas, chalets, and bespoke experiences.
+- [JSX](https://www.jsx.com/) — Hop-on semi-private jet service operating out of private terminals.
+- [XO](https://flyxo.com/) — Private jet charter and shared-flight booking platform.
+- [Amalfi Jets](https://www.amalfijets.com/) — Global private jet charter and jet card brokerage.
+- [Villiers Jets](https://www.villiersjets.com/) — Private jet charter marketplace comparing global operators.
+- [Victor](https://www.flyvictor.com/en-us/) — On-demand private jet charter platform.
+- [Blacklane](https://www.blacklane.com/en/) — Global chauffeur service and executive airport transfers.
+- [Rocky Mountaineer](https://www.rockymountaineer.com/) — Luxury glass-dome sightseeing train through the Canadian Rockies and US Southwest.
+- [Explora Journeys](https://explorajourneys.com/us/en) — Ultra-luxury European ocean travel and yacht-style cruises.
+- [OpenPoint](https://openpoint.co/) — Map-based business aviation platform for searching and requesting private aircraft charter pricing.
+
+### Car Rentals & Ground Transportation
+- [AutoSlash](https://www.autoslash.com/) — Automatically applies coupons and tracks price drops on rental cars.
+- [Turo](https://turo.com/) — Peer-to-peer car sharing marketplace for renting local vehicles.
+- [Enterprise](https://www.enterprise.com/) — Major global car rental agency.
+- [Hertz](https://www.hertz.com/) — Major international car rental provider.
+- [Avis](https://www.avis.com/) — Global car rental agency for business and leisure travelers.
+- [Sixt](https://www.sixt.com/) — International car rental agency known for premium and European fleets.
+- [Alamo](https://www.alamo.com/) — Leisure-focused car rental agency at major airports.
+- [Budget](https://www.budget.com/) — Value-oriented car and truck rental agency.
+- [Bandago](https://www.bandago.com/) — Luxury and economy 12- and 15-passenger van rentals.
+- [Citymapper](https://citymapper.com/) — Real-time urban public transit, walking, and rideshare navigation app.
+- [Megabus](https://us.megabus.com/) — Low-cost intercity express bus travel across select North American corridors.
+
+### Cruises & Tours
+- [Vacations To Go](https://www.vacationstogo.com/) — Deeply discounted last-minute and advance cruise deals.
+- [CruiseMapper](https://www.cruisemapper.com/) — Live cruise ship tracker, deck plans, and itinerary database.
+- [Cruisewatch](https://www.cruisewatch.com/) — AI cruise price alerts and fare drop predictions.
+- [Princess Alaska Cruisetours](https://www.princess.com/cruise-destinations/alaska-cruises/cruisetour-options) — Combined Alaska cruises and inland lodge rail tours.
+- [GetYourGuide](https://www.getyourguide.com/) — Global booking platform for guided tours, skip-the-line tickets, and excursions.
+- [Rayna Tours](https://www.raynatours.com/) — Tours, desert safaris, and activities across Dubai, UAE, and Asia.
+- [OceanAir Travels](https://www.oceanairtravels.com/) — Dubai and UAE guided sightseeing tours and desert excursions.
+- [Desafio Adventure Company](https://www.desafiocostarica.com/) — Adventure tours and transfers across Costa Rica.
+- [Experiential Travel Africa](https://experientialtravelafrica.com/) — Custom African safaris and experiential travel itineraries.
+- [Timeless Luxury Travels](https://timelessluxurytravels.com/) — Bespoke luxury travel planning and concierge service.
+- [Turkan Travels Istanbul (TripAdvisor)](https://www.tripadvisor.com/Attraction_Review-g293974-d33393864-Reviews-Turkan_Travels-Istanbul.html) — Private Istanbul tour and travel service.
+
+### Traveler Programs & Airport Lounges
+- [Global Entry](https://www.cbp.gov/travel/trusted-traveler-programs/global-entry) — Expedited US customs clearance (includes TSA PreCheck).
+- [TSA PreCheck](https://www.tsa.gov/precheck) — Expedited airport security screening at US airports.
+- [Mobile Passport Control (MPC)](https://www.cbp.gov/travel/us-citizens/mobile-passport-control) — Free official CBP app for faster US customs re-entry.
+- [CLEAR](https://www.clearme.com/) — Biometric identity verification to skip to the front of airport security lines.
+- [Priority Pass](https://www.prioritypass.com/) — Global airport lounge membership covering 1,500+ lounges.
+- [American Express Centurion Lounges](https://global.americanexpress.com/lounge-access/the-platinum-card) — Premium airport lounges for eligible Amex cardholders.
+- [Chase Sapphire Lounges](https://account.chase.com/sapphire-airport-lounge) — Airport lounges for Chase Sapphire Reserve cardholders.
+- [Capital One Lounges](https://capitalonetravel.com/airport-lounges) — Airport lounges and Landings for Venture X cardholders.
+- [Delta Sky Club](https://www.delta.com/us/en/delta-sky-club/locations) — Delta Air Lines airport lounge network.
+- [Plaza Premium Lounges](https://www.plazapremiumlounge.com/en-uk) — Pay-per-use and partner-accessible independent airport lounges worldwide.
+- [Escape Lounges](https://escapelounges.com/) — Common-use airport lounges across the US and UK.
+
+### Blogs, Planning Tools & Gear
+- [Wanderlog](https://wanderlog.com/) — Collaborative travel itinerary, map, and road-trip planning app.
+- [Polarsteps](https://www.polarsteps.com/) — Automatic GPS travel tracker and visual trip journal app.
+- [One Mile at a Time](https://onemileatatime.com/) — Airline reviews, luxury hotels, and loyalty program news.
+- [The Points Guy](https://thepointsguy.com/) — Mainstream travel rewards, credit cards, and aviation news.
+- [Upgraded Points](https://upgradedpoints.com/) — Practical guides for earning and redeeming travel rewards.
+- [UponArriving](https://www.uponarriving.com/) — Travel credit card guides, lounge reviews, and itineraries.
+- [Million Mile Secrets](https://millionmilesecrets.com/) — Beginner-friendly points, miles, and budget travel tips.
+- [FlyerTalk](https://www.flyertalk.com/) — Largest frequent flyer and hotel loyalty community forum.
+- [StatusMatcher](https://www.statusmatcher.com/) — Crowdsourced database of airline and hotel elite status match reports.
+- [Travel + Leisure](https://www.travelandleisure.com/) — Destination guides, hotel awards, and travel journalism.
+- [Atlas Obscura](https://www.atlasobscura.com/) — Curated global guide to hidden wonders and unusual destinations.
+- [TripIt](https://www.tripit.com/web) — Master travel itinerary organizer and real-time flight alert app.
+- [AwardWallet](https://awardwallet.com/) — Tracks all airline miles, hotel points, and expiration dates in one dashboard.
+- [Travel Freely](https://travelfreely.com/) — Free app for tracking credit card signup bonuses and Chase 5/24 status.
+- [CardRight](https://cardright.com/) — Credit card and rewards tracking tool.
+- [Passport Index](https://www.passportindex.org/) — Interactive global passport power rankings and visa requirements.
+- [Roadtrippers](https://roadtrippers.com/) — Route planner for discovering scenic stops and attractions on road trips.
+- [tomtoc](https://www.tomtoc.com/) — Durable laptop sleeves, slings, and carry-on travel backpacks.
+
+[↑ Back to Top](#one-nomad)
+
+## Turkiye
 
 ### Food, Dining & Heritage Sweets
 - [Hafız Mustafa 1864](https://www.hafizmustafa.com/en) — Historic Istanbul confectionery founded in 1864, world-famous for handcrafted pistachio baklava, Turkish delight, and international delivery.
@@ -4293,131 +4407,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 [↑ Back to Top](#one-nomad)
 
-
-## Travel
-
-### Award & Points Search
-- [PointsYeah](https://www.pointsyeah.com/) — Fast, real-time multi-date award flight search across 200+ airlines.
-- [Seats.aero](https://seats.aero/) — Real-time award flight search engine and seat alert tool for points and miles.  
-- [point.me](https://www.point.me/) — Step-by-step award flight search engine for points and miles redemptions.
-- [Roame](https://roame.travel/) — Live award flight search and alert tool for credit card points.
-- [AwardTool](https://www.awardtool.com/) — Multi-airline award seat availability search engine.
-- [PointHound](https://www.pointhound.com/) — Beginner-friendly points and miles flight search engine.
-- [Points Path](https://pointspath.com/) — Browser extension showing points prices directly inside Google Flights.
-- [Rooms.aero](https://rooms.aero/) — Search engine for finding hotel award night availability with points.
-- [AwardMapper](https://awardmapper.com/) — Map-based directory of hotel loyalty properties and point tiers.
-- [Monkey Miles](https://monkeymiles.boardingarea.com/) — Points, miles, and award travel blog.
-
-### Flights
-- [Google Flights](https://www.google.com/travel/flights) — Fast flight search engine with price tracking and flexible date grids.
-- [AeroLOPA](https://www.aerolopa.com/) — Accurate, to-scale airline cabin seat maps.   
-- [ITA Matrix](https://matrix.itasoftware.com/search) — Power-user airfare search engine for complex routing and fare codes.
-- [Skyscanner](https://www.skyscanner.com/) — Global flight, hotel, and car rental meta-search engine.
-- [Kayak](https://www.kayak.com/) — Travel search engine comparing flights, stays, and car rentals.
-- [Going](https://www.going.com/) — Cheap flight deal alerts and mistake fares *(formerly Scott's Cheap Flights)*.
-- [Skiplagged](https://skiplagged.com/) — Flight search engine highlighting hidden-city ticketing deals.
-- [Cheapflights](https://www.cheapflights.com/) — Flight deal comparison and fare search site.
-- [FlightHub](https://www.flighthub.com/) — Online travel agency for comparing and booking airfare.
-- [Autopilot](https://www.withautopilot.com/) — Automated travel price-drop monitoring and rebooking service.
-- [FlightConnections](https://www.flightconnections.com/) — Interactive global map of all direct airline routes worldwide.
-- [ExpertFlyer](https://www.expertflyer.com/) — Pro tool for seat maps, fare classes, and upgrade/award alerts.
-- [SeatGuru](https://seatguru.com/) — Airline seat maps and reviews *(archived/no longer actively updated)*.
-
-### Hotels, Resorts & Vacation Rentals
-- [Booking.com](https://www.booking.com/) — Global hotel, apartment, and accommodation booking platform.
-- [Expedia](https://www.expedia.com/) — Full-service online travel agency for hotels, flights, and bundles.
-- [Hotels.com](https://www.hotels.com/) — Hotel booking platform with loyalty rewards.
-- [Airbnb](https://www.airbnb.com/) — Short-term vacation rentals, unique stays, and local experiences.
-- [Vrbo](https://www.vrbo.com/) — Whole-home vacation rentals for families and groups.
-- [HiChee](https://hichee.com/) — Compares identical vacation rentals across Airbnb, Vrbo, and Booking.com.
-- [HotelSlash](https://www.hotelslash.com/) — Finds lower hotel rates and tracks price drops after booking.
-- [Costco Travel](https://www.costcotravel.com/) — Member-exclusive vacation packages, resorts, cruises, and rental cars.
-- [Tripadvisor](https://www.tripadvisor.com/) — Traveler reviews, hotel ratings, and restaurant recommendations.
-- [Postcard Cabins (Getaway)](https://getaway.house/) — Minimalist off-grid tiny cabin getaways near major US cities.
-
-### Luxury Hotels, Private Aviation & Concierge
-- [Aman](https://www.aman.com/) — Ultra-luxury secluded resorts and wellness sanctuaries worldwide.
-- [Four Seasons](https://www.fourseasons.com/) — Iconic global luxury hotel and resort brand.
-- [Six Senses](https://www.sixsenses.com/en) — Sustainable luxury wellness resorts and spas.
-- [Mandarin Oriental](https://www.mandarinoriental.com/) — Luxury five-star hotels and resorts known for Asian hospitality.
-- [One&Only Resorts](https://www.oneandonlyresorts.com/) — Ultra-luxury beach, nature, and urban resorts.
-- [Belmond](https://www.belmond.com/) — Luxury hotels, iconic rail journeys (Orient Express), and river cruises.
-- [Quintessentially](https://www.quintessentially.com/) — Members-only global luxury lifestyle and travel concierge.
-- [Skylark](https://skylark.com/) — Luxury hotel booking platform with VIP perks and travel advisors.
-- [Cuvée](https://www.cuvee.com/) — Curated private luxury villas, chalets, and bespoke experiences.
-- [JSX](https://www.jsx.com/) — Hop-on semi-private jet service operating out of private terminals.
-- [XO](https://flyxo.com/) — Private jet charter and shared-flight booking platform.
-- [Amalfi Jets](https://www.amalfijets.com/) — Global private jet charter and jet card brokerage.
-- [Villiers Jets](https://www.villiersjets.com/) — Private jet charter marketplace comparing global operators.
-- [Victor](https://www.flyvictor.com/en-us/) — On-demand private jet charter platform.
-- [Blacklane](https://www.blacklane.com/en/) — Global chauffeur service and executive airport transfers.
-- [Rocky Mountaineer](https://www.rockymountaineer.com/) — Luxury glass-dome sightseeing train through the Canadian Rockies and US Southwest.
-- [Explora Journeys](https://explorajourneys.com/us/en) — Ultra-luxury European ocean travel and yacht-style cruises.
-- [OpenPoint](https://openpoint.co/#/main/) — Luxury travel and private aviation concierge.
-
-### Car Rentals & Ground Transportation
-- [AutoSlash](https://www.autoslash.com/) — Automatically applies coupons and tracks price drops on rental cars.
-- [Turo](https://turo.com/) — Peer-to-peer car sharing marketplace for renting local vehicles.
-- [Enterprise](https://www.enterprise.com/en/home.html) — Major global car rental agency.
-- [Hertz](https://www.hertz.com/rentacar/reservation/) — Major international car rental provider.
-- [Avis](https://www.avis.com/en/home) — Global car rental agency for business and leisure travelers.
-- [Sixt](https://www.sixt.com/#/) — International car rental agency known for premium and European fleets.
-- [Alamo](https://www.alamo.com/en/home.html) — Leisure-focused car rental agency at major airports.
-- [Budget](https://www.budget.com/en/home) — Value-oriented car and truck rental agency.
-- [Bandago](https://www.bandago.com/) — Luxury and economy 12- and 15-passenger van rentals.
-- [Silvercar](https://www.silvercar.com/) — Audi-only car rental service *(discontinued)*.
-- [Citymapper](https://citymapper.com/) — Real-time urban public transit, walking, and rideshare navigation app.
-- [Megabus](https://us.megabus.com/) — Low-cost intercity express bus travel in North America.
-
-### Cruises & Tours
-- [Vacations To Go](https://www.vacationstogo.com/) — Deeply discounted last-minute and advance cruise deals.
-- [CruiseMapper](https://www.cruisemapper.com/) — Live cruise ship tracker, deck plans, and itinerary database.
-- [Cruisewatch](https://www.cruisewatch.com/) — AI cruise price alerts and fare drop predictions.
-- [Princess Alaska Cruisetours](https://www.princess.com/cruise-destinations/alaska-cruises/cruisetour-options) — Combined Alaska cruises and inland lodge rail tours.
-- [GetYourGuide](https://www.getyourguide.com/) — Global booking platform for guided tours, skip-the-line tickets, and excursions.
-- [Rayna Tours](https://www.raynatours.com/) — Tours, desert safaris, and activities across Dubai, UAE, and Asia.
-- [OceanAir Travels](https://www.oceanairtravels.com/) — Dubai and UAE guided sightseeing tours and desert excursions.
-- [Desafio Adventure Company](https://www.desafiocostarica.com/) — Adventure tours and transfers across Costa Rica.
-- [Experiential Travel Africa](https://experientialtravelafrica.com/) — Custom African safaris and experiential travel itineraries.
-- [Timeless Luxury Travels](https://timelessluxurytravels.com/) — Bespoke luxury travel planning and concierge service.
-- [Turkan Travels Istanbul (TripAdvisor)](https://www.tripadvisor.com/Attraction_Review-g293974-d33393864-Reviews-Turkan_Travels-Istanbul.html) — Private Istanbul tour and travel service.
-
-### Traveler Programs & Airport Lounges
-- [Global Entry](https://www.cbp.gov/travel/trusted-traveler-programs/global-entry) — Expedited US customs clearance (includes TSA PreCheck).
-- [TSA PreCheck](https://www.tsa.gov/precheck) — Expedited airport security screening at US airports.
-- [Mobile Passport Control (MPC)](https://www.cbp.gov/travel/us-citizens/mobile-passport-control) — Free official CBP app for faster US customs re-entry.
-- [CLEAR](https://www.clearme.com/) — Biometric identity verification to skip to the front of airport security lines.
-- [Priority Pass](https://www.prioritypass.com/) — Global airport lounge membership covering 1,500+ lounges.
-- [American Express Centurion Lounges](https://global.americanexpress.com/lounge-access/the-platinum-card) — Premium airport lounges for eligible Amex cardholders.
-- [Chase Sapphire Lounges](https://account.chase.com/sapphire-airport-lounge) — Airport lounges for Chase Sapphire Reserve cardholders.
-- [Capital One Lounges](https://capitalonetravel.com/airport-lounges) — Airport lounges and Landings for Venture X cardholders.
-- [Delta Sky Club](https://www.delta.com/us/en/delta-sky-club/locations) — Delta Air Lines airport lounge network.
-- [Plaza Premium Lounges](https://www.plazapremiumlounge.com/en-uk) — Pay-per-use and partner-accessible independent airport lounges worldwide.
-- [Escape Lounges](https://escapelounges.com/) — Common-use airport lounges across the US and UK.
-
-### Blogs, Planning Tools & Gear
-- [Frequent Miler](https://frequentmiler.com/) — Deep-dive credit card rewards, points, and miles strategies.
-- [Wanderlog](https://wanderlog.com/) — Collaborative travel itinerary, map, and road-trip planning app.
-- [Polarsteps](https://www.polarsteps.com/) — Automatic GPS travel tracker and visual trip journal app.  
-- [One Mile at a Time](https://onemileatatime.com/) — Airline reviews, luxury hotels, and loyalty program news.
-- [The Points Guy](https://thepointsguy.com/) — Mainstream travel rewards, credit cards, and aviation news.
-- [Upgraded Points](https://upgradedpoints.com/) — Practical guides for earning and redeeming travel rewards.
-- [UponArriving](https://www.uponarriving.com/) — Travel credit card guides, lounge reviews, and itineraries.
-- [Million Mile Secrets](https://millionmilesecrets.com/) — Beginner-friendly points, miles, and budget travel tips.
-- [FlyerTalk](https://www.flyertalk.com/) — Largest frequent flyer and hotel loyalty community forum.
-- [StatusMatcher](https://www.statusmatcher.com/) — Crowdsourced database of airline and hotel elite status match reports.
-- [Travel + Leisure](https://www.travelandleisure.com/) — Destination guides, hotel awards, and travel journalism.
-- [Atlas Obscura](https://www.atlasobscura.com/) — Curated global guide to hidden wonders and unusual destinations.
-- [TripIt](https://www.tripit.com/web) — Master travel itinerary organizer and real-time flight alert app.
-- [AwardWallet](https://awardwallet.com/) — Tracks all airline miles, hotel points, and expiration dates in one dashboard.
-- [Travel Freely](https://travelfreely.com/) — Free app for tracking credit card signup bonuses and Chase 5/24 status.
-- [CardRight](https://cardright.com/) — Credit card and rewards tracking tool.
-- [Passport Index](https://www.passportindex.org/) — Interactive global passport power rankings and visa requirements.
-- [Roadtrippers](https://roadtrippers.com/) — Route planner for discovering scenic stops and attractions on road trips.
-- [Airalo](https://www.airalo.com/) — Prepaid international travel eSIMs for 200+ countries.
-- [tomtoc](https://www.tomtoc.com/) — Durable laptop sleeves, slings, and carry-on travel backpacks.
-
-[↑ Back to Top](#one-nomad)
 
 
  
@@ -4482,37 +4471,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 [↑ Back to Top](#one-nomad)
 
-- [Careem](https://www.careem.com/) — Dubai's everything app for Hala Taxis, food delivery, groceries, and home services.
-- [Talabat](https://www.talabat.com/uae) — Leading UAE food, pharmacy, and 20-minute Talabat Mart grocery delivery platform.
-- [Deliveroo UAE](https://deliveroo.ae/) — Popular Dubai and Abu Dhabi restaurant and specialty grocery delivery app.
-- [InstaShop](https://instashop.com/) — Fast UAE on-demand delivery from Carrefour, Spinneys, Waitrose, pharmacies, and bakeries.
-- [Noon](https://www.noon.com/uae-en/) — Middle East's homegrown e-commerce giant offering Noon Minutes ultra-fast delivery across the UAE.
-- [Amazon.ae](https://www.amazon.ae/) — Amazon's official UAE storefront with same-day Prime delivery in Dubai and Abu Dhabi.
-- [Ounass](https://www.ounass.ae/) — Premier Middle Eastern luxury fashion platform offering 2-hour delivery across Dubai.
-- [Dubizzle](https://dubai.dubizzle.com/) — UAE's dominant classifieds marketplace for used cars, apartments, furniture, and jobs.
-- [Property Finder](https://www.propertyfinder.ae/) — Leading UAE real estate portal for verified residential sales and rentals.
-- [Bayut](https://www.bayut.com/) — Major UAE property marketplace featuring TruCheck verified listings and Dubai transaction data.
-- [CAFU](https://www.cafu.com/) — On-demand UAE app that delivers petrol, car washes, and battery changes straight to your parked car.
-- [The Entertainer](https://www.theentertainerme.com/) — UAE 2-for-1 dining, beach club, and attraction savings membership.
-- [RTA Dubai (S'hail)](https://www.rta.ae/) — Official Roads & Transport Authority portal for Dubai Metro, nol card top-ups, and parking.
-- [DubaiNow](https://dubainow.dubai.ae/) — Official unified Dubai government app for paying DEWA bills, Salik tolls, and residency services.
-- [UAE PASS](https://selfcare.uaepass.ae/) — Official national digital identity and document-signing app required across UAE government portals.
-- [Visit Dubai](https://www.visitdubai.com/) — Official Dubai tourism guide, attraction directory, and Dubai Calendar of live events.
-- [Time Out Dubai](https://www.timeoutdubai.com/) — Local guide to Dubai's best restaurants, beach clubs, brunches, and openings.
-- [Washmen](https://www.washmen.com/) — Popular Dubai and Abu Dhabi on-demand laundry, dry cleaning, and shoe-care pickup service.
-- [Viya](https://www.viya.ae/) — Dubai lifestyle rewards app offering cashback across golf courses, luxury dining, and beach clubs.
-- [Emirates](https://www.emirates.com/) — Dubai's flagship international airline and Skywards loyalty program.    
-
-### Real Estate Developers
-- [Emaar](https://www.emaar.com/) — Flagship Dubai master developer behind the Burj Khalifa, Dubai Mall, and Downtown Dubai.
-- [Meraas](https://meraas.com/en) — Dubai lifestyle and destination developer behind City Walk, Bluewaters, and La Mer.
-- [Sobha Realty](https://www.sobharealty.com/) — Luxury Dubai real estate developer known for backward-integrated construction quality.
-- [DAMAC Properties](https://www.damacproperties.com/en/) — Major luxury residential and branded-residence developer in Dubai.
-- [Omniyat](https://www.omniyat.com/) — Ultra-luxury architectural residential and commercial developer in Dubai.
-- [Dubai Properties](https://www.dp.ae/) — Master developer behind JBR, Business Bay, and Mudon.
-- [Deyaar](https://www.deyaar.ae/en/) — Prominent Dubai real estate development and property management company.
-
-[↑ Back to Top](#one-nomad)
 
 
 
@@ -4521,6 +4479,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 ### Federal Agencies & Public Portals
 - [Library of Congress (LOC)](https://www.loc.gov/) — Largest library in the world, with massive digitized historical collections.
 - [USA.gov](https://www.usa.gov/) — Official web portal of the US federal government connecting citizens to agencies, benefits, and services.
+- [USA.gov Benefit Finder](https://www.usa.gov/benefit-finder) — Official federal benefits finder screening eligibility across assistance programs *(replaced Benefits.gov)*.
 - [Congress.gov](https://www.congress.gov/) — Official legislative database tracking US federal bills, roll-call votes, and committee hearings.
 - [USAspending.gov](https://www.usaspending.gov/) — Official open-data portal tracking every dollar of federal contracts, grants, and agency spending.
 - [Data.gov](https://data.gov/) — Home of the US government's open data catalog with 300,000+ public datasets.
@@ -4529,9 +4488,8 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Federal Register](https://www.federalregister.gov/) — Daily official journal of US federal agency rules, proposed regulations, and executive orders.
 - [CFPB](https://www.consumerfinance.gov/) — Consumer Financial Protection Bureau portal for filing bank/credit complaints and viewing public complaint data.
 - [USAJOBS](https://www.usajobs.gov/) — Official US federal government job board and civil-service application portal.
-- [Benefits.gov](https://www.benefits.gov/) — Official federal benefits finder screening eligibility across 1,000+ assistance programs.
 - [National Park Service (NPS)](https://www.nps.gov/) — Official trail alerts, park passes, and visitor guides for all US National Parks and monuments.
-- [National Do Not Call Registry](https://www.donotcall.gov/) — Official FTC portal to register phone numbers against telemarketing calls and report robocalls.  
+- [National Do Not Call Registry](https://www.donotcall.gov/) — Official FTC portal to register phone numbers against telemarketing calls and report robocalls.
 - [NOAA](https://www.noaa.gov/) — National Oceanic and Atmospheric Administration; official US weather, climate, and ocean data.
 - [USPTO](https://www.uspto.gov/) — United States Patent and Trademark Office; search patents and registered trademarks.
 - [SAM.gov](https://sam.gov/) — Official US government portal for federal contracting, grants, and wage determinations.
@@ -4541,19 +4499,18 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [NSA](https://www.nsa.gov/) — National Security Agency official site and cybersecurity advisories.
 
 ### Legal & Political Tracking
-- [Trellis Law](https://trellis.law/cases/party) — State trial court records, dockets, and judicial analytics search.
 - [GovTrack.us](https://www.govtrack.us/) — Independent platform tracking US Congress legislation, voting records, and bill prognosis.
 - [OpenSecrets](https://www.opensecrets.org/) — Nonprofit research group tracking campaign finance, lobbying, and dark money in US politics.
 - [CourtListener](https://www.courtlistener.com/) — Free, open-source legal research engine indexing millions of US federal and state court opinions.
 - [SCOTUSblog](https://www.scotusblog.com/) — Authoritative independent coverage, docket tracking, and analysis of the US Supreme Court.
 - [MuckRock](https://www.muckrock.com/) — Collaborative platform for filing, tracking, and publishing Freedom of Information Act (FOIA) requests.
-- [Ballotpedia](https://ballotpedia.org/) — Nonpartisan digital encyclopedia of American elections, local ballots, and elected officials.  
+- [Ballotpedia](https://ballotpedia.org/) — Nonpartisan digital encyclopedia of American elections, local ballots, and elected officials.
 - [POTUS Tracker](https://potustracker.us/) — Tracks the US President's public schedule, travel, and appearances.
 
 ### Military Surplus & Tactical Apparel
 - [Ranger Joe's](https://rangerjoes.com/) — Military gear, uniforms, boots, and tactical supplies.
 - [Varusteleka](https://www.varusteleka.com/) — Finnish military surplus and rugged outdoor gear retailer shipping worldwide.
-- [Americana Pipedream](https://www.americanapipedream.com/) — Modern retailer of authentic global military surplus apparel and field gear.   
+- [Americana Pipedream](https://www.americanapipedream.com/) — Modern retailer of authentic global military surplus apparel and field gear.
 - [Army Surplus World](https://www.armysurplusworld.com/) — Genuine military surplus apparel, packs, and outdoor gear.
 - [Army Surplus Warehouse](https://armysurpluswarehouse.com/) — Surplus military clothing, camping gear, and tactical equipment.
 
@@ -4571,9 +4528,8 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ### Accessories, Parts & Devices
 - [WOLFBOX](https://wolfbox.com/) — Digital rearview smart mirrors and 4K dashcams.
-- [comma.ai](https://comma.ai/) — Open-source driver assistance hardware and software (openpilot) for compatible cars.
 - [AmericanTrucks](https://www.americantrucks.com/) — Aftermarket parts and accessories for Ford, Chevy, GMC, and RAM trucks.
-- [Rimgard Wheel Locks (US)](https://us.rimgard.com/) — Heavy-duty wheel security locks designed to prevent rim and tire theft.     
+- [Rimgard Wheel Locks (US)](https://us.rimgard.com/) — Heavy-duty wheel security locks designed to prevent rim and tire theft.
 - [Rough Country](https://www.roughcountry.com/) — Suspension lift kits, shocks, and off-road truck/Jeep accessories.
 - [LINE-X](https://www.linex.com/) — Heavy-duty spray-on truck bedliners and protective coatings.
 - [TRICO](https://www.tricoproducts.com/) — OEM and replacement windshield wiper blades.
@@ -4589,8 +4545,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 [↑ Back to Top](#one-nomad)
 
 
-   
-  
 ## Video and Animation
 
 ### Video Editing & Conversion
@@ -4603,7 +4557,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Shutter Encoder](https://www.shutterencoder.com/) — Free, pro-grade GUI video/audio converter built on FFmpeg for editors and colorists.
 - [MKVToolNix](https://mkvtoolnix.download/) — Essential open-source toolkit for inspecting, muxing, and editing Matroska (.mkv) video containers.
 - [Avidemux](https://avidemux.sourceforge.net/) — Simple, free desktop video cutter, filterer, and encoder for quick tasks.
-- [Vimeo](https://vimeo.com/) — Ad-free, high-bitrate video hosting and review platform favored by filmmakers and motion designers.   
+- [Vimeo](https://vimeo.com/) — Ad-free, high-bitrate video hosting and review platform favored by filmmakers and motion designers.
 - [VEGAS Pro](https://www.vegascreativesoftware.com/us/vegas-pro/) — Non-linear video and audio editing software for Windows.
 - [HandBrake](https://handbrake.fr/) — Free, open-source video transcoder and compressor for nearly any format.
 
@@ -4619,7 +4573,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Synfig Studio](https://www.synfig.org/) — Open-source 2D vector and bitmap tweening animation software.
 - [Moho Animation](https://moho.lostmarble.com/) — Professional 2D rigging and vector animation software used for feature films and TV.
 - [Aseprite](https://www.aseprite.org/) — Animated sprite editor and pixel-art creation studio.
-- [Spine](https://esotericsoftware.com/) — Industry-standard 2D skeletal animation tool for video games and interactive apps.    
+- [Spine](https://esotericsoftware.com/) — Industry-standard 2D skeletal animation tool for video games and interactive apps.
 - [Unreal Engine](https://www.unrealengine.com/en-US) — Real-time 3D creation tool for games, film virtual production, and visualization.
 - [Unity](https://unity.com/) — Cross-platform real-time 2D/3D game and interactive content engine.
 
@@ -4630,7 +4584,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ### Stock Video & Audio Assets
 - [Mixkit](https://mixkit.co/) — Free royalty-free stock video clips, music tracks, sound effects, and editing templates.
-- [Coverr](https://coverr.co/) — Free, royalty-free HD and 4K real-camera stock video clips for web backgrounds and edits.    
+- [Coverr](https://coverr.co/) — Free, royalty-free HD and 4K real-camera stock video clips for web backgrounds and edits.
 
 [↑ Back to Top](#one-nomad)
 
@@ -4639,8 +4593,8 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 ## Watches
 
 ### Luxury & Heritage Watches
-- [Patek Philippe](https://www.patek.com/en/home) — Swiss haute horlogerie watchmaker renowned for heirloom mechanical complications.
-- [Audemars Piguet](https://www.audemarspiguet.com/com/en/home.html) — Swiss luxury watchmaker famous for the Royal Oak.
+- [Patek Philippe](https://www.patek.com/) — Swiss haute horlogerie watchmaker renowned for heirloom mechanical complications.
+- [Audemars Piguet](https://www.audemarspiguet.com/) — Swiss luxury watchmaker famous for the Royal Oak.
 - [Rolex](https://www.rolex.com/) — Iconic Swiss luxury watchmaker known for the Submariner, Daytona, and Datejust.
 - [OMEGA](https://www.omegawatches.com/en-us/) — Swiss luxury watchmaker behind the Speedmaster Moonwatch and Seamaster.
 - [TUDOR](https://www.tudorwatch.com/en) — Swiss mechanical tool and dive watches (sister brand to Rolex).
@@ -4658,24 +4612,20 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Apple Watch](https://www.apple.com/watch/) — Flagship smartwatch for iPhone users with health, fitness, and safety features.
 - [Samsung Galaxy Watch](https://www.samsung.com/us/mobile/wearables/all-wearables/) — Wear OS smartwatches with deep Samsung ecosystem integration.
 - [Garmin](https://www.garmin.com/en-US/c/wearables-smartwatches/) — Rugged GPS sport watches with multi-week battery life and deep fitness metrics.
-- [Fitbit](https://www.fitbit.com/global/us/home) — Fitness trackers and health-focused smartwatches by Google.
+- [Fitbit](https://store.google.com/category/fitbit_trackers) — Google's fitness trackers and wearables paired with the Google Health app.
 - [Amazfit](https://www.amazfit.com/us/) — Value-focused smartwatches with long battery life and GPS tracking.
-- [Fossil Smartwatches](https://www.fossil.com/en-us/smartwatches/smartwatches/) — Fashion-styled smartwatches *(Fossil exited the smartwatch market in 2024)*.
 
 [↑ Back to Top](#one-nomad)
-
 
 
 ## Weather
 
 - [Zoom Earth](https://zoom.earth/) — Live satellite imagery, hurricane tracking, and real-time weather radar map.
-- [Earth Nullschool](https://earth.nullschool.net/) — Interactive global visualization of live wind, weather, and ocean currents.
-- [WeatherNext (Google DeepMind)](https://deepmind.google/technologies/weathernext/#access-weathernext) — Google DeepMind's AI weather forecasting models.
+- [WeatherNext (Google DeepMind)](https://deepmind.google/technologies/weathernext/) — Google DeepMind's AI weather forecasting models.
 - [IQAir Air Quality Map](https://www.iqair.com/air-quality-map) — Real-time global air pollution and AQI monitoring map.
 - [Overdrop](https://get.overdrop.app/) — Clean, widget-rich weather app powered by multiple forecast providers.
 
 [↑ Back to Top](#one-nomad)
-
 
 
 ## Windows
@@ -4688,7 +4638,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Files](https://files.community/) — Modern, open-source replacement for Windows File Explorer with tabs and columns.
 - [Rainmeter](https://www.rainmeter.net/) — Open-source desktop customization engine for skins and system widgets.
 - [Droptop Four](https://www.droptopfour.com/) — macOS-style dropdown menu bar and app launcher built for Rainmeter.
-- [Rectify11](https://rectify11.net/home) — Visual overhaul and UI consistency patch for Windows 11.
+- [Rectify11](https://rectify11.net/) — Visual overhaul and UI consistency patch for Windows 11.
 - [WinBoat](https://winboat.app/) — Run Windows apps seamlessly on Linux with desktop integration.
 
 ### Debloating & Optimization
@@ -4704,8 +4654,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ### Bootable USBs & Official OS Downloads
 - [Rufus](https://rufus.ie/en/) — Fast, reliable utility for creating bootable Windows and Linux USB drives.
-- [Ventoy](https://www.ventoy.net/en/index.html) — Open-source tool to create multi-boot USB drives by simply copying ISO files.
-- [Massgrave (Genuine Installation Media)](https://massgrave.dev/genuine-installation-media.html) — Direct links to official, unmodified Windows and Office ISO downloads.
+- [Massgrave (Genuine Installation Media)](https://massgrave.dev/genuine-installation-media) — Direct links to official, unmodified Windows and Office ISO downloads.
 - [OS.click](https://os.click/en) — Clean archive for downloading official Windows ISO images.
 - [RG-Adguard TechBench Mirror](https://files.rg-adguard.net/) — Mirror for verified Microsoft Windows and Office installation files.
 
@@ -4729,9 +4678,9 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Climate TRACE](https://climatetrace.org/) — Independent satellite-tracked global inventory of greenhouse gas emissions down to individual facilities.
 - [Liveuamap](https://liveuamap.com/) — Crowdsourced real-time geopolitical conflict, news, and incident map covering global flashpoints.
 - [Global Firepower](https://www.globalfirepower.com/) — Annual comparative database of national military assets, logistics, and defense budgets worldwide.
-- [Terrasomnia](https://terrasomnia.earth/) — Interactive 3D globe mapping 120,000+ real dream reports from ancient diaries to the present.   
+- [Terrasomnia](https://terrasomnia.earth/) — Interactive 3D globe mapping 120,000+ real dream reports from ancient diaries to the present.
 - [World Monitor](https://world-monitor.com/) — Real-time global intelligence dashboard with live conflict, weather, and OSINT feeds.
-- [Atlas](https://atlas.co/) — Browser-based collaborative GIS and interactive data mapping platform.
+- [Atlas (GIS)](https://atlas.co/) — Browser-based collaborative GIS and interactive data mapping platform.
 - [David Rumsey Map Collection](https://www.davidrumsey.com/) — Over 150,000 digitized rare historical maps from the 16th to 21st centuries.
 - [GorIndex](https://gorindex.site/) — Global data index and reference directory.
 
@@ -4750,11 +4699,9 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Pew Research Center](https://www.pewresearch.org/) — Nonpartisan global polling, demographic trends, and social-science data reports.
 - [Eurostat](https://ec.europa.eu/eurostat) — Official statistical office of the European Union providing free harmonized European datasets.
 - [The Pudding](https://pudding.cool/) — Visual data journalism essays exploring culture, music, and demographics.
-- [Kaggle Datasets](https://www.kaggle.com/datasets) — Searchable public repository of 300,000+ clean CSV/JSON datasets on virtually any topic.  
-- [Luminocity3D](https://www.luminocity3d.org/) — Interactive 3D population density and demographic maps of the world.
+- [Kaggle Datasets](https://www.kaggle.com/datasets) — Searchable public repository of 300,000+ clean CSV/JSON datasets on virtually any topic.
+- [Luminocity3D](https://luminocity3d.org/) — Interactive UCL CASA urban population density and sustainable cities mapping tool.
 - [MoveMap](https://www.movemap.io/explore/us) — Interactive tool for exploring and comparing where to live in the US by climate, cost, and demographics.
 - [My Life Elsewhere](https://www.mylifeelsewhere.com/) — Compare cost of living, country size, and quality-of-life statistics globally.
 
 [↑ Back to Top](#one-nomad)
-
-
