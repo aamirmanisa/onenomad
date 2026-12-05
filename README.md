@@ -3467,10 +3467,14 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Legend Hotels & Resorts](https://legendhotels.com.pk/) — Boutique mountain hotel and dining group spanning Skardu, Hunza, Kachura, Kalam, and Islamabad.
 
 ### Malls & Dining Guides
+- [LuckyOne Mall](https://luckyone.com.pk/) — Pakistan's largest shopping mall on Karachi's Rashid Minhas Road, housing 200+ brands, an open-air food street, Carrefour, and the two-level Onederland indoor theme park.
+- [Dolmen Mall](https://dolmenmalls.com/) — Flagship Pakistani shopping and dining destination operating across Karachi (Clifton, Tariq Road, Hyderi) and Lahore.
 - [The Centaurus Mall](https://thecentaurusmall.com/) — Islamabad's landmark shopping, dining, and entertainment complex housing 250+ national and international brands.
 - [Packages Mall](https://www.packagesmall.com/) — Major Lahore retail, cinema, and dining destination featuring 200+ local and international brands.
 - [Emporium Mall (Nishat Emporium)](https://nishatemporium.com/) — Massive Johar Town, Lahore shopping complex and entertainment hub housing 300+ brands under one roof.
 - [F9Park Islamabad Dining Guide](https://f9park.com/restaurants/) — Regularly updated local directory indexing 300+ Islamabad restaurants and cafés by sector and cuisine.
+
+
 
 [↑ Back to Top](#one-nomad)
 
