@@ -3894,7 +3894,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 [↑ Back to Top](#one-nomad)
 
 
-
 ## Social
 
 - [Bluesky](https://bsky.app/) — Open-protocol (ATProto) decentralized social network and microblogging platform.
@@ -3935,6 +3934,59 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 [↑ Back to Top](#one-nomad)
 
 
+## South Korea
+
+### Daily Super-Apps, Maps & Fintech
+- [Naver](https://www.naver.com/) — South Korea's dominant search portal, blog ecosystem, shopping hub, and digital news platform.
+- [Naver Map](https://map.naver.com/) — Essential English-capable navigation, transit, and walking directions map for South Korea.
+- [KakaoTalk](https://www.kakaocorp.com/page/service/service/KakaoTalk) — Ubiquitous South Korean messaging super-app powering daily chat, KakaoPay, and gifting.
+- [Naver Papago](https://papago.naver.com/) — Accurate Korean-to-English neural translator supporting camera, voice, and offline text translation.
+- [Toss](https://toss.im/) — South Korea's leading fintech super-app uniting banking, stock trading, credit scores, and instant transfers.
+
+### E-Commerce, Fashion & Resale
+- [Coupang](https://www.coupang.com/) — South Korea's #1 e-commerce giant known for overnight Rocket Delivery and Coupang Eats.
+- [Olive Young Global](https://global.oliveyoung.com/) — South Korea's dominant health and beauty retailer shipping K-beauty bestsellers worldwide.
+- [Musinsa](https://global.musinsa.com/) — Premier Korean fashion and streetwear e-commerce platform showcasing local Seoul designer labels.
+- [Karrot (Daangn)](https://www.daangn.com/) — Hyperlocal neighborhood marketplace (23M+ users) for verified secondhand buying, selling, and community boards.
+- [KREAM](https://kream.co.kr/) — Naver-backed authenticated resale marketplace for limited-edition sneakers, streetwear, and luxury goods.
+- [Gmarket Global](https://global.gmarket.co.kr/) — English-friendly major South Korean online marketplace with international shipping.
+- [Gentle Monster](https://www.gentlemonster.com/) — Avant-garde Seoul eyewear house famous for sculptural sunglasses and gallery-like retail spaces.
+
+### Food, Dining & Travel
+- [Baedal Minjok (Baemin)](https://www.baemin.com/) — South Korea's largest food and quick-commerce delivery app.
+- [Catchtable Global](https://www.catchtable.net/) — Essential restaurant reservation and remote waitlist app for travelers without a Korean phone number.
+- [Korail](https://www.letskorail.com/) — Official Korean national railway portal for booking KTX high-speed trains nationwide.
+- [WOWPASS](https://www.wowpass.io/) — All-in-one prepaid debit, currency exchange, and T-money transit card built for foreign visitors in Korea.
+
+### Tech, Culture & Media
+- [Samsung](https://www.samsung.com/) — South Korea's flagship global electronics, semiconductor, OLED display, and smartphone powerhouse.
+- [Hyundai Motor Group](https://www.hyundaimotorgroup.com/) — Automotive and robotics conglomerate behind Hyundai, Kia, Genesis, and Boston Dynamics.
+- [WEBTOON](https://www.webtoons.com/) — Naver's global digital comics platform that pioneered vertical-scroll manhwa and adapted hit K-dramas.
+- [The Korea Herald](https://www.koreaherald.com/) — South Korea's largest English-language daily newspaper covering business, tech, K-culture, and policy.
+
+### Top 20 Korean Beauty (K-Beauty) Brands
+- [Torriden](https://torriden.us/) — Clean K-beauty leader and #1 2026 Olive Young Award winner for its DIVE-IN Low Molecular Hyaluronic Acid Serum and masks.
+- [Round Lab](https://roundlab.com/) — Gentle mineral-rich skincare beloved for its 1025 Dokdo Toner and Birch Juice Moisturizing Sunscreen.
+- [Biodance](https://biodance.com/) — Collagen-first breakout brand behind the viral Bio-Collagen Real Deep Mask (300M+ hydrogel masks sold globally).
+- [Aestura](https://www.aestura.com/) — Amorepacific's #1 Korean derma-skincare brand; 2026 Olive Young top cream winner for AtoBarrier365 Cream.
+- [d'Alba](https://dalbaglobal.com/) — Vegan luxury skincare powered by Italian white truffle; 2026 Olive Young #1 mist winner for First Spray Serum.
+- [Anua](https://anua.com/) — Viral minimalist skincare brand known for Heartleaf 77% Soothing Toner and PDRN Hyaluronic Acid serums.
+- [numbuzin](https://us.numbuzin.com/) — Concern-based numbered skincare line famous for No. 3 Super Glowing Essence Toner and No. 5 Vitamin-Niacinamide pads.
+- [SKIN1004](https://www.skin1004.com/) — Single-origin Madagascar Centella skincare celebrated for its weightless Hyalu-Cica Water-Fit Sun Serum.
+- [Beauty of Joseon](https://beautyofjoseon.com/) — Modern hanbang herbal skincare behind the global cult-favorite Relief Sun: Rice + Probiotics SPF 50+.
+- [COSRX](https://www.cosrx.com/) — Foundational K-beauty staple renowned for Advanced Snail 96 Mucin Power Essence and Master Patch acne care.
+- [Medicube](https://medicube.us/) — Clinical-grade K-beauty skincare paired with viral at-home AGE-R Booster Pro beauty devices.
+- [Laneige](https://us.laneige.com/) — Global hydration powerhouse famous for Lip Sleeping Mask, Cream Skin Toner, and Water Bank Blue Hyaluronic Cream.
+- [Sulwhasoo](https://us.sulwhasoo.com/) — Prestige Korean luxury skincare rooted in 58+ years of ginseng and hanbang research (First Care Activating Serum).
+- [Innisfree](https://us.innisfree.com/) — Jeju Island botanical skincare known for Green Tea Seed Hyaluronic serums and volcanic clay masks.
+- [TIRTIR](https://tirtir.global/) — Viral K-beauty complexion brand behind the high-coverage Mask Fit Red Cushion foundation and Milk Skin Toner.
+- [mixsoon](https://mixsoon.us/) — Minimalist fermented single-ingredient skincare known for Bean Essence and Bean Sun Serum.
+- [Isntree](https://isntree-global.com/) — Clean, sensitive-skin brand praised for Hyaluronic Acid Watery Sun Gel and Onion Newpair soothing formulas.
+- [Haruharu Wonder](https://haruharuwonder.com/) — Vegan, EWG-green fermented black-rice skincare celebrated for its Black Rice Hyaluronic Toner.
+- [Pyunkang Yul](https://pyunkangyul.us/) — Ultra-gentle minimalist skincare developed by Seoul's Pyunkang Oriental Medicine Clinic for reactive skin.
+- [rom&nd](https://romand.us/) — Leading Korean color cosmetics house famous for Juicy Lasting Lip Tints, glossy balms, and curated eye palettes.
+
+[↑ Back to Top](#one-nomad)
 
 ## Sports
 
