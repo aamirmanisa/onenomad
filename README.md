@@ -23,6 +23,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [🌍 Browser and Extensions](#browser-and-extensions)
 - [📈 Business](#business)
 - [🛍️ Buyer Clubs](#buyer-clubs)
+- [🇨🇦 Canada](#canada)  
 - [📱 Cell Phone and MVNO Plans](#cell-phone-and-mvno-plans)
 - [🇨🇳 China](#china)
 - [💳 Credit Cards](#credit-cards)
@@ -1292,7 +1293,98 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 [↑ Back to Top](#one-nomad)
 
+## Canada
 
+### Rockies, Parks & Western Attractions
+- [Banff & Lake Louise Tourism](https://www.banfflakelouise.com/) — Official travel guide, shuttle bookings, trail reports, and Lake Louise experience planner for Banff National Park.
+- [Fairmont Chateau Lake Louise](https://www.fairmont.com/en/hotels/lake-louise/fairmont-chateau-lake-louise.html) — Iconic luxury alpine resort on the shores of Lake Louise inside Banff National Park.
+- [Pursuit — Columbia Icefield Adventure](https://www.pursuit.com/experiences/columbia-icefield/columbia-icefield-adventure/) — Ice Explorer glacier tours on the Athabasca Glacier and glass-floored Columbia Icefield Skywalk along the Icefields Parkway.
+- [Lake Louise Ski Resort](https://www.skilouise.com/) — Banff National Park ski resort and year-round sightseeing gondola with alpine trails and wildlife viewing.
+- [Banff Sunshine Village](https://www.skibanff.com/) — Year-round Banff National Park ski and snowboard resort spanning three mountains with Sunshine Mountain Lodge, lift/snow reports, webcams, and summer Sunshine Meadows hiking.
+- [Parks Canada Reservations](https://reservation.pc.gc.ca/) — Official booking portal for Canadian national park campsites, backcountry permits, and Discovery Passes.
+- [BC Parks Day-Use Passes](https://reserve.bcparks.ca/dayuse/) — Official reservation portal for British Columbia day-use trail and vehicle passes (such as Garibaldi and Joffre Lakes).
+- [Canooq Pass & Parking Checker](https://www.canooq.ca/tools/pass-parking-checker) — Canadian park pass and parking availability monitor with live alerts and booking rules across BC, Alberta, and Ontario parks.
+- [Capilano Suspension Bridge Park](https://capilanosuspensionbridgepark.com/guide/) — North Vancouver rainforest park featuring the main suspension bridge, Treetops Adventure, and Cliffwalk.
+- [Royal Tyrrell Museum](https://www.tyrrellmuseum.com/) — World-renowned paleontology museum and badlands fossil hub in Drumheller, Alberta.
+- [BC Ferries](https://www.bcferries.com/) — Coastal ferry network connecting Vancouver, Vancouver Island, the Sunshine Coast, and Northern BC.
+- [Tourism Whistler](https://www.whistler.com/) — Official guide and booking hub for Whistler Blackcomb mountain biking, skiing, and Sea-to-Sky corridor trips.
+- [Tourism Tofino](https://tourismtofino.com/) — Official visitor guide for Vancouver Island surf beaches, Pacific Rim trails, and storm-watching.
+
+### Ontario, Quebec & City Landmarks
+- [VIA Rail Canada](https://www.viarail.ca/en) — Canada's national passenger rail network connecting Toronto, Montreal, Ottawa, Vancouver, and the Canadian Rockies.
+- [Bota Bota, spa-sur-l'eau](https://botabota.ca/en/) — Floating thermal spa and Nordic water circuit aboard a converted ferry in Montreal's Old Port.
+- [Espace pour la vie (Montreal)](https://espacepourlavie.ca/en) — Montreal's nature and science complex uniting the Biodôme, Botanical Garden, Insectarium, and Planetarium.
+- [Tourisme Montréal](https://www.mtl.org/en) — Official guide to Old Montreal, Mount Royal, festivals, and neighborhood dining.
+- [Québec City Tourism](https://www.quebec-cite.com/en) — Official guide to Old Québec, Château Frontenac, and surrounding Charlevoix/Côte-de-Beaupré routes.
+- [Destination Ontario](https://www.destinationontario.com/en-ca) — Official travel planner for Niagara Falls, Bruce Peninsula/Tobermory, Prince Edward County, and Lake Superior.
+- [Ottawa Tourism](https://ottawatourism.ca/en) — Official guide to Canada's capital, the Rideau Canal, Parliament Hill, and national museums.
+- [Ripley's Aquarium of Canada](https://www.ripleys.com/attractions/ripleys-aquarium-of-canada) — Downtown Toronto aquarium beside the CN Tower featuring shark tunnels and marine exhibits.
+- [Ontario Northland](https://www.ontarionorthland.ca/) — Northern Ontario rail and motor coach operator, including the Polar Bear Express toward James Bay.
+- [Ontario 511](https://511on.ca/) — Official Ontario highway conditions, road closures, construction, snow-plow tracking, and live traffic cameras.
+- [Toronto Pearson International Airport](https://www.torontopearson.com/en) — Canada's busiest international aviation hub with UP Express rail links to downtown Toronto.
+
+### Atlantic, Prairies & Northern Canada
+- [Explore Newfoundland and Labrador](https://www.newfoundlandlabrador.com/) — Official travel guide for Gros Morne National Park, Iceberg Alley, and coastal outports.
+- [Nova Scotia Tourism](https://novascotia.com/) — Official guide to the Cabot Trail, Peggy's Cove, Halifax waterfront, and Bay of Fundy tides.
+- [Tourism Prince Edward Island](https://www.tourismpei.com/) — Official guide to PEI beaches, Green Gables heritage, and culinary road trips.
+- [Tourism New Brunswick](https://tourismnewbrunswick.ca/) — Official guide to Fundy trails, Hopewell Rocks, and Acadian coastal towns.
+- [Canadian Museum for Human Rights](https://humanrights.ca/) — Architectural landmark and national museum in Winnipeg dedicated to human rights stories.
+- [Travel Manitoba](https://www.travelmanitoba.com/) — Official guide to Winnipeg, Riding Mountain, and Churchill polar bear season.
+- [Tourism Saskatchewan](https://www.tourismsaskatchewan.com/) — Official guide to Grasslands National Park, Prince Albert National Park, and prairie lakes.
+- [Spectacular Northwest Territories](https://spectacularnwt.com/) — Official aurora borealis, Yellowknife, and subarctic wilderness travel guide.
+
+### Fintech, Banking & Investing
+- [Wealthsimple](https://www.wealthsimple.com/) — Canada's leading commission-free investing, high-interest cash, crypto, and tax-filing fintech platform.
+- [Questrade](https://www.questrade.com/) — Popular Canadian self-directed online brokerage for ETFs, stocks, options, and registered accounts (TFSA/RRSP).
+- [EQ Bank](https://www.eqbank.ca/) — High-interest digital bank by Equitable Bank with no monthly fees and free ATM withdrawals across Canada.
+- [Tangerine](https://www.tangerine.ca/) — No-fee Canadian direct bank offering chequing, high-interest savings, and cashback credit cards.
+- [Simplii Financial](https://www.simplii.com/) — CIBC-backed no-fee digital bank for everyday chequing, savings, and mortgages.
+- [KOHO](https://www.koho.ca/) — Canadian fintech spending and savings account offering instant cashback, credit building, and virtual cards.
+- [Neo Financial](https://www.neofinancial.com/) — Calgary fintech offering high-interest accounts, instant-rewards credit cards, and mortgages.
+- [Float](https://floatfinancial.com/) — Toronto corporate card, automated spend management, and high-yield business account platform.
+- [Ownr](https://www.ownr.co/) — RBC-backed platform for registering, incorporating, and managing minute books for Canadian businesses.
+- [Helcim](https://www.helcim.com/) — Calgary-based payment processor offering transparent interchange-plus pricing and POS hardware for SMBs.
+- [Ratehub.ca](https://www.ratehub.ca/) — Canadian rate comparison platform for mortgages, credit cards, high-interest savings accounts, and GICs.
+
+### E-Commerce, Retail, Real Estate & Tech
+- [Canadian Tire](https://www.canadiantire.ca/) — Iconic nationwide retailer for automotive, hardware, tools, sports, and Triangle Rewards.
+- [Simons (La Maison Simons)](https://www.simons.ca/en) — Historic Quebec-founded fashion and home decor department store celebrated for curated Canadian designers.
+- [Aritzia](https://www.aritzia.com/) — Vancouver-born women's fashion house behind Wilfred, Babaton, and TNA.
+- [Roots](https://www.roots.com/) — Heritage Canadian lifestyle brand famous for leather goods, cabin socks, and fleece sweats.
+- [Canada Goose](https://www.canadagoose.com/) — Toronto-headquartered luxury Arctic performance outerwear and parkas.
+- [MEC (Mountain Equipment Company)](https://www.mec.ca/) — Flagship Canadian outdoor recreation retailer for camping, climbing, skiing, and cycling gear.
+- [Altitude Sports](https://www.altitude-sports.com/) — Montreal-based premier online retailer for technical outdoor apparel and gear *(also runs outlet [The Last Hunt](https://www.thelasthunt.com/))*.
+- [Lee Valley Tools](https://www.leevalley.com/) — Ottawa-headquartered family-owned destination for heirloom woodworking, gardening, and kitchen tools.
+- [Well.ca](https://well.ca/) — Major Canadian online store for health, natural beauty, baby, and eco-friendly home essentials.
+- [London Drugs](https://www.londondrugs.com/) — Western Canadian pharmacy, electronics, camera, and household retailer.
+- [Bulk Barn](https://www.bulkbarn.ca/) — Canada's largest bulk food retailer with 4,000+ baking ingredients, spices, snacks, and zero-waste refills.
+- [Dollarama](https://www.dollarama.com/) — Canada's dominant value retailer with 1,500+ stores nationwide.
+- [REALTOR.ca](https://www.realtor.ca/) — Official national MLS real estate portal operated by the Canadian Real Estate Association.
+- [HouseSigma](https://housesigma.com/) — Popular Canadian real estate app offering sold-price history, AI home valuations, and school scores.
+- [Zolo](https://www.zolo.ca/) — Major independent Canadian real estate brokerage and MLS listing search platform.
+- [Kijiji](https://www.kijiji.ca/) — Canada's most-visited online classifieds platform for secondhand goods, cars, rentals, and local services.
+- [AutoTrader.ca](https://www.autotrader.ca/) — Canada's largest new and used vehicle marketplace and price-valuation guide.
+- [Flipp Canada](https://flipp.com/en-ca) — Toronto-born weekly grocery flyer, price-match, and digital coupon app.
+- [1Password](https://1password.com/) — Toronto-headquartered industry-standard password manager and enterprise secrets platform.
+- [Clio](https://www.clio.com/) — Burnaby-based global leader in cloud-based legal practice management software.
+- [Geotab](https://www.geotab.com/) — Oakville-headquartered global leader in commercial fleet telematics and connected-vehicle data.
+- [Dapper Labs](https://www.dapperlabs.com/) — Vancouver Web3 and consumer blockchain studio behind Flow and NBA Top Shot.
+- [Wattpad](https://www.wattpad.com/) — Toronto-founded global social storytelling and web-novel platform.
+- [Lumen5](https://lumen5.com/) — Vancouver-based AI video creation platform turning blog posts and scripts into marketing videos.
+- [Windscribe](https://windscribe.com/) — Toronto-based privacy VPN and ad-blocker with a generous free tier and no-nonsense transparency.
+- [Sync.com](https://www.sync.com/) — Toronto-based zero-knowledge, end-to-end encrypted cloud storage and file-sharing platform.
+
+### Media, Streaming, Deals, Road Conditions & Government
+- [CBC Gem](https://gem.cbc.ca/) — Canadian Broadcasting Corporation's free streaming platform for Canadian TV series, films, documentaries, and live news.
+- [Crave](https://www.crave.ca/) — Bell Media's flagship Canadian streaming service carrying HBO, Max, and Canadian originals.
+- [RedFlagDeals](https://www.redflagdeals.com/) — Canada's largest community-driven deal, coupon, price-error, and personal finance forum.
+- [Road511](https://road511.com/) — Unified live traffic, road-condition, border, and incident map/API covering all 13 Canadian provinces and territories alongside US jurisdictions.
+- [FCAC Budget Planner (Canada.ca)](https://itools-ioutils.fcac-acfc.gc.ca/BP-PB/budget-planner) — Financial Consumer Agency of Canada interactive budget and goal calculator.
+- [StatsCan Personal Inflation Calculator](https://www150.statcan.gc.ca/n1/pub/71-607-x/71-607-x2020015-eng.htm) — Statistics Canada tool to estimate how inflation impacts your personal spending basket.
+- [Canada.ca](https://www.canada.ca/) — Official portal of the Government of Canada for CRA taxes, passports, immigration (IRCC), and federal benefits.
+- [Rocky Mountaineer](https://www.rockymountaineer.com/) — Luxury glass-dome sightseeing train routes through the Canadian Rockies.
+
+[↑ Back to Top](#one-nomad)
 
 ## Cell Phone and MVNO Plans
 
