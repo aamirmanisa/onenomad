@@ -1659,6 +1659,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Zazzle](https://www.zazzle.com/) — Customizable gifts, invitations, apparel, and home goods.
 - [Moo](https://www.moo.com/) — Premium custom business cards, stationery, notebooks, and branded packaging.
 - [StickerApp](https://stickerapp.com/) — Custom die-cut stickers in holographic, glitter, clear, and heavy-duty vinyl finishes.
+- [COMDA](https://www.comda.com/) — North American promotional products supplier specializing in custom-imprinted calendars, branded apparel, drinkware, and corporate swag.   
 - [StickerGiant](https://www.stickergiant.com/) — Custom roll labels, kiss-cut stickers, and fast-turnaround branded decals.
 - [Packlane](https://packlane.com/) — Online 3D configurator for custom-printed mailer boxes and retail packaging.
 - [Noissue](https://noissue.co/) — Eco-friendly custom tissue paper, compostable mailers, stamps, and packaging tape.
@@ -2492,6 +2493,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [NGINX](https://github.com/nginx/nginx) — Official open-source repository for the high-performance web server and reverse proxy.
 - [Scrcpy](https://github.com/Genymobile/scrcpy) — Display and control Android devices from your desktop via USB or TCP/IP with zero root.
 - [Ventoy](https://github.com/ventoy/Ventoy) — Open-source multiboot USB creator that boots ISO files directly without reformatting.
+- [SurfSense](https://github.com/MODSetter/SurfSense) — Air-gapped, open-source NotebookLM alternative for privately researching, transforming, and editing confidential documents locally with AI.  
 - [fzf](https://github.com/junegunn/fzf) — Blazing-fast general-purpose command-line fuzzy finder.
 - [ripgrep](https://github.com/BurntSushi/ripgrep) — Ultra-fast Rust line-oriented regex search tool respecting .gitignore.
 - [Neovim](https://github.com/neovim/neovim) — Hyperextensible, Lua-scriptable Vim-based terminal text editor.
@@ -4628,6 +4630,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Rough Country](https://www.roughcountry.com/) — Suspension lift kits, shocks, and off-road truck/Jeep accessories.
 - [LINE-X](https://www.linex.com/) — Heavy-duty spray-on truck bedliners and protective coatings.
 - [TRICO](https://www.tricoproducts.com/) — OEM and replacement windshield wiper blades.
+- [ADRO](https://adro.com/) — CFD-tested carbon fiber aerodynamic body kits, wings, and diffusers engineered by former F1 and OEM automotive designers.   
 - [Mosko Moto](https://moskomoto.com/) — Rugged soft luggage, panniers, and apparel for adventure motorcycles.
 
 ### Repair, Specs & Automotive Resources
