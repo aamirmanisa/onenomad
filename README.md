@@ -330,6 +330,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Payload CMS](https://payloadcms.com/) — Open-source Next.js headless CMS and application framework.
 - [MedusaJS](https://medusajs.com/) — Open-source headless e-commerce platform.
 - [PartyKit](https://www.partykit.io/) — Platform for adding realtime multiplayer features (works with Yjs, Automerge, and tldraw).
+- [crates.io](https://crates.io/) — Official Rust community package registry for discovering, downloading, and publishing Rust libraries (crates).   
 - [Deno](https://deno.com/) — Secure-by-default JavaScript and TypeScript runtime with built-in tooling.
 - [Bun](https://bun.sh/) — All-in-one JavaScript/TypeScript runtime, bundler, test runner, and package manager.
 - [uv](https://docs.astral.sh/uv/) — Ultra-fast Python package, virtual environment, and project manager written in Rust by Astral.
@@ -552,6 +553,9 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Cursor](https://www.cursor.com/) — AI-powered code editor.
 - [GitHub Copilot](https://github.com/features/copilot) — AI pair programmer integrated into IDEs.
 - [Cline](https://cline.bot/) — Autonomous AI coding agent inside your editor.
+- [LifeOS](https://github.com/danielmiessler/LifeOS) — Daniel Miessler's open-source personal AI infrastructure and life operating system framework.
+- [OpenBrowser](https://github.com/billy-enrizky/openbrowser-ai) — Open-source AI browser automation framework combining direct Chrome DevTools Protocol (CDP), a Python CodeAgent, and MCP server support.   
+- [Herdr](https://herdr.dev/) — Developer tool for managing and orchestrating workflows/agents.   
 - [OpenCode](https://opencode.ai/) — Open-source AI coding agent.
 - [Blackbox AI](https://www.blackbox.ai/) — AI code generation and coding assistant.
 - [Google Jules](https://jules.google/) — Google's asynchronous AI coding agent.
@@ -1596,6 +1600,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Silver Gold Bull](https://silvergoldbull.com/) — North American precious metals dealer for bullion and collectibles.
 - [Bullion Trading LLC](https://bulliontradingllc.com/) — New York precious metals dealer for gold and silver bullion.
 - [MTB Metals](https://www.mtbmetals.com/) — Institutional precious metals wholesale distributor (Manfra, Tordella & Brookes).
+- [FindBullionDeals](https://findbulliondeals.com/) — Free, independent, community-driven tracker for finding gold and silver bullion at spot price and low premiums with zero dealer commissions.    
 - [Sigma Metalytics](https://www.sigmametalytics.com/) — Electronic precious metal verifiers for testing gold and silver authenticity.
 - [Coin USA](https://www.coin-usa.com/) — Custom-minted challenge coins, medallions, and tokens.
 
@@ -2546,6 +2551,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Persol](https://www.persol.com/usa) — Heritage Italian handcrafted sunglasses.
 - [Gentle Monster](https://www.gentlemonster.com/) — Avant-garde South Korean eyewear brand dominating global acetate and statement sunglasses.
 - [Maui Jim](https://www.mauijim.com/) — Hawaiian polarized sunglasses prized for PolarizedPlus2 glass lenses and glare reduction.
+- [Quay](https://www.quay.com/) — Australian eyewear brand known for accessible, trend-forward sunglasses, blue-light glasses, and prescription frames.   
 - [Randolph Engineering](https://www.randolphusa.com/) — Heritage Massachusetts maker of mil-spec aviation sunglasses worn by US military pilots.
 - [Serengeti](https://www.serengeti-eyewear.com/) — Italian luxury eyewear specializing in photochromic mineral-glass driving lenses.
 - [Revo](https://revo.com/) — High-contrast polarized performance sunglasses built on NASA-derived lens coatings.
@@ -2631,6 +2637,9 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 
 ## Home
+
+### Appliances     
+- [Speed Queen](https://speedqueen.com/) — Commercial-grade American washing machines and dryers built with heavy-duty metal components for multi-decade BIFL longevity.        
 
 ### Security Cameras
 - [Ubiquiti UniFi Protect](https://ui.com/us/en) — Local-storage, subscription-free prosumer security cameras and NVR systems.
@@ -2830,6 +2839,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ### E-Commerce, Resale & Proxy Shopping
 - [Rakuten Ichiba](https://www.rakuten.co.jp/) — Japan's largest e-commerce marketplace and points ecosystem hosting thousands of official domestic stores.
+- [Japan Recs — Shopping Finds](https://japan.allstarsteven.com/products/) — Curated Japan shopping guide covering konbini foods, Donki finds, drugstore staples, and travel cheat sheets.    
 - [Amazon Japan](https://www.amazon.co.jp/) — English-friendly Japanese Amazon storefront with fast domestic delivery and international shipping on select goods.
 - [Mercari Japan](https://jp.mercari.com/) — Japan's dominant peer-to-peer marketplace for secondhand fashion, collectibles, cameras, and gaming.
 - [ZOZOTOWN](https://zozo.jp/) — Japan's largest online fashion mall carrying hundreds of domestic Tokyo and streetwear labels.
@@ -2974,6 +2984,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Hyprland](https://hypr.land/) — Dynamic tiling Wayland compositor known for smooth animations and customization.
 - [Niri](https://github.com/niri-wm/niri) — Scrollable-tiling Wayland compositor for Linux.
 - [Dank Linux](https://danklinux.com/) — Wayland desktop shell suite (DankMaterialShell) and dotfiles installer for Hyprland and Niri.
+- [Quickshell](https://quickshell.org/) — Flexible QtQuick-based toolkit for building custom Linux desktop shells, status bars, and widgets on Wayland and X11.     
 - [Nicotine+](https://nicotine-plus.org/) — Open-source graphical client for the Soulseek peer-to-peer file sharing network.
 - [SpotX-Bash](https://github.com/SpotX-Official/SpotX-Bash) — Ad-blocker and customization patch for the Spotify Linux and macOS desktop client.
 - [Fedora](https://fedoraproject.org/) — Cutting-edge, rock-solid community Linux distribution sponsored by Red Hat.
@@ -3158,6 +3169,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Stremio](https://www.stremio.com/) — Cross-platform media center app powered by community addons.
 - [Stremio Addons](https://stremio-addons.com/) — Community directory of Stremio addons.
 - [Torrentio](https://torrentio.strem.fun/configure) — Popular Stremio addon for streaming movies and TV via torrents/debrid.
+- [CNCVerse Bridge](https://cncverse.dpdns.org/#sources) — Stremio addon for streaming movies, TV series, live sports, and anime.    
 - [Orion](https://5a0d1888fa64-orion.baby-beamup.club/configure) — Cached link indexer addon for Stremio.
 - [Debridio](https://debridio.com/) — Enhances Stremio with streamlined debrid service integration.
 - [USA TV](https://stremio-addons.com/usa-tv.html) — Live US TV channels addon for Stremio.
@@ -3808,6 +3820,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [AutoHotkey](https://www.autohotkey.com/) — Free, open-source Windows scripting language for custom hotkeys, text expansion, and automation.
 - [Espanso](https://espanso.org/) — Open-source, cross-platform privacy-first text expander written in Rust.
 - [ShareX](https://getsharex.com/) — Free, open-source Windows power-user screenshot, screen recorder, and automated upload toolkit.
+- [OpenDisplay](https://opendisplay.app/) — Free, open-source app for using an iPad or iPhone as a second Mac monitor over USB or Wi-Fi, including older hardware without Sidecar.    
 - [RealVNC](https://www.realvnc.com/en/) — Cross-platform remote desktop access software.
 - [Ioun](https://ioun.it/) — Productivity web workspace.
 
