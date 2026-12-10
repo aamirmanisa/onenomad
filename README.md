@@ -310,6 +310,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [shadcn/ui](https://ui.shadcn.com/) — Accessible, copy-and-paste React component library built with Tailwind CSS.
 - [MapCN](https://www.mapcn.dev/) — Interactive map components for React and Next.js.
 - [Astro](https://astro.build/) — Content-focused web framework shipping zero JavaScript by default with Islands architecture.
+- [OpenUI](https://www.openui.com/) — Open-source standard and infrastructure for generative UI, letting AI apps and agents respond with interactive components using your own design system.
 - [Svelte](https://svelte.dev/) — Compiler-driven frontend framework for building fast, reactive web apps with minimal boilerplate.
 - [HTMX](https://htmx.org/) — Lightweight library bringing AJAX, WebSockets, and transitions directly to HTML attributes.
 - [Tailwind CSS](https://tailwindcss.com/) — Utility-first CSS framework for rapid custom UI styling.
@@ -330,6 +331,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Payload CMS](https://payloadcms.com/) — Open-source Next.js headless CMS and application framework.
 - [MedusaJS](https://medusajs.com/) — Open-source headless e-commerce platform.
 - [PartyKit](https://www.partykit.io/) — Platform for adding realtime multiplayer features (works with Yjs, Automerge, and tldraw).
+- [Elasticsearch](https://github.com/elastic/elasticsearch) — Open-source distributed RESTful search, vector database, and analytics engine for real-time full-text search and observability.  
 - [crates.io](https://crates.io/) — Official Rust community package registry for discovering, downloading, and publishing Rust libraries (crates).   
 - [Deno](https://deno.com/) — Secure-by-default JavaScript and TypeScript runtime with built-in tooling.
 - [Bun](https://bun.sh/) — All-in-one JavaScript/TypeScript runtime, bundler, test runner, and package manager.
@@ -554,6 +556,8 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [GitHub Copilot](https://github.com/features/copilot) — AI pair programmer integrated into IDEs.
 - [Cline](https://cline.bot/) — Autonomous AI coding agent inside your editor.
 - [LifeOS](https://github.com/danielmiessler/LifeOS) — Daniel Miessler's open-source personal AI infrastructure and life operating system framework.
+- [ARTEX](https://artex.lol/) — Open-source autonomous pentesting console for AI security agents with planner/worker orchestration, MCP support, and human approval gates.
+- [Decepticon](https://github.com/BitterSecurity/Decepticon) — Open-source autonomous AI red-team hacking agent executing multi-stage attack chains inside isolated Kali Linux Docker sandboxes.  
 - [OpenBrowser](https://github.com/billy-enrizky/openbrowser-ai) — Open-source AI browser automation framework combining direct Chrome DevTools Protocol (CDP), a Python CodeAgent, and MCP server support.   
 - [Herdr](https://herdr.dev/) — Developer tool for managing and orchestrating workflows/agents.   
 - [OpenCode](https://opencode.ai/) — Open-source AI coding agent.
@@ -597,6 +601,8 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Skills.sh](https://www.skills.sh/) — Open agent skills directory.
 - [SkillsMP](https://skillsmp.com/) — Agent skills marketplace for Claude and ChatGPT.
 - [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) — Open standard for connecting AI agents and assistants to external tools, files, and APIs.
+- [Hindsight](https://hindsight.ai/oss/) — Open-source long-term memory system for AI agents (`retain`, `recall`, `reflect`) with temporal reasoning and entity linking across Claude Code, Cursor, Hermes, and OpenClaw.
+- [Obsidian Skills](https://github.com/obsidianmd/obsidian-skills) — Official open-source Agent Skills pack teaching AI agents to read, edit, and manage Obsidian vaults, Bases, and JSON Canvas files.   
 - [beacon.sh](https://beacon.sh/) — Open-source self-improving memory layer for AI coding agents.
 - [Agent37](https://www.agent37.com/skills?minStars=10) — Rated directory of AI agent skills.
 - [Awesome Claude Code Subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) — 100+ specialized Claude Code subagent definitions.
@@ -618,6 +624,8 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [OpenAI](https://openai.com/) — AI research and deployment company behind GPT models.
 - [Hugging Face](https://huggingface.co/) — Open-source AI community, model hub, and datasets.
 - [Ollama](https://ollama.com/) — The standard local runtime for downloading and running open-weight LLMs on macOS, Linux, and Windows.
+- [Magnitude](https://magnitude.dev/) — Open-source local LLM inference engine that auto-tunes kernels to your hardware and streams MoE models across GPU, RAM, and SSD.
+- [Locally Uncensored](https://locallyuncensored.com/) — Free, open-source all-in-one desktop AI studio combining local chat, a coding agent, and ComfyUI image/video generation with no Docker or terminal required.   
 - [LM Studio](https://lmstudio.ai/) — Polished desktop app for discovering, running, and serving local LLMs offline.
 - [Open WebUI](https://openwebui.com/) — Self-hosted, extensible ChatGPT-style frontend for Ollama and OpenAI-compatible APIs.
 - [OpenRouter](https://openrouter.ai/) — Unified API gateway routing across hundreds of frontier and open-weight models.
@@ -3162,6 +3170,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [TVpass](https://tvpass.org/) — Live TV channel streaming.
 - [DaddyLive](https://daddylivehd.sx/24-7-channels.php) — 24/7 live TV and sports channels.
 - [IPTV Web](https://iptv-web.app/US/) — Browser-based US IPTV player.
+- [i.mjh.nz](https://i.mjh.nz/) — Free, auto-updated directory of M3U8 IPTV playlists and XMLTV EPG guide files maintained by Matt Huisman for Kodi, TiviMate, and IPTV players.    
 - [123TV](https://123tv.live/) — Live US cable TV streams.
 - [Famelack TV](https://famelack.com/) — Online live TV streaming.
 
