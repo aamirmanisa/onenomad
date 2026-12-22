@@ -1,0 +1,81 @@
+name: Check README
+
+on:
+  push:
+    branches: [main]
+    paths: ["README.md", ".github/workflows/check-readme.yml"]
+  pull_request:
+    paths: ["README.md", ".github/workflows/check-readme.yml"]
+
+jobs:
+  validate-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validate markdown links, anchors, and formatting
+        run: |
+          python3 - <<'PY'
+          import re, sys
+          from collections import defaultdict
+
+          with open("README.md", "r", encoding="utf-8") as f:
+              raw = f.read()
+          lines = raw.splitlines()
+          errors = []
+
+          def slugify(text):
+              s = text.lower()
+              s = re.sub(r"`|\*\*|\*|__|_", "", s)
+              s = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", s)
+              s = re.sub(r"[^\w\s-]", "", s, flags=re.U)
+              s = re.sub(r"\s+", "-", s.strip())
+              return s
+
+          headings = []
+          for i, line in enumerate(lines, 1):
+              m = re.match(r"^(#{1,6})\s+(.*)$", line)
+              if m:
+                  headings.append((i, len(m.group(1)), m.group(2).strip()))
+
+          anchors = set()
+          seen_slugs = defaultdict(int)
+          for _, _, txt in headings:
+              sl = slugify(txt)
+              anchors.add(f"{sl}-{seen_slugs[sl]}" if seen_slugs[sl] else sl)
+              seen_slugs[sl] += 1
+
+          h2_count = sum(1 for _, lvl, _ in headings if lvl == 2)
+          m_hdr = re.search(r"organized into (\d+) categories", raw)
+          if m_hdr and int(m_hdr.group(1)) != h2_count:
+              errors.append(f"L2: header claims {m_hdr.group(1)} categories, found {h2_count} H2 headings")
+
+          for i, line in enumerate(lines, 1):
+              if line != line.rstrip():
+                  errors.append(f"L{i}: trailing whitespace")
+              for m in re.finditer(r"\[([^\]]*)\]\(([^)]*)\)", line):
+                  text, url = m.group(1), m.group(2).strip()
+                  if not text.strip():
+                      errors.append(f"L{i}: empty link text for {url}")
+                  if not url:
+                      errors.append(f"L{i}: empty URL for [{text}]")
+                  elif url.startswith("#"):
+                      if url[1:].lower() not in anchors:
+                          errors.append(f"L{i}: broken internal anchor {url}")
+                  elif url.startswith("http://"):
+                      errors.append(f"L{i}: non-HTTPS URL {url}")
+                  elif not re.match(r"^https://", url):
+                      errors.append(f"L{i}: invalid URL scheme {url}")
+                  elif "(" in url:
+                      errors.append(f"L{i}: unescaped '(' in URL {url}")
+                  elif "chrome.google.com/webstore/" in url:
+                      errors.append(f"L{i}: legacy Chrome Web Store URL {url}")
+
+          if errors:
+              print(f"Found {len(errors)} issue(s):")
+              for e in errors[:50]:
+                  print(" -", e)
+              sys.exit(1)
+
+          print(f"README.md passed all checks ({len(lines)} lines, {h2_count} categories).")
+          PY

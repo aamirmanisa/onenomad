@@ -1,5 +1,5 @@
 # One Nomad
-One Nomad is a curated directory of the internet's best websites, tools, apps, and brands—organized into 92 categories spanning AI, software, finance, travel, tech, and everyday life.
+One Nomad is a curated directory of the internet's best websites, tools, apps, and brands—organized into 93 categories spanning AI, software, finance, travel, tech, and everyday life.
 
 ❓ [Suggestions and Feedback](https://docs.google.com/forms/d/e/1FAIpQLSftS-21R9QOYEZi1phnTvqxf0--9lWGTgvYrYh7hjnqTY7PNQ/viewform?usp=preview)
 
@@ -23,7 +23,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [🌍 Browser and Extensions](#browser-and-extensions)
 - [📈 Business](#business)
 - [🛍️ Buyer Clubs](#buyer-clubs)
-- [🇨🇦 Canada](#canada)  
+- [🇨🇦 Canada](#canada)
 - [📱 Cell Phone and MVNO Plans](#cell-phone-and-mvno-plans)
 - [🇨🇳 China](#china)
 - [💳 Credit Cards](#credit-cards)
@@ -100,7 +100,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [🌎 World Data](#world-data)
 
 
-
 ## Accounting and Budget
 
 ### Personal Finance & Budgeting
@@ -109,13 +108,12 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Quicken](https://www.quicken.com/) — Personal finance, budgeting, and bill management software.
 - [Budget Tracking Spreadsheet Tool](https://themeasureofaplan.com/budget-tracking-tool/) — Free, customizable personal budget and expense tracking spreadsheet.
 - [PocketGuard](https://pocketguard.com/) — Personal budget tracker focused on showing how much spendable cash is left after bills.
-- [Actual Budget](https://actualbudget.org/) — Local-first, open-source personal finance and envelope budgeting app with optional self-hosted sync.  
+- [Actual Budget](https://actualbudget.org/) — Local-first, open-source personal finance and envelope budgeting app with optional self-hosted sync.
 - [Rocket Money](https://www.rocketmoney.com/) — Recurring subscription tracker, bill negotiator, and spending monitor.
 - [Quicken Simplifi](https://www.quicken.com/products/simplifi/) — Real-time spending plan, projected cash flow, and investment tracking.
 - [EveryDollar](https://www.ramseysolutions.com/ramseyplus/everydollar) — Zero-based monthly budgeting app by Ramsey Solutions.
 - [YNAB (You Need A Budget)](https://www.ynab.com/) — Zero-based envelope budgeting app with a large personal finance community.
 - [Copilot Money](https://copilot.money/) — Design-forward personal finance, budgeting, and investment tracker for Apple devices.
-- [Actual Budget](https://actualbudget.org/) — Open-source, local-first envelope budgeting app and free YNAB alternative.
 - [Lunch Money](https://lunchmoney.app/) — Indie multi-currency personal finance and budgeting web app with API support.
 - [Tiller](https://www.tillerhq.com/) — Automated daily bank feeds piped straight into Google Sheets and Excel templates.
 - [Firefly III](https://www.firefly-iii.org/) — Free, open-source, self-hosted double-entry personal finance manager.
@@ -139,7 +137,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [FreeAgent](https://www.freeagent.com/) — Cloud accounting software tailored to freelancers and UK/US small businesses.
 - [NetSuite](https://www.netsuite.com/) — Cloud ERP and enterprise accounting platform by Oracle.
 
-[↑ Back to Top](#one-nomad)     
+[↑ Back to Top](#one-nomad)
 
 ## Africa
 
@@ -302,7 +300,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Windsurf](https://windsurf.com/) — AI-powered code editor and SWE-1 software engineering models *(formerly Codeium)*.
 - [Ghostty](https://ghostty.org/) — Fast, GPU-accelerated, native cross-platform terminal emulator by Mitchell Hashimoto.
 - [Rmux](https://rmux.app/) — Lightweight, GPU-rendered open-source terminal workspace written in Rust on top of Ghostty's terminal engine.
-- [Zed](https://zed.dev/) — High-performance, collaborative code editor written in Rust with built-in AI assistance.   
+- [Zed](https://zed.dev/) — High-performance, collaborative code editor written in Rust with built-in AI assistance.
 - [Kiro](https://kiro.dev/) — Agentic AI IDE for spec-driven software development.
 - [Visual Studio](https://visualstudio.microsoft.com/) — Microsoft's full-featured IDE for .NET, C++, and web development.
 - [Firebase Studio](https://firebase.studio/) — Cloud-based AI development workspace *(formerly Google Project IDX)*.
@@ -312,9 +310,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [shadcn/ui](https://ui.shadcn.com/) — Accessible, copy-and-paste React component library built with Tailwind CSS.
 - [MapCN](https://www.mapcn.dev/) — Interactive map components for React and Next.js.
 - [Astro](https://astro.build/) — Content-focused web framework shipping zero JavaScript by default with Islands architecture.
-- [Zed](https://zed.dev/) — High-performance, collaborative code editor written in Rust with built-in AI assistance.
-- [Ghostty](https://github.com/ghostty-org/ghostty) — Fast, GPU-accelerated, native cross-platform terminal emulator.
-- [Lazygit](https://lazygit.dev/) — Lightweight terminal UI for managing Git commits, branches, rebases, and stashes.  
+- [Lazygit](https://lazygit.dev/) — Lightweight terminal UI for managing Git commits, branches, rebases, and stashes.
 - [OpenUI](https://www.openui.com/) — Open-source standard and infrastructure for generative UI, letting AI apps and agents respond with interactive components using your own design system.
 - [Svelte](https://svelte.dev/) — Compiler-driven frontend framework for building fast, reactive web apps with minimal boilerplate.
 - [HTMX](https://htmx.org/) — Lightweight library bringing AJAX, WebSockets, and transitions directly to HTML attributes.
@@ -334,13 +330,12 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Vercel](https://vercel.com/) — Frontend cloud and deployment platform for web apps.
 - [Firebase](https://firebase.google.com/) — Google's backend-as-a-service platform for web and mobile apps.
 - [Payload CMS](https://payloadcms.com/) — Open-source Next.js headless CMS and application framework.
-- [MedusaJS](https://medusajs.com/) — Open-source headless e-commerce platform.
 - [PartyKit](https://www.partykit.io/) — Platform for adding realtime multiplayer features (works with Yjs, Automerge, and tldraw).
 - [ClickHouse](https://clickhouse.com/) — Fast, open-source column-oriented SQL database built for real-time analytics and observability workloads.
 - [Medusa](https://medusajs.com/) — Open-source headless commerce platform for building customizable online stores with Node.js and TypeScript.
-- [Dub](https://dub.co/) — Open-source link management and attribution platform for branded short links and conversion tracking.   
-- [Elasticsearch](https://github.com/elastic/elasticsearch) — Open-source distributed RESTful search, vector database, and analytics engine for real-time full-text search and observability.  
-- [crates.io](https://crates.io/) — Official Rust community package registry for discovering, downloading, and publishing Rust libraries (crates).   
+- [Dub](https://dub.co/) — Open-source link management and attribution platform for branded short links and conversion tracking.
+- [Elasticsearch](https://github.com/elastic/elasticsearch) — Open-source distributed RESTful search, vector database, and analytics engine for real-time full-text search and observability.
+- [crates.io](https://crates.io/) — Official Rust community package registry for discovering, downloading, and publishing Rust libraries (crates).
 - [Deno](https://deno.com/) — Secure-by-default JavaScript and TypeScript runtime with built-in tooling.
 - [Bun](https://bun.sh/) — All-in-one JavaScript/TypeScript runtime, bundler, test runner, and package manager.
 - [uv](https://docs.astral.sh/uv/) — Ultra-fast Python package, virtual environment, and project manager written in Rust by Astral.
@@ -550,7 +545,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Xiaomi MiMo Studio](https://aistudio.xiaomimimo.com/) — Interactive studio for testing Xiaomi's MiMo language, multimodal, and voice models.
 - [Google Gemini](https://gemini.google.com/) — Google's flagship multimodal AI assistant across search, Workspace, and coding.
 - [NotebookLM](https://notebooklm.google.com/) — Google's source-grounded AI research workspace with Audio Overviews and document synthesis.
-- [Open Notebook](https://www.open-notebook.ai/) — Open-source, self-hostable alternative to NotebookLM for researching and chatting with your documents.   
+- [Open Notebook](https://www.open-notebook.ai/) — Open-source, self-hostable alternative to NotebookLM for researching and chatting with your documents.
 - [DeepSeek](https://www.deepseek.com/) — Frontier open-weight reasoning and conversational AI models.
 - [Microsoft Copilot](https://copilot.microsoft.com/) — Microsoft's AI assistant across web and Windows/Office.
 - [Kimi](https://www.kimi.com/en) — Long-context AI assistant and K2 thinking models by Moonshot AI.
@@ -566,11 +561,11 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Cline](https://cline.bot/) — Autonomous AI coding agent inside your editor.
 - [LifeOS](https://github.com/danielmiessler/LifeOS) — Daniel Miessler's open-source personal AI infrastructure and life operating system framework.
 - [Dify](https://github.com/langgenius/dify) — Open-source LLM app development and agent workflow orchestration platform.
-- [Universal Brain](https://github.com/facebookresearch/universal-brain) — Meta FAIR open-source research repository.  
+- [Universal Brain](https://github.com/facebookresearch/universal-brain) — Meta FAIR open-source research repository.
 - [ARTEX](https://artex.lol/) — Open-source autonomous pentesting console for AI security agents with planner/worker orchestration, MCP support, and human approval gates.
-- [Decepticon](https://github.com/BitterSecurity/Decepticon) — Open-source autonomous AI red-team hacking agent executing multi-stage attack chains inside isolated Kali Linux Docker sandboxes.  
-- [OpenBrowser](https://github.com/billy-enrizky/openbrowser-ai) — Open-source AI browser automation framework combining direct Chrome DevTools Protocol (CDP), a Python CodeAgent, and MCP server support.   
-- [Herdr](https://herdr.dev/) — Developer tool for managing and orchestrating workflows/agents.   
+- [Decepticon](https://github.com/BitterSecurity/Decepticon) — Open-source autonomous AI red-team hacking agent executing multi-stage attack chains inside isolated Kali Linux Docker sandboxes.
+- [OpenBrowser](https://github.com/billy-enrizky/openbrowser-ai) — Open-source AI browser automation framework combining direct Chrome DevTools Protocol (CDP), a Python CodeAgent, and MCP server support.
+- [Herdr](https://herdr.dev/) — Developer tool for managing and orchestrating workflows/agents.
 - [OpenCode](https://opencode.ai/) — Open-source AI coding agent.
 - [Blackbox AI](https://www.blackbox.ai/) — AI code generation and coding assistant.
 - [Google Jules](https://jules.google/) — Google's asynchronous AI coding agent.
@@ -613,7 +608,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [SkillsMP](https://skillsmp.com/) — Agent skills marketplace for Claude and ChatGPT.
 - [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) — Open standard for connecting AI agents and assistants to external tools, files, and APIs.
 - [Hindsight](https://hindsight.ai/oss/) — Open-source long-term memory system for AI agents (`retain`, `recall`, `reflect`) with temporal reasoning and entity linking across Claude Code, Cursor, Hermes, and OpenClaw.
-- [Obsidian Skills](https://github.com/obsidianmd/obsidian-skills) — Official open-source Agent Skills pack teaching AI agents to read, edit, and manage Obsidian vaults, Bases, and JSON Canvas files.   
+- [Obsidian Skills](https://github.com/obsidianmd/obsidian-skills) — Official open-source Agent Skills pack teaching AI agents to read, edit, and manage Obsidian vaults, Bases, and JSON Canvas files.
 - [beacon.sh](https://beacon.sh/) — Open-source self-improving memory layer for AI coding agents.
 - [Agent37](https://www.agent37.com/skills?minStars=10) — Rated directory of AI agent skills.
 - [Awesome Claude Code Subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) — 100+ specialized Claude Code subagent definitions.
@@ -635,11 +630,10 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [OpenAI](https://openai.com/) — AI research and deployment company behind GPT models.
 - [Hugging Face](https://huggingface.co/) — Open-source AI community, model hub, and datasets.
 - [Ollama](https://ollama.com/) — The standard local runtime for downloading and running open-weight LLMs on macOS, Linux, and Windows.
-- [Open WebUI](https://openwebui.com/) — Self-hosted, extensible ChatGPT-style web interface for Ollama and OpenAI-compatible APIs.   
+- [Open WebUI](https://openwebui.com/) — Self-hosted, extensible ChatGPT-style web interface for Ollama and OpenAI-compatible APIs.
 - [Magnitude](https://magnitude.dev/) — Open-source local LLM inference engine that auto-tunes kernels to your hardware and streams MoE models across GPU, RAM, and SSD.
-- [Locally Uncensored](https://locallyuncensored.com/) — Free, open-source all-in-one desktop AI studio combining local chat, a coding agent, and ComfyUI image/video generation with no Docker or terminal required.   
+- [Locally Uncensored](https://locallyuncensored.com/) — Free, open-source all-in-one desktop AI studio combining local chat, a coding agent, and ComfyUI image/video generation with no Docker or terminal required.
 - [LM Studio](https://lmstudio.ai/) — Polished desktop app for discovering, running, and serving local LLMs offline.
-- [Open WebUI](https://openwebui.com/) — Self-hosted, extensible ChatGPT-style frontend for Ollama and OpenAI-compatible APIs.
 - [OpenRouter](https://openrouter.ai/) — Unified API gateway routing across hundreds of frontier and open-weight models.
 - [GoModel](https://gomodel.enterpilot.io/) — Open-source AI gateway and LiteLLM alternative with virtual model routing.
 - [MiroThinker](https://github.com/MiroMindAI/MiroThinker) — Open-source deep-research reasoning model.
@@ -779,10 +773,10 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 [↑ Back to Top](#one-nomad)
 
 
-## Audio and Music         
+## Audio and Music
 
 - [Music Assistant](https://www.music-assistant.io/) — Open-source music library manager and player for streaming to smart speakers, widely paired with Home Assistant.
-- [Blanket](https://github.com/rafaelmardojai/blanket) — Open-source ambient sound player for Linux to improve focus and block background noise.    
+- [Blanket](https://github.com/rafaelmardojai/blanket) — Open-source ambient sound player for Linux to improve focus and block background noise.
 
 ### Audio Production, Editing & AI
 - [FL Studio (Image-Line)](https://www.image-line.com/) — Full-featured digital audio workstation (DAW) for music production.
@@ -846,7 +840,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Y2Mate](https://y2mate.is/) — Online YouTube to MP4 and MP3 downloader.
 
 [↑ Back to Top](#one-nomad)
-  
+
 
 ## Aviation and Vessel Tracker
 
@@ -943,8 +937,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [EWG Skin Deep](https://www.ewg.org/skindeep/) — Public safety database rating 100,000+ cosmetics and personal care products for toxicity.
 - [Panasonic Nanoe Salon Hair Dryer (EH-ANA6HN)](https://www.amazon.com/Panasonic-Quick-Dry-Oscillating-Attachment-EH-ANA6HN/dp/B0CCGHXNGX) — 1875W hair dryer with nanoe moisture-infusing technology and oscillating quick-dry nozzle.
 
-[↑ Back to Top](#one-nomad)    
-
+[↑ Back to Top](#one-nomad)
 
 
 ## Bed
@@ -1008,7 +1001,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 [↑ Back to Top](#one-nomad)
 
 
-
 ## Bioscience
 
 - [Colossal Biosciences](https://colossal.com/) — Biotechnology and genetic engineering company working on de-extinction and species conservation.
@@ -1045,7 +1037,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Endpoints News](https://endpts.com/) — Breaking news and analysis on global biotech R&D and clinical trials.
 
 [↑ Back to Top](#one-nomad)
-
 
 
 ## Books
@@ -1123,7 +1114,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Zen Browser](https://zen-browser.app/) — Privacy-focused, open-source Firefox-based browser with vertical tabs.
 
 ### Browser Extensions
-- [AdGuard](https://chrome.google.com/webstore/detail/adguard-adblocker/bgnkhhnnamicmpeenaelnjfhikgbkllg) — Ad blocker and tracker protection extension.
+- [AdGuard](https://chromewebstore.google.com/detail/adguard-adblocker/bgnkhhnnamicmpeenaelnjfhikgbkllg) — Ad blocker and tracker protection extension.
 - [uBlock Origin](https://ublockorigin.com/) — Gold-standard open-source content blocker and privacy browser extension.
 - [SponsorBlock](https://sponsor.ajay.app/) — Crowdsourced extension that automatically skips sponsored segments, intros, and outros on YouTube.
 - [Privacy Badger](https://privacybadger.org/) — EFF's extension that automatically learns to block invisible trackers.
@@ -1144,7 +1135,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [OneTab](https://www.one-tab.com/) — Collapses dozens of open tabs into a single list to save memory.
 - [LanguageTool](https://languagetool.org/) — Open-source, privacy-friendly multilingual grammar and style checker replacing Grammarly.
 - [Wappalyzer](https://www.wappalyzer.com/) — Instant browser extension revealing the CMS, frameworks, and analytics stack behind any site.
-- [Grammarly](https://chrome.google.com/webstore/detail/grammarly-grammar-checker/kbfnbcaeplbcioakkpcpgfkobkghlhen) — Grammar checker and AI writing assistant extension.
+- [Grammarly](https://chromewebstore.google.com/detail/grammarly-grammar-checker/kbfnbcaeplbcioakkpcpgfkobkghlhen) — Grammar checker and AI writing assistant extension.
 
 ### Search Tools
 - [Redditle](https://redditle.com/) — Dedicated Reddit-only search engine.
@@ -1257,11 +1248,10 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Quo](https://www.quo.com/) — Collaborative business phone system for startups and small teams *(formerly OpenPhone)*.
 - [Clay (Personal CRM)](https://clay.earth/) — Personal and professional CRM for managing relationships.
 - [Dex](https://getdex.com/) — Personal CRM for keeping track of contacts and follow-ups.
-- [Zapier](https://zapier.com/) — No-code automation platform connecting thousands of web apps and workflows.
 - [Activepieces](https://github.com/activepieces/activepieces) — Open-source, self-hostable no-code automation alternative to Zapier.
 - [Twenty](https://github.com/twentyhq/twenty) — Modern open-source CRM built as a customizable alternative to Salesforce.
 - [Invoice Ninja](https://github.com/invoiceninja/invoiceninja) — Open-source invoicing, quoting, expense tracking, and client billing platform.
-- [Metabase](https://www.metabase.com/) — Open-source business intelligence and analytics tool for querying data and building dashboards.    
+- [Metabase](https://www.metabase.com/) — Open-source business intelligence and analytics tool for querying data and building dashboards.
 - [Tally](https://tally.so/) — Simple, free, Notion-style online form builder.
 - [Odoo](https://www.odoo.com/) — Open-source suite of business apps spanning ERP, accounting, CRM, inventory, and e-commerce.
 - [Gusto](https://gusto.com/) — Full-service small business payroll, benefits, and HR platform.
@@ -1628,7 +1618,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Silver Gold Bull](https://silvergoldbull.com/) — North American precious metals dealer for bullion and collectibles.
 - [Bullion Trading LLC](https://bulliontradingllc.com/) — New York precious metals dealer for gold and silver bullion.
 - [MTB Metals](https://www.mtbmetals.com/) — Institutional precious metals wholesale distributor (Manfra, Tordella & Brookes).
-- [FindBullionDeals](https://findbulliondeals.com/) — Free, independent, community-driven tracker for finding gold and silver bullion at spot price and low premiums with zero dealer commissions.    
+- [FindBullionDeals](https://findbulliondeals.com/) — Free, independent, community-driven tracker for finding gold and silver bullion at spot price and low premiums with zero dealer commissions.
 - [Sigma Metalytics](https://www.sigmametalytics.com/) — Electronic precious metal verifiers for testing gold and silver authenticity.
 - [Coin USA](https://www.coin-usa.com/) — Custom-minted challenge coins, medallions, and tokens.
 
@@ -1692,7 +1682,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Zazzle](https://www.zazzle.com/) — Customizable gifts, invitations, apparel, and home goods.
 - [Moo](https://www.moo.com/) — Premium custom business cards, stationery, notebooks, and branded packaging.
 - [StickerApp](https://stickerapp.com/) — Custom die-cut stickers in holographic, glitter, clear, and heavy-duty vinyl finishes.
-- [COMDA](https://www.comda.com/) — North American promotional products supplier specializing in custom-imprinted calendars, branded apparel, drinkware, and corporate swag.   
+- [COMDA](https://www.comda.com/) — North American promotional products supplier specializing in custom-imprinted calendars, branded apparel, drinkware, and corporate swag.
 - [StickerGiant](https://www.stickergiant.com/) — Custom roll labels, kiss-cut stickers, and fast-turnaround branded decals.
 - [Packlane](https://packlane.com/) — Online 3D configurator for custom-printed mailer boxes and retail packaging.
 - [Noissue](https://noissue.co/) — Eco-friendly custom tissue paper, compostable mailers, stamps, and packaging tape.
@@ -1719,7 +1709,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Protolabs](https://www.protolabs.com/) — Rapid digital manufacturing for custom prototypes and low-volume production parts.
 - [PCBWay 3D Printing & CNC](https://www.pcbway.com/rapid-prototyping/) — Affordable custom CNC machining, urethane casting, and 3D printing services.
 
-[↑ Back to Top](#one-nomad)   
+[↑ Back to Top](#one-nomad)
 
 ## Design and Creativity
 
@@ -1810,7 +1800,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Versa Creative](https://versacreative.com/) — Full-service marketing, branding, and creative agency.
 - [Euveka](https://www.euveka.com/) — Robotic mannequins and fashion prototyping technology.
 
-[↑ Back to Top](#one-nomad)       
+[↑ Back to Top](#one-nomad)
 
 ## Discounts and Deals
 
@@ -1880,14 +1870,14 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Pay1040](https://www.pay1040.com/) — IRS-approved processor for paying US federal taxes by credit card.
 - [Grabr](https://grabr.io/en/) — Peer-to-peer international shopping network connecting buyers with travelers.
 
-[↑ Back to Top](#one-nomad)  
+[↑ Back to Top](#one-nomad)
 
 
-## Docs and Files            
+## Docs and Files
 
 - [Docling](https://docling-project.github.io/docling/) — Open-source document parsing toolkit for converting complex PDFs and office docs into structured Markdown or JSON.
 - [copyparty](https://copyparty.eu/) — Portable self-hosted file server supporting HTTP, WebDAV, FTP, SFTP, and media indexing in a single script.
-- [LibreOffice](https://github.com/LibreOffice/core) — Free, open-source desktop office suite for documents, spreadsheets, and presentations.    
+- [LibreOffice](https://github.com/LibreOffice/core) — Free, open-source desktop office suite for documents, spreadsheets, and presentations.
 
 ### Document & Knowledge Management
 - [Paperless-ngx](https://docs.paperless-ngx.com/) — Open-source document management system with OCR for searchable archives.
@@ -1942,7 +1932,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Speech Central](https://speechcentral.net/) — Text-to-speech reader app for books, articles, and documents.
 - [VoicePal](https://voicepal.org/) — Offline AI text-to-speech app for reading documents, books, and web pages aloud without a subscription.
 
-[↑ Back to Top](#one-nomad)   
+[↑ Back to Top](#one-nomad)
 
 
 ## Dupes
@@ -1982,7 +1972,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [RepsGuide](https://repsguide.com/) — Community directory and guides for replica fashion and sneakers.
 - [Mega Dupe Sheet (Google Sheets)](https://docs.google.com/spreadsheets/d/1zyyLPCHd-8AQwsB12xK8CZpj2btgsI58Jbj-qCmGpLE/edit?pli=1&gid=1440052989#gid=1440052989) — Community-curated spreadsheet of product dupes.
 
-[↑ Back to Top](#one-nomad)    
+[↑ Back to Top](#one-nomad)
 
 
 ## Education and Courses
@@ -2012,7 +2002,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [HacksNation](https://hacksnation.com/) — Community forum for shared courses and tutorials.
 - [1337x (Courses)](https://1337x.to/sub/34/0/) — Torrent directory section for educational courses.
 
-[↑ Back to Top](#one-nomad)   
+[↑ Back to Top](#one-nomad)
 
 
 ## Electricity
@@ -2022,8 +2012,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [ComparePower](https://comparepower.com/) — Side-by-side comparison of Texas electricity providers and rates.
 - [PowerOutage.us](https://poweroutage.us/) — Real-time map tracking utility power outages across the United States.
 
-[↑ Back to Top](#one-nomad)   
-
+[↑ Back to Top](#one-nomad)
 
 
 ## Entertainment
@@ -2152,7 +2141,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 [↑ Back to Top](#one-nomad)
 
 
-
 ## Events
 
 - [Luma](https://luma.com/) — Modern event hosting, RSVPs, ticketing, and community calendars.
@@ -2181,7 +2169,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 [↑ Back to Top](#one-nomad)
 
 
-
 ## Finance
 
 ### Buy Now, Pay Later (BNPL)
@@ -2201,7 +2188,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Fincept](https://fincept.in/) — Open-source financial terminal (FinceptTerminal) and market intelligence platform.
 
 [↑ Back to Top](#one-nomad)
-
 
 
 ## Financial Markets and Trading
@@ -2270,7 +2256,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 [↑ Back to Top](#one-nomad)
 
 
-
 ## Fitness
 
 - [Peloton](https://www.onepeloton.com/) — Connected fitness bikes, treadmills, rowers, and live/on-demand workout classes.
@@ -2282,7 +2267,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [MoveU](https://moveu.com/) — Online posture, mobility, and pain-relief exercise programs.
 
 [↑ Back to Top](#one-nomad)
-
 
 
 ## Food and Drinks
@@ -2329,7 +2313,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Mpact Beverage](https://www.mpactbeverage.com/) — Craft cocktail-to-go and ready-to-drink specialty beverage supplier.
 
 [↑ Back to Top](#one-nomad)
-
 
 
 ## Footwear
@@ -2456,7 +2439,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 [↑ Back to Top](#one-nomad)
 
 
-
 ## Furniture and Home Decor
 
 ### Furniture Retailers & Brands
@@ -2530,7 +2512,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [NGINX](https://github.com/nginx/nginx) — Official open-source repository for the high-performance web server and reverse proxy.
 - [Scrcpy](https://github.com/Genymobile/scrcpy) — Display and control Android devices from your desktop via USB or TCP/IP with zero root.
 - [Ventoy](https://github.com/ventoy/Ventoy) — Open-source multiboot USB creator that boots ISO files directly without reformatting.
-- [SurfSense](https://github.com/MODSetter/SurfSense) — Air-gapped, open-source NotebookLM alternative for privately researching, transforming, and editing confidential documents locally with AI.  
+- [SurfSense](https://github.com/MODSetter/SurfSense) — Air-gapped, open-source NotebookLM alternative for privately researching, transforming, and editing confidential documents locally with AI.
 - [fzf](https://github.com/junegunn/fzf) — Blazing-fast general-purpose command-line fuzzy finder.
 - [ripgrep](https://github.com/BurntSushi/ripgrep) — Ultra-fast Rust line-oriented regex search tool respecting .gitignore.
 - [Neovim](https://github.com/neovim/neovim) — Hyperextensible, Lua-scriptable Vim-based terminal text editor.
@@ -2551,7 +2533,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Proxy List](https://github.com/Argh94/Proxy-List) — Community-updated list of free proxy and VPN addresses.
 
 [↑ Back to Top](#one-nomad)
-
 
 
 ## Glasses
@@ -2583,7 +2564,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Persol](https://www.persol.com/usa) — Heritage Italian handcrafted sunglasses.
 - [Gentle Monster](https://www.gentlemonster.com/) — Avant-garde South Korean eyewear brand dominating global acetate and statement sunglasses.
 - [Maui Jim](https://www.mauijim.com/) — Hawaiian polarized sunglasses prized for PolarizedPlus2 glass lenses and glare reduction.
-- [Quay](https://www.quay.com/) — Australian eyewear brand known for accessible, trend-forward sunglasses, blue-light glasses, and prescription frames.   
+- [Quay](https://www.quay.com/) — Australian eyewear brand known for accessible, trend-forward sunglasses, blue-light glasses, and prescription frames.
 - [Randolph Engineering](https://www.randolphusa.com/) — Heritage Massachusetts maker of mil-spec aviation sunglasses worn by US military pilots.
 - [Serengeti](https://www.serengeti-eyewear.com/) — Italian luxury eyewear specializing in photochromic mineral-glass driving lenses.
 - [Revo](https://revo.com/) — High-contrast polarized performance sunglasses built on NASA-derived lens coatings.
@@ -2627,7 +2608,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 [↑ Back to Top](#one-nomad)
 
 
-
 ## Health and Medicine
 
 ### Health Resources
@@ -2657,7 +2637,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 [↑ Back to Top](#one-nomad)
 
 
-
 ## History
 
 - [British Pathé](https://www.britishpathe.com/) — Historic archive of 20th-century newsreels, documentaries, and historical footage.
@@ -2668,13 +2647,13 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 [↑ Back to Top](#one-nomad)
 
 
-## Home                
+## Home
 
 - [Sunco Lighting](https://www.amazon.com/stores/SuncoLighting/page/4AE93A86-92A4-4038-98CC-6DFE4E94620B) — Official Amazon storefront for residential LED recessed lights, bulbs, and fixtures.
-- [Mighty Max Battery ML5-12F2](https://www.amazon.com/dp/B0BR4G28VL) — 12V 5Ah sealed lead-acid AGM rechargeable replacement battery.        
+- [Mighty Max Battery ML5-12F2](https://www.amazon.com/dp/B0BR4G28VL) — 12V 5Ah sealed lead-acid AGM rechargeable replacement battery.
 
-### Appliances     
-- [Speed Queen](https://speedqueen.com/) — Commercial-grade American washing machines and dryers built with heavy-duty metal components for multi-decade BIFL longevity.        
+### Appliances
+- [Speed Queen](https://speedqueen.com/) — Commercial-grade American washing machines and dryers built with heavy-duty metal components for multi-decade BIFL longevity.
 
 ### Security Cameras
 - [Ubiquiti UniFi Protect](https://ui.com/us/en) — Local-storage, subscription-free prosumer security cameras and NVR systems.
@@ -2758,7 +2737,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 [↑ Back to Top](#one-nomad)
 
 
-
 ## Images and Photos
 
 ### Stock Photos
@@ -2783,7 +2761,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Ente](https://ente.io/) — Open-source, end-to-end encrypted cloud photo and video backup.
 
 [↑ Back to Top](#one-nomad)
-
 
 
 ## India
@@ -2844,8 +2821,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 [↑ Back to Top](#one-nomad)
 
 
-
-
 ## International Companies
 
 ### Germany
@@ -2855,7 +2830,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - **George Hotz** — Hacker and entrepreneur behind [blackra1n](https://blackra1n.com/), [comma.ai](https://comma.ai/) (open-source driver assistance), and [tinygrad](https://tinygrad.org/) (minimalist deep learning framework).
 
 [↑ Back to Top](#one-nomad)
-
 
 
 ## Japan
@@ -2874,7 +2848,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ### E-Commerce, Resale & Proxy Shopping
 - [Rakuten Ichiba](https://www.rakuten.co.jp/) — Japan's largest e-commerce marketplace and points ecosystem hosting thousands of official domestic stores.
-- [Japan Recs — Shopping Finds](https://japan.allstarsteven.com/products/) — Curated Japan shopping guide covering konbini foods, Donki finds, drugstore staples, and travel cheat sheets.    
+- [Japan Recs — Shopping Finds](https://japan.allstarsteven.com/products/) — Curated Japan shopping guide covering konbini foods, Donki finds, drugstore staples, and travel cheat sheets.
 - [Amazon Japan](https://www.amazon.co.jp/) — English-friendly Japanese Amazon storefront with fast domestic delivery and international shipping on select goods.
 - [Mercari Japan](https://jp.mercari.com/) — Japan's dominant peer-to-peer marketplace for secondhand fashion, collectibles, cameras, and gaming.
 - [ZOZOTOWN](https://zozo.jp/) — Japan's largest online fashion mall carrying hundreds of domestic Tokyo and streetwear labels.
@@ -2906,7 +2880,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [The Japan Times](https://www.japantimes.co.jp/) — Japan's oldest and largest English-language daily newspaper.
 
 [↑ Back to Top](#one-nomad)
-
 
 
 ## Jewelry
@@ -2941,7 +2914,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [The Beadsmith](https://www.beadsmith.com/) — Wholesale beads, findings, and tools for jewelry making.
 
 [↑ Back to Top](#one-nomad)
-
 
 
 ## Kitchen
@@ -3019,7 +2991,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Hyprland](https://hypr.land/) — Dynamic tiling Wayland compositor known for smooth animations and customization.
 - [Niri](https://github.com/niri-wm/niri) — Scrollable-tiling Wayland compositor for Linux.
 - [Dank Linux](https://danklinux.com/) — Wayland desktop shell suite (DankMaterialShell) and dotfiles installer for Hyprland and Niri.
-- [Quickshell](https://quickshell.org/) — Flexible QtQuick-based toolkit for building custom Linux desktop shells, status bars, and widgets on Wayland and X11.     
+- [Quickshell](https://quickshell.org/) — Flexible QtQuick-based toolkit for building custom Linux desktop shells, status bars, and widgets on Wayland and X11.
 - [Nicotine+](https://nicotine-plus.org/) — Open-source graphical client for the Soulseek peer-to-peer file sharing network.
 - [SpotX-Bash](https://github.com/SpotX-Official/SpotX-Bash) — Ad-blocker and customization patch for the Spotify Linux and macOS desktop client.
 - [Fedora](https://fedoraproject.org/) — Cutting-edge, rock-solid community Linux distribution sponsored by Red Hat.
@@ -3047,7 +3019,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [nirimod](https://github.com/srinivasr/nirimod) — Companion utility and mod tool for the Niri scrollable-tiling Wayland compositor.
 - [Atuin](https://atuin.sh/) — Encrypted, searchable shell history sync tool replacing default bash/zsh/fish history.
 - [Mission Center](https://missioncenter.io/) — Modern GTK4 Linux system resource monitor modeled after the Windows Task Manager.
-- [Vicinae](https://vicinae.com/) — Desktop launcher and productivity utility.             
+- [Vicinae](https://vicinae.com/) — Desktop launcher and productivity utility.
 
 [↑ Back to Top](#one-nomad)
 
@@ -3105,7 +3077,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 [↑ Back to Top](#one-nomad)
 
-      
 
 ## Money Transfer and Exchange
 
@@ -3119,8 +3090,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Schwab Bank High Yield Investor Checking (Debit Card)](https://www.schwab.com/checking) — Top card for international currency withdrawal: unlimited worldwide ATM fee rebates, no foreign transaction fees, and no account minimums.
 
 [↑ Back to Top](#one-nomad)
-
-
 
 
 ## Movies and TV
@@ -3201,7 +3170,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [TVpass](https://tvpass.org/) — Live TV channel streaming.
 - [DaddyLive](https://daddylivehd.sx/24-7-channels.php) — 24/7 live TV and sports channels.
 - [IPTV Web](https://iptv-web.app/US/) — Browser-based US IPTV player.
-- [i.mjh.nz](https://i.mjh.nz/) — Free, auto-updated directory of M3U8 IPTV playlists and XMLTV EPG guide files maintained by Matt Huisman for Kodi, TiviMate, and IPTV players.    
+- [i.mjh.nz](https://i.mjh.nz/) — Free, auto-updated directory of M3U8 IPTV playlists and XMLTV EPG guide files maintained by Matt Huisman for Kodi, TiviMate, and IPTV players.
 - [123TV](https://123tv.live/) — Live US cable TV streams.
 - [Famelack TV](https://famelack.com/) — Online live TV streaming.
 
@@ -3209,7 +3178,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Stremio](https://www.stremio.com/) — Cross-platform media center app powered by community addons.
 - [Stremio Addons](https://stremio-addons.com/) — Community directory of Stremio addons.
 - [Torrentio](https://torrentio.strem.fun/configure) — Popular Stremio addon for streaming movies and TV via torrents/debrid.
-- [CNCVerse Bridge](https://cncverse.dpdns.org/#sources) — Stremio addon for streaming movies, TV series, live sports, and anime.    
+- [CNCVerse Bridge](https://cncverse.dpdns.org/#sources) — Stremio addon for streaming movies, TV series, live sports, and anime.
 - [Orion](https://5a0d1888fa64-orion.baby-beamup.club/configure) — Cached link indexer addon for Stremio.
 - [Debridio](https://debridio.com/) — Enhances Stremio with streamlined debrid service integration.
 - [USA TV](https://stremio-addons.com/usa-tv.html) — Live US TV channels addon for Stremio.
@@ -3224,7 +3193,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [The Crew Kodi Addon Guide](https://troypoint.com/crew-kodi-addon/) — Setup guide for movies and shows on Kodi.
 
 [↑ Back to Top](#one-nomad)
-
 
 
 ## Navigation and Maps
@@ -3254,7 +3222,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 [↑ Back to Top](#one-nomad)
 
 
-
 ## Networking and Storage
 
 ### Self-Hosting, Servers & Monitoring
@@ -3262,7 +3229,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Pingularity](https://pingularity.dev/) — Single-binary self-hosted dashboard for scheduled Ookla/iperf3 speed tests, bufferbloat, latency, and outage heatmaps.
 - [Pangolin](https://pangolin.net/homelab) — Free, self-hosted WireGuard reverse proxy and zero-trust VPN exposing homelab apps behind SSO without opening ports.
 - [PikaPods](https://www.pikapods.com/) — Low-cost managed hosting platform for deploying open-source self-hosted apps in one click.
-- [Project N.O.M.A.D.](https://www.projectnomad.us/) — Self-hosted offline knowledge and resource server *(verify exact tagline before committing)*.    
+- [Project N.O.M.A.D.](https://www.projectnomad.us/) — Self-hosted offline knowledge and resource server *(verify exact tagline before committing)*.
 - [Pi-hole](https://pi-hole.net/) — Self-hosted network-wide DNS ad and tracker blocker.
 - [AdGuard Home](https://adguard.com/en/adguard-home/overview.html) — Network-wide DNS ad blocker with encrypted DNS and per-client controls.
 - [Technitium DNS](https://technitium.com/dns/) — Self-hosted authoritative DNS server with built-in ad and tracker blocking.
@@ -3276,7 +3243,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ### Networking, Wireless & ISPs
 - [Twingate](https://www.twingate.com/) — Zero-trust network access platform and modern VPN alternative *([YouTube Channel](https://www.youtube.com/@Twingate/videos))*.
-- [NetBird](https://netbird.io/) — Open-source zero-trust networking platform and WireGuard-based mesh VPN.    
+- [NetBird](https://netbird.io/) — Open-source zero-trust networking platform and WireGuard-based mesh VPN.
 - [Kismet](https://www.kismetwireless.net/) — Open-source wireless network detector, packet sniffer, and IDS.
 - [WiGLE](https://wigle.net/) — Crowdsourced global map and database of wireless networks.
 - [Ezee Fiber](https://ezeefiber.com/) — High-speed multi-gigabit fiber internet provider.
@@ -3301,12 +3268,11 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Marius Hosting](https://mariushosting.com/) — Step-by-step Docker and self-hosting guides for Synology NAS.
 - [NASCompares](https://nascompares.com/) — In-depth NAS hardware reviews, benchmarks, and buyer's guides.
 - [Networking Explained in 22 Minutes (Paolo Reyes)](https://www.youtube.com/watch?v=ejzVUectnc4) — Visual walkthrough covering Layers 1–4, MAC/IP addresses, VLANs, ARP, routing, DHCP, DNS, NAT/PAT, ports, and firewalls.
-- [Eero 6 Hacking Part 1 (Markuta)](https://markuta.com/eero-6-hacking-part-1/) — Hardware teardown and firmware/bootloader analysis write-up for the Amazon Eero 6 router.    
+- [Eero 6 Hacking Part 1 (Markuta)](https://markuta.com/eero-6-hacking-part-1/) — Hardware teardown and firmware/bootloader analysis write-up for the Amazon Eero 6 router.
 - [Cloudflare DDNS & TLS on Synology](https://corcoran.medium.com/using-cloudflare-for-ddns-and-tls-certificates-on-synology-dsm6-1549e55d557f) — Guide to configuring Cloudflare DDNS and SSL certificates on Synology DSM.
 - [r/Ubiquiti](https://www.reddit.com/r/Ubiquiti/) — Reddit community for Ubiquiti UniFi networking and homelab setups.
 
 [↑ Back to Top](#one-nomad)
-
 
 
 ## News and Articles
@@ -3377,7 +3343,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 - [TLDR](https://tldr.tech/) — Concise daily newsletter covering tech, startups, and programming.
 - [Morning Brew](https://www.morningbrew.com/) — Daily business, finance, and tech news digest.
-- [listmonk](https://github.com/knadh/listmonk) — High-performance, self-hosted newsletter and mailing list manager written in Go.   
+- [listmonk](https://github.com/knadh/listmonk) — High-performance, self-hosted newsletter and mailing list manager written in Go.
 - [The Pragmatic Engineer](https://newsletter.pragmaticengineer.com/) — Software engineering industry and tech leadership newsletter by Gergely Orosz.
 - [ByteByteGo](https://blog.bytebytego.com/) — Visual system-design breakdowns and scalable architecture diagrams by Alex Xu.
 - [Console.dev](https://console.dev/) — Weekly curated roundup of the best new developer tools and beta releases.
@@ -3428,7 +3394,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Documenso](https://github.com/documenso/documenso) — Open-source, self-hostable DocuSign alternative for digital document signing.
 - [Wiki.js](https://js.wiki/) — Modern, extensible open-source wiki software built on Node.js.
 - [Monica](https://www.monicahq.com/en/) — Open-source personal CRM for tracking relationships, notes, reminders, and interactions.
-- [changedetection.io](https://changedetection.io/) — Self-hosted website change monitoring tool for price drops, restocks, and page diffs.    
+- [changedetection.io](https://changedetection.io/) — Self-hosted website change monitoring tool for price drops, restocks, and page diffs.
 - [Pocket ID](https://github.com/pocket-id/pocket-id) — Lightweight, passkey-only self-hosted OIDC authentication provider for homelabs.
 - [Forgejo](https://forgejo.org/) — Community-governed, lightweight self-hosted Git forge *(open-source fork of Gitea)*.
 - [Authentik](https://goauthentik.io/) — Open-source, self-hosted identity provider supporting SSO, OIDC, SAML, and LDAP for homelabs and teams.
@@ -3458,16 +3424,13 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Nextcloud](https://nextcloud.com/) — Self-hosted cloud storage, calendar, and collaboration suite.
 - [AppFlowy](https://appflowy.com/) — Open-source, privacy-first Notion alternative.
 - [OpenProject](https://www.openproject.org/) — Open-source project management and agile planning software.
-- [NocoDB](https://nocodb.com/) — Open-source no-code database and Airtable alternative.
 - [APITable](https://github.com/apitable/apitable) — Open-source API-oriented spreadsheet-database alternative to Airtable.
 - [DocuSeal](https://www.docuseal.com/) — Open-source, self-hosted alternative to DocuSign for document signing.
-- [Documenso](https://documenso.com/) — Open-source e-signature platform.
 - [Glance](https://github.com/glanceapp/glance) — Fast, self-hosted personal dashboard for RSS, weather, stocks, and feeds.
 - [Linkding](https://github.com/sissbruecker/linkding) — Lightweight, self-hosted bookmark manager.
 - [Audiobookshelf](https://github.com/advplyr/audiobookshelf) — Self-hosted audiobook and podcast server with mobile apps.
 
 [↑ Back to Top](#one-nomad)
-
 
 
 ## Pakistan
@@ -3630,7 +3593,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [F9Park Islamabad Dining Guide](https://f9park.com/restaurants/) — Regularly updated local directory indexing 300+ Islamabad restaurants and cafés by sector and cuisine.
 
 
-
 [↑ Back to Top](#one-nomad)
 
 ## Piracy
@@ -3663,7 +3625,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Virgil](https://virgil.samidy.com/Mobile/) — Custom search engine for games, APKs, and software.
 
 [↑ Back to Top](#one-nomad)
-
 
 
 ## Podcasts and Software
@@ -3765,7 +3726,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 ### VPNs & Mesh Networking
 - [WireGuard](https://www.wireguard.com/) — Fast, modern, lightweight open-source VPN protocol.
 - [Mullvad VPN](https://mullvad.net/) — Gold-standard privacy VPN requiring no email, accepting cash/crypto, and independently audited.
-- [Amnezia VPN](https://amnezia.org/free) — Free and self-hostable open-source VPN client supporting obfuscated protocols ([GitHub](https://github.com/amnezia-vpn/amnezia-client)).   
+- [Amnezia VPN](https://amnezia.org/free) — Free and self-hostable open-source VPN client supporting obfuscated protocols ([GitHub](https://github.com/amnezia-vpn/amnezia-client)).
 - [IVPN](https://www.ivpn.net/) — Independently audited, privacy-first VPN accepting cash/Monero with anti-tracker DNS.
 - [NextDNS](https://nextdns.io/) — Cloud-based customizable DNS firewall blocking ads, trackers, and malware across all devices.
 - [Control D](https://controld.com/) — Customizable encrypted DNS resolver blocking ads, trackers, and geo-restrictions across devices.
@@ -3810,7 +3771,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Notion](https://www.notion.com/) — All-in-one workspace for notes, wikis, databases, and project tracking.
 - [Flylighter](https://flylighter.com/) — Web clipper for capturing articles, highlights, and notes directly into Notion.
 - [Obsidian](https://obsidian.md/) — Local-first Markdown knowledge base and second brain with a massive community plugin ecosystem.
-- [Trilium Notes](https://triliumnotes.org/) — Hierarchical, self-hostable open-source note-taking app for building personal knowledge bases.    
+- [Trilium Notes](https://triliumnotes.org/) — Hierarchical, self-hostable open-source note-taking app for building personal knowledge bases.
 - [Capacities](https://capacities.io/) — Object-based personal knowledge management studio built as a structured second brain.
 - [Anytype](https://anytype.io/) — Local-first, end-to-end encrypted, open-source Notion alternative.
 - [Logseq](https://logseq.com/) — Open-source, local-first outliner and knowledge graph for networked thought.
@@ -3873,7 +3834,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [AutoHotkey](https://www.autohotkey.com/) — Free, open-source Windows scripting language for custom hotkeys, text expansion, and automation.
 - [Espanso](https://espanso.org/) — Open-source, cross-platform privacy-first text expander written in Rust.
 - [ShareX](https://getsharex.com/) — Free, open-source Windows power-user screenshot, screen recorder, and automated upload toolkit.
-- [OpenDisplay](https://opendisplay.app/) — Free, open-source app for using an iPad or iPhone as a second Mac monitor over USB or Wi-Fi, including older hardware without Sidecar.    
+- [OpenDisplay](https://opendisplay.app/) — Free, open-source app for using an iPad or iPhone as a second Mac monitor over USB or Wi-Fi, including older hardware without Sidecar.
 - [RealVNC](https://www.realvnc.com/en/) — Cross-platform remote desktop access software.
 - [Ioun](https://ioun.it/) — Productivity web workspace.
 
@@ -3883,9 +3844,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Tools of the Trade](https://github.com/cjbarber/ToolsOfTheTrade) — Classic GitHub directory of tools for software engineers and startups.
 
 [↑ Back to Top](#one-nomad)
-
-
-
 
 
 ## Random
@@ -3939,7 +3897,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 - [Readwise Reader](https://readwise.io/read) — All-in-one read-it-later app for articles, newsletters, PDFs, EPUBs, and RSS feeds with highlighting.
 - [Matter](https://hq.getmatter.com/) — Modern reading app for saving articles, newsletters, and threads with audio playback.
-- [RSSHub](https://docs.rsshub.app/) — Open-source RSS feed generator capable of turning virtually any website or social platform into an RSS feed.    
+- [RSSHub](https://docs.rsshub.app/) — Open-source RSS feed generator capable of turning virtually any website or social platform into an RSS feed.
 - [GoodLinks](https://goodlinks.app/) — Fast, one-time-purchase native Apple read-it-later app with iCloud sync and offline reading.
 - [Flyleaf](https://flyleafapp.com/) — Clean, minimalist Apple-native read-it-later app with magazine-style columns and page turning.
 - [Quiche Reader](https://quiche.industries/reader/) — Thoughtfully designed iOS/iPadOS read-it-later app with customizable typography.
@@ -3989,7 +3947,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 [↑ Back to Top](#one-nomad)
 
 
-
 ## Recipes
 
 - [Paprika](https://www.paprikaapp.com/) — Cross-platform recipe manager, meal planner, and grocery list app.
@@ -4020,8 +3977,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Recipescal](https://recipescal.com/) — Random recipe generator for quick meal inspiration.
 
 [↑ Back to Top](#one-nomad)
-
-
 
 
 ## Shipping
@@ -4064,7 +4019,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [CrossBorder Pickups](https://crossborderpickups.ca/) — Affordable US-to-Canada parcel forwarding and cross-border shipping.
 
 [↑ Back to Top](#one-nomad)
-
 
 
 ## Shopping and Products
@@ -4115,10 +4069,10 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 ### Platforms
 - [Home Assistant](https://www.home-assistant.io/) — Open-source, local-first home automation platform supporting thousands of integrations.
 - [NuOrb](https://github.com/Anarki-LNX/nuorb) — Self-hosted local AI voice assistant for your home network with no cloud account or subscription.
-- [Frigate](https://frigate.video/) — Open-source NVR with local real-time object detection for IP security cameras and Home Assistant integration.     
+- [Frigate](https://frigate.video/) — Open-source NVR with local real-time object detection for IP security cameras and Home Assistant integration.
 ### Products
 - [Kasa Smart](https://www.kasasmart.com/us) — Affordable smart plugs, light switches, bulbs, and security cameras by TP-Link.
-- [Meross mTerminal](https://www.meross.com/en-gc/mTerminal) — Meross smart home hardware terminal/controller.          
+- [Meross mTerminal](https://www.meross.com/en-gc/mTerminal) — Meross smart home hardware terminal/controller.
 - [SONOFF](https://sonoff.tech/en-us) — DIY smart home relays, switches, sensors, and Zigbee/Matter devices.
 - [Dreame X60 Max Ultra Complete](https://www.dreametech.com/products/x60-max-ultra-complete-robot-vacuum) — Ultra-slim robot vacuum and mop with 35,000Pa suction.
 
@@ -4131,7 +4085,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [SmartHomeScene](https://smarthomescene.com/) — In-depth Home Assistant guides, Zigbee/Matter device reviews, and DIY smart home tutorials.
 
 [↑ Back to Top](#one-nomad)
-
 
 
 ## Social
@@ -4175,7 +4128,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 [↑ Back to Top](#one-nomad)
 
 
-
 ## South Korea
 
 ### Daily Super-Apps, Maps & Fintech
@@ -4200,7 +4152,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ### Tech, Culture & Media
 - [Samsung](https://www.samsung.com/) — South Korea's flagship global electronics, semiconductor, OLED display, and smartphone powerhouse.
-- [SK hynix](https://www.skhynix.com/) — South Korean global memory semiconductor leader pioneering High Bandwidth Memory (HBM) for AI, DRAM, and NAND flash storage. 
+- [SK hynix](https://www.skhynix.com/) — South Korean global memory semiconductor leader pioneering High Bandwidth Memory (HBM) for AI, DRAM, and NAND flash storage.
 - [Hyundai Motor Group](https://www.hyundaimotorgroup.com/) — Automotive and robotics conglomerate behind Hyundai, Kia, Genesis, and Boston Dynamics.
 - [WEBTOON](https://www.webtoons.com/) — Naver's global digital comics platform that pioneered vertical-scroll manhwa and adapted hit K-dramas.
 - [The Korea Herald](https://www.koreaherald.com/) — South Korea's largest English-language daily newspaper covering business, tech, K-culture, and policy.
@@ -4255,8 +4207,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 [↑ Back to Top](#one-nomad)
 
 
-
-
 ## Startup Investment and Crowdfunding
 
 ### Equity Crowdfunding & Private Investing
@@ -4282,15 +4232,12 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 [↑ Back to Top](#one-nomad)
 
 
-
-
-
 ## Tech
 
 ### Hardware, Companies & Frontier Tech
 - [ASML](https://www.asml.com/en) — World's sole supplier of EUV lithography machines for advanced semiconductor manufacturing.
 - [OpenLogi](https://github.com/AprilNEA/OpenLogi) — Open-source utility for configuring Logitech peripherals.
-- [OpenDrone](https://opendrone.be/) — Open-source drone project and platform.    
+- [OpenDrone](https://opendrone.be/) — Open-source drone project and platform.
 - [X (The Moonshot Factory)](https://x.company/) — Alphabet's R&D lab developing moonshot technologies.
 - [Framework](https://frame.work/) — Modular, upgradeable, and fully repairable laptops and desktop hardware.
 - [Nuro](https://www.nuro.ai/) — Autonomous driving and self-driving delivery vehicle technology company.
@@ -4304,7 +4251,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [jSpreadsheet Online Editor](https://jspreadsheet.com/online-editor) — Interactive browser spreadsheet editor built on the jSpreadsheet library.
 - [Best of Show HN](https://bestofshowhn.com/) — Searchable archive of the highest-upvoted Show HN launches and indie tools by year, month, and topic.
 - [NetBird](https://netbird.io/) — Open-source WireGuard-based zero-trust mesh VPN.
-- [Zed](https://zed.dev/) — High-performance, multiplayer code editor written in Rust.
 - [GNU Emacs](https://www.gnu.org/software/emacs/) — Extensible, customizable open-source text editor and computing environment.
 - [Ladybird](https://ladybird.org/) — Truly independent, open-source web browser built from scratch.
 - [aria2](https://github.com/aria2/aria2/) — Lightweight, multi-protocol, multi-source command-line download utility.
@@ -4333,7 +4279,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [ELEGOO](https://www.elegoo.com/) — Resin and FDM 3D printers, laser engravers, and Arduino kits.
 - [Eazao](https://www.eazao.com/) — Ceramic and clay 3D printers.
 - [OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer) — Open-source G-code slicer for Bambu, Klipper, and Marlin 3D printers.
-- [Inland PLA Filament (Micro Center)](https://www.microcenter.com/product/611544/inland-175mm-pla-3d-printer-filament-10-kg-(22-lbs)-spool-white) — Affordable 1.75mm PLA 3D printer filament.
+- [Inland PLA Filament (Micro Center)](https://www.microcenter.com/product/611544/inland-175mm-pla-3d-printer-filament-10-kg-%2822-lbs%29-spool-white) — Affordable 1.75mm PLA 3D printer filament.
 - [BTF-LIGHTING](https://www.btf-lighting.com/) — Addressable LED strips, controllers, and power supplies.
 - [QuinLED](https://quinled.info/) — DIY and pre-assembled ESP32 addressable LED controllers for WLED.
 
@@ -4359,7 +4305,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 [↑ Back to Top](#one-nomad)
 
 
-   
 ## Tools
 
 ### Repair Guides & Testing
@@ -4387,7 +4332,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Knife Aid](https://knifeaid.com/) — Mail-in professional knife sharpening service.
 
 [↑ Back to Top](#one-nomad)
-
 
 
 ## Toys and Games
@@ -4575,9 +4519,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 [↑ Back to Top](#one-nomad)
 
 
-
- 
-
 ## United Arab Emirates
 
 ### Super-Apps, Delivery & Mobility
@@ -4639,8 +4580,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 [↑ Back to Top](#one-nomad)
 
 
-
-
 ## US and Government
 
 ### Federal Agencies & Public Portals
@@ -4684,8 +4623,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 [↑ Back to Top](#one-nomad)
 
 
-
-
 ## Vehicles
 
 ### Electric & Autonomous Vehicles
@@ -4699,12 +4636,12 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Gtechniq](https://gtechniq.com/) — Automotive ceramic coatings, paint protection, and detailing products.
 - [comma four](https://comma.ai/shop/comma-four) — comma.ai's plug-and-play driver assistance hardware device.
 - [openpilot](https://github.com/commaai/openpilot) — Open-source driver assistance operating system powering comma hardware.
-- [comma connect](https://comma.ai/connect) — Web dashboard for reviewing drives, route telemetry, and clips from comma devices.     
+- [comma connect](https://comma.ai/connect) — Web dashboard for reviewing drives, route telemetry, and clips from comma devices.
 - [Rimgard Wheel Locks (US)](https://us.rimgard.com/) — Heavy-duty wheel security locks designed to prevent rim and tire theft.
 - [Rough Country](https://www.roughcountry.com/) — Suspension lift kits, shocks, and off-road truck/Jeep accessories.
 - [LINE-X](https://www.linex.com/) — Heavy-duty spray-on truck bedliners and protective coatings.
 - [TRICO](https://www.tricoproducts.com/) — OEM and replacement windshield wiper blades.
-- [ADRO](https://adro.com/) — CFD-tested carbon fiber aerodynamic body kits, wings, and diffusers engineered by former F1 and OEM automotive designers.   
+- [ADRO](https://adro.com/) — CFD-tested carbon fiber aerodynamic body kits, wings, and diffusers engineered by former F1 and OEM automotive designers.
 - [Mosko Moto](https://moskomoto.com/) — Rugged soft luggage, panniers, and apparel for adventure motorcycles.
 
 ### Repair, Specs & Automotive Resources
@@ -4737,7 +4674,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Blender](https://www.blender.org/) — Free, open-source 3D modeling, animation, VFX, and rendering suite.
 - [Autodesk Maya](https://www.autodesk.com/products/maya/overview) — Industry-standard 3D animation, modeling, and simulation software.
 - [Godot Engine](https://godotengine.org/) — Fast-rising, completely free MIT-licensed 2D and 3D game and real-time animation engine.
-- [Cobalt](https://cobalt.tools/) — Clean, ad-free web utility for saving video and audio from supported sites without popups or trackers.   
 - [SideFX Houdini](https://www.sidefx.com/) — Industry-standard procedural 3D VFX, fluid simulation, and animation software.
 - [Cinema 4D](https://www.maxon.net/en/cinema-4d) — Premier 3D modeling, motion graphics, and broadcast animation suite by Maxon.
 - [Cavalry](https://cavalry.scenegroup.co/) — Modern procedural 2D motion design software built as a fast alternative to After Effects.
@@ -4760,7 +4696,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Coverr](https://coverr.co/) — Free, royalty-free HD and 4K real-camera stock video clips for web backgrounds and edits.
 
 [↑ Back to Top](#one-nomad)
-
 
 
 ## Watches
@@ -4837,8 +4772,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 [↑ Back to Top](#one-nomad)
 
-
- 
 
 ## World Data
 
