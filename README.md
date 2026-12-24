@@ -3748,6 +3748,8 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Holehe](https://github.com/megadose/holehe) — OSINT tool that checks which websites an email address is registered on.
 - [OSINT Search](https://osintsearch.org/) — Open-source intelligence search platform.
 - [Maltego](https://www.maltego.com/) — Link-analysis and graphical OSINT investigation platform.
+- [UserSearch](https://usersearch.com/) — Professional web platform for investigators to research usernames, email addresses and phone numbers across integrated public and premium data.
+  Some username searches work without an account; full access requires an approved professional account (18+), and premium data is paid.
 - [Strix](https://www.strix.ai/) — AI-powered autonomous penetration testing platform.
 - [vx-underground](https://vx-underground.org/) — Large public malware research archive and security library.
 
