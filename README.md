@@ -3740,6 +3740,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Have I Been Pwned](https://haveibeenpwned.com/) — Essential breach-monitoring tool to check if your email or passwords appeared in data leaks.
 - [Incogni](https://incogni.com/) — Automated personal data removal service that continuously opts you out of data brokers.
 - [EasyOptOuts](https://easyoptouts.com/) — Affordable automated data-broker removal service that scrubs your personal info from people-search sites.
+- [f*ck data brokers](https://databrokers.dev/) — Free, open-source, local-first Python and MCP tool for finding official data-broker registry records and preparing opt-out or deletion requests.
 - [SearXNG](https://github.com/searxng/searxng) — Privacy-first, self-hosted open-source metasearch engine aggregating 240+ search services with zero tracking.
 - [Brave Search](https://search.brave.com/) — Independent, privacy-preserving search engine built on its own index with zero user profiling.
 - [DeFlock](https://deflock.me/) — Crowdsourced map of automated license plate reader (ALPR) surveillance cameras.
