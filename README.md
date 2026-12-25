@@ -1,7 +1,7 @@
 # One Nomad
 One Nomad is a curated directory of the internet's best websites, tools, apps, and brands—organized into 93 categories spanning AI, software, finance, travel, tech, and everyday life.
 
-❓ [Suggestions and Feedback](https://docs.google.com/forms/d/e/1FAIpQLSftS-21R9QOYEZi1phnTvqxf0--9lWGTgvYrYh7hjnqTY7PNQ/viewform?usp=preview)
+❓ [Suggestions and Feedback](https://docs.google.com/forms/d/e/1FAIpQLSftS-21R9QOYEZi1phnTvqxf0--9lWGTgvYrYh7hjnqTY7PNQ/viewform)
 
 ***
 
@@ -1323,7 +1323,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Pursuit — Columbia Icefield Adventure](https://www.pursuit.com/experiences/columbia-icefield/columbia-icefield-adventure/) — Ice Explorer glacier tours on the Athabasca Glacier and glass-floored Columbia Icefield Skywalk along the Icefields Parkway.
 - [Lake Louise Ski Resort](https://www.skilouise.com/) — Banff National Park ski resort and year-round sightseeing gondola with alpine trails and wildlife viewing.
 - [Banff Sunshine Village](https://www.skibanff.com/) — Year-round Banff National Park ski and snowboard resort spanning three mountains with Sunshine Mountain Lodge, lift/snow reports, webcams, and summer Sunshine Meadows hiking.
-- [Rocky Mountaineer](https://www.rockymountaineer.com/) — Luxury glass-dome sightseeing train routes through the Canadian Rockies.
 - [Parks Canada Reservations](https://reservation.pc.gc.ca/) — Official booking portal for Canadian national park campsites, backcountry permits, and Discovery Passes.
 - [BC Parks Day-Use Passes](https://reserve.bcparks.ca/dayuse/) — Official reservation portal for British Columbia day-use trail and vehicle passes (such as Garibaldi and Joffre Lakes).
 - [Canooq Pass & Parking Checker](https://www.canooq.ca/tools/pass-parking-checker) — Canadian park pass and parking availability monitor with live alerts and booking rules across BC, Alberta, and Ontario parks.
@@ -1877,7 +1876,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 - [Docling](https://docling-project.github.io/docling/) — Open-source document parsing toolkit for converting complex PDFs and office docs into structured Markdown or JSON.
 - [copyparty](https://copyparty.eu/) — Portable self-hosted file server supporting HTTP, WebDAV, FTP, SFTP, and media indexing in a single script.
-- [LibreOffice](https://github.com/LibreOffice/core) — Free, open-source desktop office suite for documents, spreadsheets, and presentations.
+- [LibreOffice](https://www.libreoffice.org/) — Free, private, open-source desktop office suite compatible with Microsoft Office formats.
 
 ### Document & Knowledge Management
 - [Paperless-ngx](https://docs.paperless-ngx.com/) — Open-source document management system with OCR for searchable archives.
@@ -1970,7 +1969,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [r/SkincareAddiction](https://www.reddit.com/r/SkincareAddiction/) — Massive community sharing ingredient-matched budget alternatives to luxury skincare.
 - [r/fashionreps](https://www.reddit.com/r/fashionreps/) — Active community indexing quality-checked streetwear and apparel alternatives.
 - [RepsGuide](https://repsguide.com/) — Community directory and guides for replica fashion and sneakers.
-- [Mega Dupe Sheet (Google Sheets)](https://docs.google.com/spreadsheets/d/1zyyLPCHd-8AQwsB12xK8CZpj2btgsI58Jbj-qCmGpLE/edit?pli=1&gid=1440052989#gid=1440052989) — Community-curated spreadsheet of product dupes.
+- [Mega Dupe Sheet (Google Sheets)](https://docs.google.com/spreadsheets/d/1zyyLPCHd-8AQwsB12xK8CZpj2btgsI58Jbj-qCmGpLE/edit?gid=1440052989#gid=1440052989) — Community-curated spreadsheet of product dupes.
 
 [↑ Back to Top](#one-nomad)
 
@@ -2076,7 +2075,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [FutureMe](https://www.futureme.org/) — Write an email letter to your future self.
 
 ### Music & Chill YouTube Sessions
-- [Vinyl Latin Funk Session — Humano Studios](https://www.youtube.com/watch?v=_kPwVTuEDEg&list=RD_kPwVTuEDEg&index=1) — 60s Latin funk, psych, and garage vinyl studio session.
+- [Vinyl Latin Funk Session — Humano Studios](https://www.youtube.com/watch?v=_kPwVTuEDEg) — 60s Latin funk, psych, and garage vinyl studio session.
 - [Ambient Music Mix](https://www.youtube.com/watch?v=6MC1XqZSltw) — Long-form ambient music mix for focus or relaxation.
 
 ### Game Marketplaces & Repacks
@@ -2516,7 +2515,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [fzf](https://github.com/junegunn/fzf) — Blazing-fast general-purpose command-line fuzzy finder.
 - [ripgrep](https://github.com/BurntSushi/ripgrep) — Ultra-fast Rust line-oriented regex search tool respecting .gitignore.
 - [Neovim](https://github.com/neovim/neovim) — Hyperextensible, Lua-scriptable Vim-based terminal text editor.
-- [Lazygit](https://github.com/jesseduffield/lazygit) — Simple, fast terminal UI for managing Git commits, branches, and rebases.
 - [Zellij](https://github.com/zellij-org/zellij) — Modern Rust terminal workspace and multiplexer alternative to tmux.
 - [Dozzle](https://github.com/amir20/dozzle) — Lightweight, real-time web-based Docker container log viewer.
 - [Homepage](https://github.com/gethomepage/homepage) — Highly customizable, fast self-hosted application dashboard with 100+ service widgets.
@@ -2687,7 +2685,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Hideaway Screens](https://hideawayscreen.com/) — Decorative metal privacy screens, fencing, and gates.
 - [Ewing Outdoor Supply](https://www.ewingoutdoorsupply.com/) — Wholesale landscape, turf, and irrigation supplies.
 - [Living Earth](https://www.livingearthtechnology.com/) — Mulch, soil, compost, and bulk landscaping materials.
-- [Sta-Green (Lowe's)](https://www.lowes.com/search?searchTerm=sta+green) — Lawn fertilizers, grass seed, and garden soils.
+- [Sta-Green (Lowe's)](https://www.lowes.com/b/sta-green) — Lawn fertilizers, grass seed, and garden soils.
 - [SUPERthrive](https://www.amazon.com/SUPERthrive-VI30148-Plant-Vitamin-Solution/dp/B000OM82J0) — Original plant vitamin solution with kelp and Vitamin B1 since 1940.
 - [SCP Distributors](https://www.scppool.com/) — World's largest wholesale swimming pool supplies distributor.
 
@@ -3749,8 +3747,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Holehe](https://github.com/megadose/holehe) — OSINT tool that checks which websites an email address is registered on.
 - [OSINT Search](https://osintsearch.org/) — Open-source intelligence search platform.
 - [Maltego](https://www.maltego.com/) — Link-analysis and graphical OSINT investigation platform.
-- [UserSearch](https://usersearch.com/) — Professional web platform for investigators to research usernames, email addresses and phone numbers across integrated public and premium data.
-  Some username searches work without an account; full access requires an approved professional account (18+), and premium data is paid.
+- [UserSearch](https://usersearch.com/) — Professional web platform for investigators to research usernames, email addresses, and phone numbers across integrated public and premium data (some username searches work without an account; full access requires an approved 18+ account and paid data).
 - [Strix](https://www.strix.ai/) — AI-powered autonomous penetration testing platform.
 - [vx-underground](https://vx-underground.org/) — Large public malware research archive and security library.
 
@@ -4040,7 +4037,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Vetted](https://vetted.ai/) — AI shopping research assistant that summarizes product reviews and tracks prices.
 - [Honest Brand Reviews](https://www.honestbrandreviews.com/) — In-depth reviews of direct-to-consumer (DTC) brands and products.
 - [The Brand Ledger](https://ledger.worseonpurpose.com/) — Tracks consumer brands whose product quality has declined over time.
-- [Personal BIFL Bible (Google Docs)](https://docs.google.com/document/d/18mNjTbQo2lAsooXA022Qwe60rrBn41IuwAsaUGqc2HM/edit?pli=1&tab=t.0#heading=h.67m41mp1yhzi) — Curated Buy-It-For-Life (BIFL) personal purchasing guide.
+- [Personal BIFL Bible (Google Docs)](https://docs.google.com/document/d/18mNjTbQo2lAsooXA022Qwe60rrBn41IuwAsaUGqc2HM/edit?tab=t.0#heading=h.67m41mp1yhzi) — Curated Buy-It-For-Life (BIFL) personal purchasing guide.
 
 ### Marketplaces & Specialty Brands
 - [ShopGoodwill](https://shopgoodwill.com/) — Official online thrift auction site for Goodwill stores across the US.
@@ -4253,7 +4250,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Proxmox VE](https://www.proxmox.com/) — Open-source enterprise virtualization platform for VMs and LXC containers.
 - [jSpreadsheet Online Editor](https://jspreadsheet.com/online-editor) — Interactive browser spreadsheet editor built on the jSpreadsheet library.
 - [Best of Show HN](https://bestofshowhn.com/) — Searchable archive of the highest-upvoted Show HN launches and indie tools by year, month, and topic.
-- [NetBird](https://netbird.io/) — Open-source WireGuard-based zero-trust mesh VPN.
 - [GNU Emacs](https://www.gnu.org/software/emacs/) — Extensible, customizable open-source text editor and computing environment.
 - [Ladybird](https://ladybird.org/) — Truly independent, open-source web browser built from scratch.
 - [aria2](https://github.com/aria2/aria2/) — Lightweight, multi-protocol, multi-source command-line download utility.
@@ -4760,7 +4756,6 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 
 ### Productivity & Disk Tools
 - [Notepad++](https://notepad-plus-plus.org/) — Fast, free open-source text and source code editor.
-- [LibreOffice](https://www.libreoffice.org/) — Free, private, open-source office suite compatible with Microsoft Office formats.
 - [MiniTool Partition Wizard](https://www.minitool.com/partition-manager/) — Disk partition manager for resizing, cloning, and formatting drives.
 
 ### Bootable USBs & Official OS Downloads
