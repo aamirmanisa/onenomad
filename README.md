@@ -2613,6 +2613,7 @@ One Nomad is a curated directory of the internet's best websites, tools, apps, a
 - [Ada Health](https://ada.com/) — AI-powered symptom assessment and personal health guide app.
 - [Function Health](https://www.functionhealth.com/) — Membership-based preventive longevity platform offering 100+ annual blood biomarkers.
 - [AccessHealth](https://www.myaccesshealth.org/) — Nonprofit community health center network in Fort Bend and Waller Counties, Texas providing primary care, dental, and behavioral health services.
+- [Health Vietnam](https://healthvietnam.com/) — Free browser-private clinical calculators, 52 evidence-based health quizzes across 28 specialties, 134,700+ Vietnam medical & BHYT facilities, and read-only MCP/API access (educational reference only).
 
 ### Pharmacy & Prescription Savings
 - [Mark Cuban Cost Plus Drugs](https://costplusdrugs.com/) — Transparent, low-cost online pharmacy pricing generic medications at cost plus a flat markup.
