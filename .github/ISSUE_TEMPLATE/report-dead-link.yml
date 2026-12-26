@@ -1,0 +1,53 @@
+name: Report Dead Link
+description: Report a broken, redirected, parked, or outdated link in the directory.
+title: "[Broken Link] "
+labels: ["broken-link"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping keep **One Nomad** fresh and accurate.
+  - type: input
+    id: url
+    attributes:
+      label: Broken URL
+      placeholder: https://example.com/
+      description: Paste the exact URL currently listed in One Nomad.
+    validations:
+      required: true
+  - type: input
+    id: category
+    attributes:
+      label: Category
+      placeholder: e.g., Artificial Intelligence
+      description: The category or file where the link appears.
+    validations:
+      required: true
+  - type: dropdown
+    id: issue_type
+    attributes:
+      label: Issue Type
+      options:
+        - 404 / Dead domain
+        - Redirected to new URL
+        - Parked / spam / hijacked
+        - Paywalled or shut down
+        - Duplicate entry
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: replacement
+    attributes:
+      label: Replacement URL (optional)
+      placeholder: https://new-example.com/
+      description: If the site moved or has a direct successor, share its HTTPS URL.
+    validations:
+      required: false
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional Context (optional)
+      placeholder: Any extra details that help maintainers verify quickly.
+    validations:
+      required: false

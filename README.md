@@ -2,24 +2,48 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img alt="One Nomad — Curated directory of 3,602 links across 93 categories" src="assets/hero-light.svg" width="100%">
+    <img alt="One Nomad — Curated directory of 3,593 links across 93 categories" src="assets/hero-light.svg" width="100%">
   </picture>
 </p>
 
 <p align="center">
   <a href="https://aamirmanisa.github.io/onenomad/"><img src="https://img.shields.io/badge/Live_Search-GitHub_Pages-0F766E?style=flat-square" alt="Live Search Site"></a>
-  <img src="https://img.shields.io/badge/Entries-3%2C602-0F172A?style=flat-square" alt="3,602 Entries">
+  <img src="https://img.shields.io/badge/Entries-3%2C593-0F172A?style=flat-square" alt="3,593 Entries">
   <img src="https://img.shields.io/badge/Categories-93-0F172A?style=flat-square" alt="93 Categories">
   <a href="https://github.com/aamirmanisa/onenomad/actions/workflows/check-readme.yml"><img src="https://github.com/aamirmanisa/onenomad/actions/workflows/check-readme.yml/badge.svg?style=flat-square" alt="Check Markdown"></a>
-  <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-Welcome-0F766E?style=flat-square" alt="PRs Welcome"></a>
+  <a href="https://github.com/aamirmanisa/onenomad/actions/workflows/pages.yml"><img src="https://github.com/aamirmanisa/onenomad/actions/workflows/pages.yml/badge.svg?style=flat-square" alt="Deploy GitHub Pages"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-0F172A?style=flat-square" alt="MIT License"></a>
+  <a href="https://github.com/aamirmanisa/onenomad/stargazers"><img src="https://img.shields.io/github/stars/aamirmanisa/onenomad?style=flat-square&color=0F766E" alt="GitHub Stars"></a>
+  <a href="https://github.com/aamirmanisa/onenomad/commits/main"><img src="https://img.shields.io/github/last-commit/aamirmanisa/onenomad?style=flat-square&color=0F172A" alt="Last Commit"></a>
+  <a href="https://aamirmanisa.github.io/onenomad/feed.xml"><img src="https://img.shields.io/badge/RSS-feed.xml-0F766E?style=flat-square" alt="RSS Feed"></a>
 </p>
 
 <p align="center">
   <strong><a href="https://aamirmanisa.github.io/onenomad/">Search the Live Directory</a></strong> ·
-  <a href="https://docs.google.com/forms/d/e/1FAIpQLSftS-21R9QOYEZi1phnTvqxf0--9lWGTgvYrYh7hjnqTY7PNQ/viewform">Suggest a Link</a> ·
+  <a href="https://github.com/aamirmanisa/onenomad/issues/new?template=suggest-link.yml&labels=submission">Suggest a Link</a> ·
   <a href="CONTRIBUTING.md">Contributing</a> ·
   <a href="DESIGN.md">Design System</a> ·
   <a href="https://github.com/aamirmanisa/Products">Companion: Products</a>
+</p>
+
+<p align="center">
+  <a href="https://aamirmanisa.github.io/onenomad/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/preview-dark.png">
+      <source media="(prefers-color-scheme: light)" srcset="assets/preview-light.png">
+      <img alt="One Nomad live search web app preview" src="assets/preview-light.png" width="100%">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <strong>Starter Collections:</strong>
+  <a href="https://aamirmanisa.github.io/onenomad/?view=collections">Browse All Collections</a> ·
+  <a href="https://aamirmanisa.github.io/onenomad/?view=saved">Saved Bookmarks</a> ·
+  <a href="https://aamirmanisa.github.io/onenomad/?q=open+source">Open Source</a> ·
+  <a href="https://aamirmanisa.github.io/onenomad/?q=privacy">Privacy &amp; OPSEC</a> ·
+  <a href="https://aamirmanisa.github.io/onenomad/feed.xml">RSS Feed</a> ·
+  <a href="https://aamirmanisa.github.io/onenomad/llms.txt">llms.txt</a>
 </p>
 
 > **Division of labor:** **One Nomad** indexes *websites, brands, apps, tools, and services*. For *specific buy-it-for-life physical items and SKUs*, see [Products](https://github.com/aamirmanisa/Products).
@@ -47,11 +71,21 @@
 | [💼 Money, Business & Careers](categories/money-and-business.md) | 9 | 330 |
 | [🛍️ Shopping, Apparel & Gear](categories/shopping-and-gear.md) | 15 | 497 |
 | [🏠 Home, Food & Health](categories/home-food-and-health.md) | 13 | 382 |
-| [🎬 Media, Design & Reading](categories/media-design-and-reading.md) | 17 | 674 |
+| [🎬 Media, Design & Reading](categories/media-design-and-reading.md) | 17 | 673 |
 | [⚡ Productivity, Learning & Comms](categories/productivity-and-comms.md) | 7 | 214 |
 | [✈️ Travel, Transit & Weather](categories/travel-and-transit.md) | 5 | 167 |
-| [🌍 Regions, Countries & World Data](categories/regions-and-world.md) | 13 | 576 |
+| [🌍 Regions, Countries & World Data](categories/regions-and-world.md) | 13 | 575 |
 | [✨ Futuristic & Random](categories/other.md) | 2 | 64 |
+
+## Contribute in 60 seconds
+
+1. **[Open the Suggest a Link form](https://github.com/aamirmanisa/onenomad/issues/new?template=suggest-link.yml&labels=submission)** — fill in title, canonical HTTPS URL, category, and one-line description.
+2. **Or submit a PR directly** — run `python3 scripts/add_link.py --title "Name" --url "https://example.com/" --desc "One-line description." --category "Category"` and `python3 scripts/validate.py`.
+3. **Spot a broken link or want to chat?** Use [Report Dead Link](https://github.com/aamirmanisa/onenomad/issues/new?template=report-dead-link.yml&labels=broken-link) or join [GitHub Discussions](https://github.com/aamirmanisa/onenomad/discussions).
+
+<sub>No GitHub account? Use the optional <a href="https://docs.google.com/forms/d/e/1FAIpQLSftS-21R9QOYEZi1phnTvqxf0--9lWGTgvYrYh7hjnqTY7PNQ/viewform">Google Form</a>.</sub>
+
+---
 
 ## All 93 Categories (A–Z)
 
@@ -81,3 +115,7 @@
 
 ### [Futuristic & Random ✨](categories/other.md)
 [Futuristic Products](categories/other.md#futuristic-products) · [Random](categories/other.md#random)
+
+---
+
+<sub>One Nomad is released under the <a href="LICENSE">MIT License</a> · <a href="CODE_OF_CONDUCT.md">Code of Conduct</a> · <a href="SECURITY.md">Security Policy</a></sub>

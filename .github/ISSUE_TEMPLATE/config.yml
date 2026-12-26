@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: GitHub Discussions
+    url: https://github.com/aamirmanisa/onenomad/discussions
+    about: Ask questions, share collections, or discuss directory organization.
+  - name: Suggest a Physical Product (aamirmanisa/Products)
+    url: https://github.com/aamirmanisa/Products
+    about: Specific buy-it-for-life physical items and SKUs belong in the companion Products repo.

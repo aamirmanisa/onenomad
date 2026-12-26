@@ -1,0 +1,142 @@
+name: Suggest a Link
+description: Propose a website, brand, app, tool, or service for One Nomad.
+title: "[Add] "
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Suggest a high-signal **website, brand, app, tool, or service** for **One Nomad**.
+        For specific buy-it-for-life physical items and SKUs, use [aamirmanisa/Products](https://github.com/aamirmanisa/Products).
+  - type: input
+    id: title
+    attributes:
+      label: Title
+      placeholder: e.g., Example Tool
+      description: Short canonical name of the website, app, or service.
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: HTTPS URL
+      placeholder: https://example.com/
+      description: Canonical HTTPS URL with no tracking parameters (utm_*, fbclid, gclid, etc.).
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      description: Choose the best matching category in One Nomad.
+      options:
+        - "Accounting and Budget"
+        - "Africa"
+        - "Amazon"
+        - "Android"
+        - "App and Web Development"
+        - "Apparel"
+        - "Architecture"
+        - "Artificial Intelligence"
+        - "Auctions"
+        - "Audio and Music"
+        - "Aviation and Vessel Tracker"
+        - "Bath and Beauty"
+        - "Bed"
+        - "Bioscience"
+        - "Books"
+        - "Browser and Extensions"
+        - "Business"
+        - "Buyer Clubs"
+        - "Canada"
+        - "Cell Phone and MVNO Plans"
+        - "China"
+        - "Credit Cards"
+        - "Crypto"
+        - "Currency and Metals"
+        - "Custom Products"
+        - "Design and Creativity"
+        - "Discounts and Deals"
+        - "Docs and Files"
+        - "Dupes"
+        - "Education and Courses"
+        - "Electricity"
+        - "Entertainment"
+        - "Europe and United Kingdom"
+        - "Events"
+        - "Finance"
+        - "Financial Markets and Trading"
+        - "Fitness"
+        - "Food and Drinks"
+        - "Footwear"
+        - "Fragrances"
+        - "Furniture and Home Decor"
+        - "Futuristic Products"
+        - "GitHub"
+        - "Glasses"
+        - "Grocery"
+        - "Health and Medicine"
+        - "History"
+        - "Home"
+        - "Images and Photos"
+        - "India"
+        - "International Companies"
+        - "Japan"
+        - "Jewelry"
+        - "Kitchen"
+        - "Linux"
+        - "Local"
+        - "Meetings and Video Calls"
+        - "Money Transfer and Exchange"
+        - "Movies and TV"
+        - "Navigation and Maps"
+        - "Networking and Storage"
+        - "News and Articles"
+        - "Newsletters"
+        - "Open Source"
+        - "Pakistan"
+        - "Piracy"
+        - "Podcasts and Software"
+        - "Privacy"
+        - "Productivity"
+        - "Random"
+        - "Read it Later"
+        - "Real Estate"
+        - "Recipes"
+        - "Shipping"
+        - "Shopping and Products"
+        - "Smart Home"
+        - "Social"
+        - "South Korea"
+        - "Sports"
+        - "Startup Investment and Crowdfunding"
+        - "Tech"
+        - "Tools"
+        - "Toys and Games"
+        - "Travel"
+        - "Turkiye"
+        - "US and Government"
+        - "United Arab Emirates"
+        - "Vehicles"
+        - "Video and Animation"
+        - "Watches"
+        - "Weather"
+        - "Windows"
+        - "World Data"
+    validations:
+      required: true
+  - type: input
+    id: description
+    attributes:
+      label: One-line Description
+      placeholder: Concise one-sentence description explaining what it does.
+      description: Keep it neutral, concise, and end with a period.
+    validations:
+      required: true
+  - type: checkboxes
+    id: duplicate_check
+    attributes:
+      label: Duplicate Check
+      options:
+        - label: I searched One Nomad and confirmed this URL is not already listed.
+          required: true

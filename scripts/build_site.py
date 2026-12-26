@@ -9,6 +9,7 @@ import html
 import json
 import os
 import re
+import shutil
 import struct
 from urllib.parse import quote, urlparse
 from xml.sax.saxutils import escape as xml_escape
@@ -449,11 +450,11 @@ HTML_TEMPLATE = r"""<!doctype html>
   <meta property="og:description" content="Discover __ITEM_COUNT__ curated websites, apps, AI tools, and privacy picks across __CAT_COUNT__ categories.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://aamirmanisa.github.io/onenomad/">
-  <meta property="og:image" content="https://aamirmanisa.github.io/onenomad/og-image.svg">
+  <meta property="og:image" content="https://aamirmanisa.github.io/onenomad/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="One Nomad — Curated Websites, Tools &amp; Apps">
   <meta name="twitter:description" content="Discover __ITEM_COUNT__ curated websites, apps, AI tools, and privacy picks.">
-  <meta name="twitter:image" content="https://aamirmanisa.github.io/onenomad/og-image.svg">
+  <meta name="twitter:image" content="https://aamirmanisa.github.io/onenomad/og-image.png">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -2083,7 +2084,9 @@ HTML_TEMPLATE = r"""<!doctype html>
       const err = validateSub(fd);
       if (err) { subErr.textContent = err; subErr.hidden = false; return; }
       subErr.hidden = true;
-      const md = `- [${fd.get("title")}](${fd.get("url")}) — ${fd.get("desc")}`;
+      const rawDesc = String(fd.get("desc") || "").trim();
+      const desc = rawDesc && !/[.!?]$/.test(rawDesc) ? rawDesc + "." : rawDesc;
+      const md = `- [${String(fd.get("title") || "").trim()}](${String(fd.get("url") || "").trim()}) — ${desc}`;
       try { await navigator.clipboard.writeText(md); toast("Copied Markdown entry"); } catch (_) {}
     };
     document.getElementById("subForm").onsubmit = e => {
@@ -2091,9 +2094,14 @@ HTML_TEMPLATE = r"""<!doctype html>
       const fd = new FormData(e.target);
       const err = validateSub(fd);
       if (err) { subErr.textContent = err; subErr.hidden = false; return; }
-      const title = encodeURIComponent(`Add ${fd.get("title")} to ${fd.get("cat")}`);
-      const body = encodeURIComponent(`- [${fd.get("title")}](${fd.get("url")}) — ${fd.get("desc")}\n\nCategory: ${fd.get("cat")}`);
-      window.open(`https://github.com/aamirmanisa/onenomad/issues/new?title=${title}&body=${body}`, "_blank", "noopener,noreferrer");
+      const rawTitle = String(fd.get("title") || "").trim();
+      const rawUrl = String(fd.get("url") || "").trim();
+      const rawCat = String(fd.get("cat") || "").trim();
+      const rawDesc = String(fd.get("desc") || "").trim();
+      const desc = rawDesc && !/[.!?]$/.test(rawDesc) ? rawDesc + "." : rawDesc;
+      const title = encodeURIComponent(`[Add] ${rawTitle}`);
+      const body = encodeURIComponent(`### Title\n\n${rawTitle}\n\n### HTTPS URL\n\n${rawUrl}\n\n### Category\n\n${rawCat}\n\n### One-line Description\n\n${desc}\n\n### Duplicate Check\n\n- [x] I searched One Nomad and confirmed this URL is not already listed.`);
+      window.open(`https://github.com/aamirmanisa/onenomad/issues/new?template=suggest-link.yml&labels=submission&title=${title}&body=${body}`, "_blank", "noopener,noreferrer");
       subM.close();
     };
 
@@ -2209,6 +2217,9 @@ def main():
         f.write(build_favicon_ico())
     with open(os.path.join(OUT_DIR, "og-image.svg"), "w", encoding="utf-8") as f:
         f.write(build_og_image_svg(item_count, cat_count, len(topics)))
+    og_png_src = os.path.join(ROOT, "assets", "og-image.png")
+    if os.path.exists(og_png_src):
+        shutil.copy2(og_png_src, os.path.join(OUT_DIR, "og-image.png"))
     with open(os.path.join(OUT_DIR, "manifest.webmanifest"), "w", encoding="utf-8") as f:
         f.write(build_manifest(item_count, cat_count))
     with open(os.path.join(OUT_DIR, "sw.js"), "w", encoding="utf-8") as f:

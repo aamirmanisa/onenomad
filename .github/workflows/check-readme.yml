@@ -3,9 +3,9 @@ name: Check Markdown
 on:
   push:
     branches: [main]
-    paths: ["**/*.md", ".github/workflows/check-readme.yml"]
+    paths: ["**/*.md", "assets/hero-*.svg", "scripts/*.py", ".github/workflows/check-readme.yml"]
   pull_request:
-    paths: ["**/*.md", ".github/workflows/check-readme.yml"]
+    paths: ["**/*.md", "assets/hero-*.svg", "scripts/*.py", ".github/workflows/check-readme.yml"]
 
 jobs:
   validate-markdown:
@@ -13,76 +13,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Validate markdown links, anchors, and formatting
-        run: |
-          python3 - <<'PY'
-          import glob, os, re, sys
-          from collections import defaultdict
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
 
-          def slugify(text):
-              s = text.lower()
-              s = re.sub(r"`|\*\*|\*|__|_", "", s)
-              s = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", s)
-              s = re.sub(r"[^\w\s-]", "", s, flags=re.U)
-              s = re.sub(r"\s+", "-", s.strip())
-              return s
+      - name: Validate markdown, links, duplicates, and stats
+        run: python3 scripts/validate.py
 
-          md_files = sorted(["README.md", "CONTRIBUTING.md"] + glob.glob("categories/*.md"))
-          md_files = [f for f in md_files if os.path.exists(f)]
-
-          # Pre-compute anchors for every file
-          file_anchors = {}
-          for path in md_files:
-              with open(path, "r", encoding="utf-8") as f:
-                  lines = f.read().splitlines()
-              anchors = set()
-              seen = defaultdict(int)
-              for line in lines:
-                  m = re.match(r"^(#{1,6})\s+(.*)$", line)
-                  if m:
-                      sl = slugify(m.group(2).strip())
-                      anchors.add(f"{sl}-{seen[sl]}" if seen[sl] else sl)
-                      seen[sl] += 1
-              file_anchors[os.path.normpath(path)] = anchors
-
-          errors = []
-          for path in md_files:
-              with open(path, "r", encoding="utf-8") as f:
-                  lines = f.read().splitlines()
-              norm_path = os.path.normpath(path)
-              base_dir = os.path.dirname(norm_path)
-              for i, line in enumerate(lines, 1):
-                  if line != line.rstrip():
-                      errors.append(f"{path}:L{i}: trailing whitespace")
-                  for m in re.finditer(r"\[([^\]]*)\]\(([^)]*)\)", line):
-                      text, url = m.group(1), m.group(2).strip()
-                      if not text.strip():
-                          errors.append(f"{path}:L{i}: empty link text for {url}")
-                      if not url:
-                          errors.append(f"{path}:L{i}: empty URL for [{text}]")
-                      elif url.startswith("#"):
-                          if url[1:].lower() not in file_anchors[norm_path]:
-                              errors.append(f"{path}:L{i}: broken internal anchor {url}")
-                      elif url.startswith("http://"):
-                          errors.append(f"{path}:L{i}: non-HTTPS URL {url}")
-                      elif url.startswith("https://"):
-                          if "(" in url:
-                              errors.append(f"{path}:L{i}: unescaped '(' in URL {url}")
-                          if "chrome.google.com/webstore/" in url:
-                              errors.append(f"{path}:L{i}: legacy Chrome Web Store URL {url}")
-                      else:
-                          target, _, anchor = url.partition("#")
-                          target_path = os.path.normpath(os.path.join(base_dir, target))
-                          if target_path not in file_anchors:
-                              errors.append(f"{path}:L{i}: broken relative file link {url}")
-                          elif anchor and anchor.lower() not in file_anchors[target_path]:
-                              errors.append(f"{path}:L{i}: broken cross-file anchor {url}")
-
-          if errors:
-              print(f"Found {len(errors)} issue(s):")
-              for e in errors[:50]:
-                  print(" -", e)
-              sys.exit(1)
-
-          print(f"PASS: validated {len(md_files)} markdown file(s), 0 errors.")
-          PY
+      - name: Smoke test static site build
+        run: python3 scripts/build_site.py

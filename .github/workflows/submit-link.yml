@@ -1,0 +1,85 @@
+name: Submit Approved Link PR
+
+on:
+  issues:
+    types: [labeled]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  create-submission-pr:
+    if: >-
+      github.event.label.name == 'approved' &&
+      contains(github.event.issue.labels.*.name, 'submission')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Parse issue form and add link
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          python3 - <<'PY'
+          import os, re, subprocess, sys
+
+          body = os.environ.get("ISSUE_BODY", "")
+
+          def extract(label):
+              pattern = rf"### {re.escape(label)}\s*\r?\n\r?\n(.+?)(?=\r?\n\r?\n### |\Z)"
+              m = re.search(pattern, body, re.S)
+              return m.group(1).strip() if m else ""
+
+          title = extract("Title")
+          url = extract("HTTPS URL")
+          category = extract("Category")
+          desc = extract("One-line Description")
+
+          missing = [k for k, v in [("Title", title), ("HTTPS URL", url), ("Category", category), ("One-line Description", desc)] if not v or v == "_No response_"]
+          if missing:
+              print(f"ERROR: Missing required issue form fields: {', '.join(missing)}", file=sys.stderr)
+              sys.exit(1)
+
+          # Write PR title to GITHUB_ENV
+          with open(os.environ["GITHUB_ENV"], "a", encoding="utf-8") as env_f:
+              env_f.write(f"SUB_TITLE={title}\n")
+              env_f.write(f"SUB_CATEGORY={category}\n")
+
+          cmd = [
+              sys.executable, "scripts/add_link.py",
+              "--title", title,
+              "--url", url,
+              "--desc", desc,
+              "--category", category,
+          ]
+          subprocess.check_call(cmd)
+          PY
+
+      - name: Validate directory
+        run: python3 scripts/validate.py
+
+      - name: Create branch, commit, push, and open PR
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          BRANCH="submission/issue-${ISSUE_NUMBER}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$BRANCH"
+          git add categories/*.md README.md assets/hero-light.svg assets/hero-dark.svg
+          git commit -m "Add ${SUB_TITLE} to ${SUB_CATEGORY} (#${ISSUE_NUMBER})"
+          git push -u origin "$BRANCH"
+          gh pr create \
+            --base main \
+            --head "$BRANCH" \
+            --title "Add ${SUB_TITLE} to ${SUB_CATEGORY}" \
+            --body "Automated PR created from approved submission #${ISSUE_NUMBER}.
+
+          Closes #${ISSUE_NUMBER}."
