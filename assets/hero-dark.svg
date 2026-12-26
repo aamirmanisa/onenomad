@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="One Nomad — Curated directory of 3,600+ websites, tools, apps, and brands across 93 categories">
+  <defs>
+    <pattern id="grid-d" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="accent-d" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="18" fill="#0B1120"/>
+  <rect width="1200" height="320" rx="18" fill="url(#grid-d)" opacity="0.7"/>
+  <rect width="1200" height="320" rx="18" fill="none" stroke="#1E293B" stroke-width="2"/>
+  <rect x="64" y="56" width="64" height="5" rx="2.5" fill="url(#accent-d)"/>
+  <g transform="translate(960, 160)" opacity="0.95">
+    <circle r="92" fill="none" stroke="#334155" stroke-width="1.5"/>
+    <circle r="64" fill="none" stroke="#2DD4BF" stroke-width="1.5" stroke-dasharray="4 6" opacity="0.55"/>
+    <circle r="6" fill="#2DD4BF"/>
+    <path d="M0 -78 L10 0 L0 16 L-10 0 Z" fill="#2DD4BF"/>
+    <path d="M0 78 L10 0 L0 -16 L-10 0 Z" fill="#475569"/>
+    <text x="0" y="-102" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">INDEX</text>
+  </g>
+  <text x="64" y="136" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="60" font-weight="800" letter-spacing="-1.5">One Nomad</text>
+  <text x="64" y="182" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="22" font-weight="400">A curated field guide to the internet's best websites, tools, apps, and brands.</text>
+  <g transform="translate(64, 218)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600">
+    <rect x="0" y="0" width="144" height="36" rx="18" fill="#111827" stroke="#334155"/>
+    <text x="72" y="23" text-anchor="middle" fill="#2DD4BF">3,602 LINKS</text>
+    <rect x="158" y="0" width="156" height="36" rx="18" fill="#111827" stroke="#334155"/>
+    <text x="236" y="23" text-anchor="middle" fill="#F1F5F9">93 CATEGORIES</text>
+    <rect x="328" y="0" width="160" height="36" rx="18" fill="#111827" stroke="#334155"/>
+    <text x="408" y="23" text-anchor="middle" fill="#F1F5F9">9 TOPIC GUIDES</text>
+  </g>
+</svg>

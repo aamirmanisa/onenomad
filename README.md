@@ -1,10 +1,41 @@
-# One Nomad
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+    <img alt="One Nomad — Curated directory of 3,602 links across 93 categories" src="assets/hero-light.svg" width="100%">
+  </picture>
+</p>
 
-One Nomad is a curated directory of the internet's best websites, tools, apps, and brands—organized into **93 categories** across **9 topic guides** (3,595 curated entries).
+<p align="center">
+  <a href="https://aamirmanisa.github.io/onenomad/"><img src="https://img.shields.io/badge/Live_Search-GitHub_Pages-0F766E?style=flat-square" alt="Live Search Site"></a>
+  <img src="https://img.shields.io/badge/Entries-3%2C602-0F172A?style=flat-square" alt="3,602 Entries">
+  <img src="https://img.shields.io/badge/Categories-93-0F172A?style=flat-square" alt="93 Categories">
+  <a href="https://github.com/aamirmanisa/onenomad/actions/workflows/check-readme.yml"><img src="https://github.com/aamirmanisa/onenomad/actions/workflows/check-readme.yml/badge.svg?style=flat-square" alt="Check Markdown"></a>
+  <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-Welcome-0F766E?style=flat-square" alt="PRs Welcome"></a>
+</p>
 
-> **Looking for specific buy-it-for-life item picks?** See the companion [Products](https://github.com/aamirmanisa/Products) repo. **One Nomad** focuses on websites, brands, tools, apps, and services; **Products** focuses on specific durable SKUs and buying recommendations.
+<p align="center">
+  <strong><a href="https://aamirmanisa.github.io/onenomad/">Search the Live Directory</a></strong> ·
+  <a href="https://docs.google.com/forms/d/e/1FAIpQLSftS-21R9QOYEZi1phnTvqxf0--9lWGTgvYrYh7hjnqTY7PNQ/viewform">Suggest a Link</a> ·
+  <a href="CONTRIBUTING.md">Contributing</a> ·
+  <a href="DESIGN.md">Design System</a> ·
+  <a href="https://github.com/aamirmanisa/Products">Companion: Products</a>
+</p>
 
-❓ [Suggestions and Feedback](https://docs.google.com/forms/d/e/1FAIpQLSftS-21R9QOYEZi1phnTvqxf0--9lWGTgvYrYh7hjnqTY7PNQ/viewform) · 📝 [Contributing Guide](CONTRIBUTING.md)
+> **Division of labor:** **One Nomad** indexes *websites, brands, apps, tools, and services*. For *specific buy-it-for-life physical items and SKUs*, see [Products](https://github.com/aamirmanisa/Products).
+
+---
+
+## Start Here
+
+| Pick | What It Is | Where |
+|---|---|---|
+| **[Artificial Intelligence](categories/ai-tech-and-dev.md#artificial-intelligence)** | 196 curated AI tools, models, coding agents, and workflows | `AI, Tech & Dev` |
+| **[Open Source](categories/ai-tech-and-dev.md#open-source)** | Self-hosted alternatives to pricey SaaS subscriptions | `AI, Tech & Dev` |
+| **[Privacy](categories/ai-tech-and-dev.md#privacy)** | Search engines, VPNs, data-broker removal, and OPSEC | `AI, Tech & Dev` |
+| **[Credit Cards & Rewards](categories/money-and-business.md#credit-cards)** | Points optimization, calculators, and travel hacks | `Money & Business` |
+| **[Discounts & Deals](categories/shopping-and-gear.md#discounts-and-deals)** | Trackers, warehouse outlets, and price-drop tools | `Shopping & Gear` |
+| **[Travel](categories/travel-and-transit.md#travel)** | Flight deals, lounges, rail routes, and packing tools | `Travel & Transit` |
 
 ---
 
