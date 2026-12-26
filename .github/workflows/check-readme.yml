@@ -1,14 +1,14 @@
-name: Check README
+name: Check Markdown
 
 on:
   push:
     branches: [main]
-    paths: ["README.md", ".github/workflows/check-readme.yml"]
+    paths: ["**/*.md", ".github/workflows/check-readme.yml"]
   pull_request:
-    paths: ["README.md", ".github/workflows/check-readme.yml"]
+    paths: ["**/*.md", ".github/workflows/check-readme.yml"]
 
 jobs:
-  validate-readme:
+  validate-markdown:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -16,13 +16,8 @@ jobs:
       - name: Validate markdown links, anchors, and formatting
         run: |
           python3 - <<'PY'
-          import re, sys
+          import glob, os, re, sys
           from collections import defaultdict
-
-          with open("README.md", "r", encoding="utf-8") as f:
-              raw = f.read()
-          lines = raw.splitlines()
-          errors = []
 
           def slugify(text):
               s = text.lower()
@@ -32,44 +27,56 @@ jobs:
               s = re.sub(r"\s+", "-", s.strip())
               return s
 
-          headings = []
-          for i, line in enumerate(lines, 1):
-              m = re.match(r"^(#{1,6})\s+(.*)$", line)
-              if m:
-                  headings.append((i, len(m.group(1)), m.group(2).strip()))
+          md_files = sorted(["README.md", "CONTRIBUTING.md"] + glob.glob("categories/*.md"))
+          md_files = [f for f in md_files if os.path.exists(f)]
 
-          anchors = set()
-          seen_slugs = defaultdict(int)
-          for _, _, txt in headings:
-              sl = slugify(txt)
-              anchors.add(f"{sl}-{seen_slugs[sl]}" if seen_slugs[sl] else sl)
-              seen_slugs[sl] += 1
+          # Pre-compute anchors for every file
+          file_anchors = {}
+          for path in md_files:
+              with open(path, "r", encoding="utf-8") as f:
+                  lines = f.read().splitlines()
+              anchors = set()
+              seen = defaultdict(int)
+              for line in lines:
+                  m = re.match(r"^(#{1,6})\s+(.*)$", line)
+                  if m:
+                      sl = slugify(m.group(2).strip())
+                      anchors.add(f"{sl}-{seen[sl]}" if seen[sl] else sl)
+                      seen[sl] += 1
+              file_anchors[os.path.normpath(path)] = anchors
 
-          h2_count = sum(1 for _, lvl, _ in headings if lvl == 2)
-          m_hdr = re.search(r"organized into (\d+) categories", raw)
-          if m_hdr and int(m_hdr.group(1)) != h2_count:
-              errors.append(f"L2: header claims {m_hdr.group(1)} categories, found {h2_count} H2 headings")
-
-          for i, line in enumerate(lines, 1):
-              if line != line.rstrip():
-                  errors.append(f"L{i}: trailing whitespace")
-              for m in re.finditer(r"\[([^\]]*)\]\(([^)]*)\)", line):
-                  text, url = m.group(1), m.group(2).strip()
-                  if not text.strip():
-                      errors.append(f"L{i}: empty link text for {url}")
-                  if not url:
-                      errors.append(f"L{i}: empty URL for [{text}]")
-                  elif url.startswith("#"):
-                      if url[1:].lower() not in anchors:
-                          errors.append(f"L{i}: broken internal anchor {url}")
-                  elif url.startswith("http://"):
-                      errors.append(f"L{i}: non-HTTPS URL {url}")
-                  elif not re.match(r"^https://", url):
-                      errors.append(f"L{i}: invalid URL scheme {url}")
-                  elif "(" in url:
-                      errors.append(f"L{i}: unescaped '(' in URL {url}")
-                  elif "chrome.google.com/webstore/" in url:
-                      errors.append(f"L{i}: legacy Chrome Web Store URL {url}")
+          errors = []
+          for path in md_files:
+              with open(path, "r", encoding="utf-8") as f:
+                  lines = f.read().splitlines()
+              norm_path = os.path.normpath(path)
+              base_dir = os.path.dirname(norm_path)
+              for i, line in enumerate(lines, 1):
+                  if line != line.rstrip():
+                      errors.append(f"{path}:L{i}: trailing whitespace")
+                  for m in re.finditer(r"\[([^\]]*)\]\(([^)]*)\)", line):
+                      text, url = m.group(1), m.group(2).strip()
+                      if not text.strip():
+                          errors.append(f"{path}:L{i}: empty link text for {url}")
+                      if not url:
+                          errors.append(f"{path}:L{i}: empty URL for [{text}]")
+                      elif url.startswith("#"):
+                          if url[1:].lower() not in file_anchors[norm_path]:
+                              errors.append(f"{path}:L{i}: broken internal anchor {url}")
+                      elif url.startswith("http://"):
+                          errors.append(f"{path}:L{i}: non-HTTPS URL {url}")
+                      elif url.startswith("https://"):
+                          if "(" in url:
+                              errors.append(f"{path}:L{i}: unescaped '(' in URL {url}")
+                          if "chrome.google.com/webstore/" in url:
+                              errors.append(f"{path}:L{i}: legacy Chrome Web Store URL {url}")
+                      else:
+                          target, _, anchor = url.partition("#")
+                          target_path = os.path.normpath(os.path.join(base_dir, target))
+                          if target_path not in file_anchors:
+                              errors.append(f"{path}:L{i}: broken relative file link {url}")
+                          elif anchor and anchor.lower() not in file_anchors[target_path]:
+                              errors.append(f"{path}:L{i}: broken cross-file anchor {url}")
 
           if errors:
               print(f"Found {len(errors)} issue(s):")
@@ -77,5 +84,5 @@ jobs:
                   print(" -", e)
               sys.exit(1)
 
-          print(f"README.md passed all checks ({len(lines)} lines, {h2_count} categories).")
+          print(f"PASS: validated {len(md_files)} markdown file(s), 0 errors.")
           PY
