@@ -27,16 +27,6 @@
 </p>
 
 <p align="center">
-  <a href="https://aamirmanisa.github.io/onenomad/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/preview-dark.png">
-      <source media="(prefers-color-scheme: light)" srcset="assets/preview-light.png">
-      <img alt="One Nomad live search web app preview" src="assets/preview-light.png" width="100%">
-    </picture>
-  </a>
-</p>
-
-<p align="center">
   <strong>Starter Collections:</strong>
   <a href="https://aamirmanisa.github.io/onenomad/?view=collections">Browse All Collections</a> ·
   <a href="https://aamirmanisa.github.io/onenomad/?view=saved">Saved Bookmarks</a> ·
