@@ -713,6 +713,7 @@
 - [f*ck data brokers](https://databrokers.dev/) — Free, open-source, local-first Python and MCP tool for finding official data-broker registry records and preparing opt-out or deletion requests.
 - [SearXNG](https://github.com/searxng/searxng) — Privacy-first, self-hosted open-source metasearch engine aggregating 240+ search services with zero tracking.
 - [Brave Search](https://search.brave.com/) — Independent, privacy-preserving search engine built on its own index with zero user profiling.
+- [OpenHack](https://openhack.com/) — Always-on AI security engineer for context-aware codebase scanning, AI pentesting, supply-chain checks, and verified automated patching. 
 - [DeFlock](https://deflock.me/) — Crowdsourced map of automated license plate reader (ALPR) surveillance cameras.
 - [Eyes on Flock](https://eyesonflock.com/) — Aggregator of Flock Safety transparency portal data.
 - [Sherlock](https://sherlockproject.xyz/) — Open-source OSINT tool to hunt usernames across hundreds of social networks.
