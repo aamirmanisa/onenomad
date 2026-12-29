@@ -252,6 +252,7 @@
 - [West Elm](https://www.westelm.com/) — Mid-century modern furniture and contemporary home decor.
 - [Living Spaces](https://www.livingspaces.com/) — Furniture and home decor retailer with customizable seating.
 - [Cantoni](https://www.cantoni.com/) — Modern Italian luxury furniture and interior design.
+- [Kismas](https://kismas.com/) — Lithuanian design studio crafting minimalist aluminum tables and shelving, sculptural glass-and-metal lamps, and Italian-woven Merino wool blankets.   
 - [Sohomod](https://www.sohomod.com/) — Modern and contemporary online furniture store.
 - [Chita Living](https://chitaliving.com/) — Direct-to-consumer modern sofas, recliners, and dining furniture.
 - [Zenduce](https://www.zenduce.com/) — Modern home furniture and decor.
