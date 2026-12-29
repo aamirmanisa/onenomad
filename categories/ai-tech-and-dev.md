@@ -104,6 +104,7 @@
 - [Onlook](https://www.onlook.com/) — Open-source local-first visual canvas editor for live Git repositories that connects directly to your Claude Code or Codex account.
 - [Rune](https://github.com/anomalyco/rune) — Native cross-platform Rust UI framework by Anomaly with headless PNG and element-tree rendering built for AI agent loops.   
 - [Lazygit](https://lazygit.dev/) — Lightweight terminal UI for managing Git commits, branches, rebases, and stashes.
+- [Superfile](https://superfile.dev/) — Modern multi-panel terminal file manager (`spf`) with live file and image previews, customizable Vim keybindings, and built-in themes.  
 - [OpenUI](https://www.openui.com/) — Open-source standard and infrastructure for generative UI, letting AI apps and agents respond with interactive components using your own design system.
 - [Svelte](https://svelte.dev/) — Compiler-driven frontend framework for building fast, reactive web apps with minimal boilerplate.
 - [HTMX](https://htmx.org/) — Lightweight library bringing AJAX, WebSockets, and transitions directly to HTML attributes.
