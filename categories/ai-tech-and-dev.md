@@ -605,6 +605,7 @@
 - [Awesome Self-Hosted](https://awesome-selfhosted.net/) — Comprehensive community directory of free, self-hostable software.
 - [selfh.st](https://selfh.st/apps/) — Premier directory, weekly newsletter, and annual user survey tracking the self-hosted software ecosystem.
 - [AlternativeTo](https://alternativeto.net/) — Crowdsourced software discovery platform for finding free and open-source alternatives to any paid app.
+- [OpenSourceProjects.dev](https://www.opensourceprojects.dev/) — Curated discovery directory for trending and under-the-radar open-source GitHub repositories.  
 - [OpenSourceAlternative.to](https://www.opensourcealternative.to/) — Discover open-source alternatives to popular SaaS tools.
 - [Open Source Projects](https://opensourceprojects.dev/) — Platform for discovering and showcasing open-source projects.
 
