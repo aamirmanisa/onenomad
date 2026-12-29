@@ -100,6 +100,9 @@
 - [shadcn/ui](https://ui.shadcn.com/) — Accessible, copy-and-paste React component library built with Tailwind CSS.
 - [MapCN](https://www.mapcn.dev/) — Interactive map components for React and Next.js.
 - [Astro](https://astro.build/) — Content-focused web framework shipping zero JavaScript by default with Islands architecture.
+- [awesome-design-md](https://github.com/VoltAgent/awesome-design-md) — Curated collection of `DESIGN.md` brand design system specs (Google Stitch format) that AI coding agents read to generate matching UI.
+- [Onlook](https://www.onlook.com/) — Open-source local-first visual canvas editor for live Git repositories that connects directly to your Claude Code or Codex account.
+- [Rune](https://github.com/anomalyco/rune) — Native cross-platform Rust UI framework by Anomaly with headless PNG and element-tree rendering built for AI agent loops.   
 - [Lazygit](https://lazygit.dev/) — Lightweight terminal UI for managing Git commits, branches, rebases, and stashes.
 - [OpenUI](https://www.openui.com/) — Open-source standard and infrastructure for generative UI, letting AI apps and agents respond with interactive components using your own design system.
 - [Svelte](https://svelte.dev/) — Compiler-driven frontend framework for building fast, reactive web apps with minimal boilerplate.
