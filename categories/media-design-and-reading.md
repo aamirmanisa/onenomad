@@ -267,6 +267,7 @@
 - [Land-book](https://land-book.com/) — Curated gallery of website and landing page design inspiration.
 - [Lapa Ninja](https://www.lapa.ninja/) — Landing page design inspiration gallery.
 - [Curated Design](https://curated.design/) — Handpicked web design inspiration catalog.
+- [UIArchives](https://uiarchives.com/) — Hand-curated index of UI component libraries, design tools, OG images, app icons, and agent design skills.  
 - [25 UI Design Inspiration Websites (Reddit)](https://www.reddit.com/r/webdesign/comments/1q6dmix/25_ui_design_inspiration_websites_worth/) — Community thread listing top UI/UX inspiration sites.
 
 ### Design & Creative Studios
