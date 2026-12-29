@@ -1,0 +1,172 @@
+  <a class="skip" href="#mainContent">Skip to results</a>
+  <div class="frame">
+    <header>
+      <a class="identity" href="./"><svg aria-hidden="true" viewBox="0 0 32 32" fill="currentColor"><path d="M0 29V3H7L24 19V3H32V29H25L8 13V29Z"/><circle cx="16" cy="5" r="4"/></svg> One Nomad</a>
+      <nav aria-label="Main">
+        <button data-view-tab="directory" class="active">Discover</button>
+        <button data-view-tab="collections">Collections</button>
+        <button data-view-tab="saved" id="savedNav">Saved (0)</button>
+      </nav>
+      <aside class="rail"><h2>Topics</h2><div class="pills" id="topicPills" role="group" aria-label="Filter by topic"></div></aside>
+      <div class="utilities">
+        <button id="themeBtn" aria-label="Change theme" title="Change theme"><svg width="19" height="19" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path fill="currentColor" d="M10 2a8 8 0 0 0 0 16Z"/></svg></button>
+        <button id="cmdBtn" aria-label="Quick search" title="Quick search">⌘ K</button>
+        <button id="submitNavBtn" class="solid">+ Submit</button>
+      </div>
+    </header>
+
+    <div class="workspace">
+      <section id="heroSec">
+        <div class="mast">
+          <div><h1>Discover<i>.</i></h1><p id="heroSub">Loading the directory…</p></div>
+          <form id="heroForm" role="search">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l7 7"/></svg>
+            <input id="heroQ" aria-label="Search One Nomad" type="search" autocomplete="off" placeholder="Search links, tools and topics">
+            <button type="button" id="clearQ" hidden aria-label="Clear search">✕</button>
+            <kbd>/</kbd>
+          </form>
+        </div>
+        <div id="featured" aria-label="Featured categories"><a class="poster" href="?cat=Design+and+Creativity" style="--tone:#c9affe">
+          <b>01</b><svg aria-hidden="true" viewBox="0 0 210 210"><ellipse cx="105" cy="105" rx="21" ry="96" transform="rotate(0 105 105)" fill="#3e237f"/><ellipse cx="105" cy="105" rx="21" ry="96" transform="rotate(18 105 105)" fill="#3e237f"/><ellipse cx="105" cy="105" rx="21" ry="96" transform="rotate(36 105 105)" fill="#3e237f"/><ellipse cx="105" cy="105" rx="21" ry="96" transform="rotate(54 105 105)" fill="#3e237f"/><ellipse cx="105" cy="105" rx="21" ry="96" transform="rotate(72 105 105)" fill="#3e237f"/><ellipse cx="105" cy="105" rx="21" ry="96" transform="rotate(90 105 105)" fill="#3e237f"/><ellipse cx="105" cy="105" rx="21" ry="96" transform="rotate(108 105 105)" fill="#3e237f"/><ellipse cx="105" cy="105" rx="21" ry="96" transform="rotate(126 105 105)" fill="#3e237f"/><ellipse cx="105" cy="105" rx="21" ry="96" transform="rotate(144 105 105)" fill="#3e237f"/><ellipse cx="105" cy="105" rx="21" ry="96" transform="rotate(162 105 105)" fill="#3e237f"/><circle cx="105" cy="105" r="28" fill="#ebffa4"/></svg>
+          <strong>Design</strong><small><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 16 16 4M5 4h11v11"/></svg></small>
+        </a>
+<a class="poster" href="?cat=Open+Source" style="--tone:#a0dcff">
+          <b>02</b><svg aria-hidden="true" viewBox="0 0 210 210"><rect x="13" y="14" width="184" height="184" transform="rotate(0 105 105)" stroke="#154959" stroke-width="5" fill="none"/><rect x="22" y="23" width="166" height="166" transform="rotate(7 105 105)" stroke="#154959" stroke-width="5" fill="none"/><rect x="31" y="32" width="148" height="148" transform="rotate(14 105 105)" stroke="#154959" stroke-width="5" fill="none"/><rect x="40" y="41" width="130" height="130" transform="rotate(21 105 105)" stroke="#154959" stroke-width="5" fill="none"/><rect x="49" y="50" width="112" height="112" transform="rotate(28 105 105)" stroke="#154959" stroke-width="5" fill="none"/><rect x="58" y="59" width="94" height="94" transform="rotate(35 105 105)" stroke="#154959" stroke-width="5" fill="none"/><rect x="67" y="68" width="76" height="76" transform="rotate(42 105 105)" stroke="#154959" stroke-width="5" fill="none"/><rect x="76" y="77" width="58" height="58" transform="rotate(49 105 105)" stroke="#154959" stroke-width="5" fill="none"/><rect x="85" y="86" width="40" height="40" transform="rotate(56 105 105)" stroke="#154959" stroke-width="5" fill="none"/><rect x="94" y="95" width="22" height="22" transform="rotate(63 105 105)" stroke="#154959" stroke-width="5" fill="none"/></svg>
+          <strong>Open source</strong><small><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 16 16 4M5 4h11v11"/></svg></small>
+        </a>
+<a class="poster" href="?cat=Audio+and+Music" style="--tone:#ff9972">
+          <b>03</b><svg aria-hidden="true" viewBox="0 0 210 210"><path d="M-6 11 Q60 -83 105 11 T216 11" stroke="#802b18" stroke-width="5" fill="none"/><path d="M-6 22 Q60 -72 105 22 T216 22" stroke="#802b18" stroke-width="5" fill="none"/><path d="M-6 33 Q60 -61 105 33 T216 33" stroke="#802b18" stroke-width="5" fill="none"/><path d="M-6 44 Q60 -50 105 44 T216 44" stroke="#802b18" stroke-width="5" fill="none"/><path d="M-6 55 Q60 -39 105 55 T216 55" stroke="#802b18" stroke-width="5" fill="none"/><path d="M-6 66 Q60 -28 105 66 T216 66" stroke="#802b18" stroke-width="5" fill="none"/><path d="M-6 77 Q60 -17 105 77 T216 77" stroke="#802b18" stroke-width="5" fill="none"/><path d="M-6 88 Q60 -6 105 88 T216 88" stroke="#802b18" stroke-width="5" fill="none"/><path d="M-6 99 Q60 5 105 99 T216 99" stroke="#802b18" stroke-width="5" fill="none"/><path d="M-6 110 Q60 16 105 110 T216 110" stroke="#802b18" stroke-width="5" fill="none"/><path d="M-6 121 Q60 27 105 121 T216 121" stroke="#802b18" stroke-width="5" fill="none"/><path d="M-6 132 Q60 38 105 132 T216 132" stroke="#802b18" stroke-width="5" fill="none"/><path d="M-6 143 Q60 49 105 143 T216 143" stroke="#802b18" stroke-width="5" fill="none"/><path d="M-6 154 Q60 60 105 154 T216 154" stroke="#802b18" stroke-width="5" fill="none"/><path d="M-6 165 Q60 71 105 165 T216 165" stroke="#802b18" stroke-width="5" fill="none"/><path d="M-6 176 Q60 82 105 176 T216 176" stroke="#802b18" stroke-width="5" fill="none"/><path d="M-6 187 Q60 93 105 187 T216 187" stroke="#802b18" stroke-width="5" fill="none"/><path d="M-6 198 Q60 104 105 198 T216 198" stroke="#802b18" stroke-width="5" fill="none"/></svg>
+          <strong>Music</strong><small><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 16 16 4M5 4h11v11"/></svg></small>
+        </a>
+<a class="poster" href="?cat=Travel" style="--tone:#cced7e">
+          <b>04</b><svg aria-hidden="true" viewBox="0 0 210 210"><ellipse cx="105" cy="105" rx="94" ry="9" transform="rotate(-40 105 105)" stroke="#284017" stroke-width="4" fill="none"/><ellipse cx="105" cy="105" rx="94" ry="18" transform="rotate(-40 105 105)" stroke="#284017" stroke-width="4" fill="none"/><ellipse cx="105" cy="105" rx="94" ry="27" transform="rotate(-40 105 105)" stroke="#284017" stroke-width="4" fill="none"/><ellipse cx="105" cy="105" rx="94" ry="36" transform="rotate(-40 105 105)" stroke="#284017" stroke-width="4" fill="none"/><ellipse cx="105" cy="105" rx="94" ry="45" transform="rotate(-40 105 105)" stroke="#284017" stroke-width="4" fill="none"/><ellipse cx="105" cy="105" rx="94" ry="54" transform="rotate(-40 105 105)" stroke="#284017" stroke-width="4" fill="none"/><ellipse cx="105" cy="105" rx="94" ry="63" transform="rotate(-40 105 105)" stroke="#284017" stroke-width="4" fill="none"/><ellipse cx="105" cy="105" rx="94" ry="72" transform="rotate(-40 105 105)" stroke="#284017" stroke-width="4" fill="none"/><ellipse cx="105" cy="105" rx="94" ry="81" transform="rotate(-40 105 105)" stroke="#284017" stroke-width="4" fill="none"/><ellipse cx="105" cy="105" rx="94" ry="90" transform="rotate(-40 105 105)" stroke="#284017" stroke-width="4" fill="none"/></svg>
+          <strong>Travel</strong><small><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 16 16 4M5 4h11v11"/></svg></small>
+        </a></div>
+      </section>
+      <section id="collectionsSec" hidden>
+        <h1>Collections</h1>
+        <div id="colGrid"></div>
+      </section>
+      <div id="dirWrap">
+        <div class="line">
+          <h2 id="scope">Discover</h2><span id="countTxt" role="status"></span>
+          <button id="resetBtn" hidden>Clear filters</button>
+          <div class="views">
+            <button id="colCards">Cards</button>
+            <button id="col2">Wide</button>
+            <button id="col3" class="active">Grid</button>
+            <button id="colList">List</button>
+          </div>
+        </div>
+        <div class="bar">
+          <select id="jump" aria-label="Topics"></select>
+          <button id="refineBtn" aria-expanded="false" aria-controls="refinePanel">Filters</button>
+          <button id="surpriseBtn">Random</button>
+          <button id="shuffle">Shuffle</button>
+          <button id="shareView">Copy view link</button>
+          <button id="pinSearch" class="solid" hidden>Save search</button>
+
+        </div>
+        <div id="pins"></div>
+        <div class="saved-tools" id="savedTools" hidden>
+          <button type="button" class="npill" id="exportSavedBtn">Copy saved MD</button>
+          <button type="button" class="npill" id="exportJsonBtn">Export JSON</button>
+          <button type="button" class="npill" id="importJsonBtn">Import JSON</button>
+          <input type="file" id="importJsonInput" accept="application/json,.json" hidden>
+        </div>
+        <div class="refine" id="refinePanel" hidden>
+      <div class="refine-inner">
+        <label>Category <select id="catSelect"><option value="">All categories</option></select></label>
+        <label id="subWrap" hidden>Subsection <select id="subSelect"><option value="">All subsections</option></select></label>
+        <label>Sort
+          <select id="sortSelect">
+            <option value="diverse">Curated mix</option>
+            <option value="az">A → Z</option>
+            <option value="za">Z → A</option>
+            <option value="cat">Category</option>
+          </select>
+        </label>
+
+      </div>
+    </div>
+        <main id="mainContent" tabindex="-1">
+          <div id="grid" class="grid"></div>
+          <button class="solid" id="moreBtn" hidden>Show more ↓</button>
+        </main>
+      </div>
+      <footer>
+        <strong>One Nomad</strong>
+        <a href="https://github.com/aamirmanisa/onenomad">GitHub <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+        <a href="feed.xml">RSS</a>
+        <a href="llms.txt">Text index</a>
+        <a href="https://github.com/aamirmanisa/onenomad/blob/main/CONTRIBUTING.md">Contribute</a>
+        <button popovertarget="shortcutsPop">Shortcuts</button>
+        <a href="https://aamirmanisa.github.io/Products/">Products <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+      </footer>
+    </div>
+  </div>
+  <button id="mobileCmd" aria-label="Quick search"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l7 7"/></svg></button>
+<div id="shortcutsPop" class="shortcuts-pop" popover>
+    <h3>Keyboard Shortcuts</h3>
+    <ul class="sc-list">
+      <li><span>Quick search</span><kbd class="kbd">⌘K</kbd></li>
+      <li><span>Focus search</span><kbd class="kbd">/</kbd></li>
+      <li><span>Prev / Next in modal</span><kbd class="kbd">← / →</kbd></li>
+      <li><span>Random pick</span><kbd class="kbd">R</kbd></li>
+      <li><span>Shortcuts help</span><kbd class="kbd">?</kbd></li>
+      <li><span>Close dialog</span><kbd class="kbd">Esc</kbd></li>
+    </ul>
+  </div>
+  <dialog class="cmd" id="cmdModal" aria-label="Quick search">
+    <div class="cmd-bar">
+      <input class="cmd-input" id="cmdInput" aria-label="Quick search" placeholder="Jump to any website, tool, or category…" autocomplete="off">
+      <button type="button" class="cmd-ai-btn" id="cmdAiBtn" hidden>Ask AI</button>
+    </div>
+    <div class="cmd-ai-out" id="cmdAiOut" hidden></div>
+    <div class="cmd-list" id="cmdList"></div>
+    <div class="cmd-foot"><span>↑↓ navigate</span><span>↵ open</span><span>esc close</span></div>
+  </dialog>
+
+  <dialog id="detailModal" aria-labelledby="dTitle">
+    <div class="m-head">
+      <div style="display:flex;gap:6px">
+        <button type="button" class="npill" id="prevBtn">← Prev</button>
+        <button type="button" class="npill" id="nextBtn">Next →</button>
+      </div>
+      <div style="display:flex;gap:6px">
+        <button type="button" class="npill" id="dShare">Share</button>
+        <button type="button" class="npill" id="dSave">Save</button>
+        <a class="cta" id="dVisit" target="_blank" rel="noopener noreferrer">Visit <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+        <button type="button" class="npill" id="dClose" aria-label="Close">✕</button>
+      </div>
+    </div>
+    <div class="m-body">
+      <div class="m-tabs">
+        <button type="button" class="npill active" data-tab="overview">Overview</button>
+        <button type="button" class="npill" data-tab="md">Markdown</button>
+        <button type="button" class="npill" data-tab="json">JSON</button>
+      </div>
+      <div id="tabContent"></div>
+    </div>
+  </dialog>
+
+  <dialog id="submitModal" aria-labelledby="subTitle">
+    <div class="m-head">
+      <strong id="subTitle">Submit a website or tool</strong>
+      <button type="button" class="npill" id="subClose" aria-label="Close">✕</button>
+    </div>
+    <form class="m-body" id="subForm">
+      <label class="field">Title<input name="title" required placeholder="e.g. Linear"></label>
+      <label class="field">URL (HTTPS)<input name="url" type="url" required placeholder="https://linear.app/"></label>
+      <div class="field-err" id="subErr" hidden></div>
+      <label class="field">Category<input name="cat" required placeholder="e.g. Productivity"></label>
+      <label class="field">Description<textarea name="desc" rows="2" required placeholder="Concise one-sentence description."></textarea></label>
+      <div style="display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap">
+        <button type="button" class="npill" id="subCopyMd">Copy Markdown</button>
+        <button type="submit" class="cta">Open GitHub Issue <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 16 16 4M5 4h11v11"/></svg></button>
+      </div>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
