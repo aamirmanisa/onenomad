@@ -1,33 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="One Nomad — Curated directory of 3,500+ websites, tools, apps, and brands across 93 categories">
-  <defs>
-    <pattern id="grid-l" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#E2E8F0" stroke-width="1"/>
-    </pattern>
-    <linearGradient id="accent-l" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0F766E"/>
-      <stop offset="100%" stop-color="#0284C7"/>
-    </linearGradient>
-  </defs>
-  <rect width="1200" height="320" rx="18" fill="#F7F6F2"/>
-  <rect width="1200" height="320" rx="18" fill="url(#grid-l)" opacity="0.65"/>
-  <rect width="1200" height="320" rx="18" fill="none" stroke="#E2E8F0" stroke-width="2"/>
-  <rect x="64" y="56" width="64" height="5" rx="2.5" fill="url(#accent-l)"/>
-  <g transform="translate(960, 160)" opacity="0.9">
-    <circle r="92" fill="none" stroke="#CBD5E1" stroke-width="1.5"/>
-    <circle r="64" fill="none" stroke="#0F766E" stroke-width="1.5" stroke-dasharray="4 6" opacity="0.6"/>
-    <circle r="6" fill="#0F766E"/>
-    <path d="M0 -78 L10 0 L0 16 L-10 0 Z" fill="#0F766E"/>
-    <path d="M0 78 L10 0 L0 -16 L-10 0 Z" fill="#94A3B8"/>
-    <text x="0" y="-102" text-anchor="middle" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">INDEX</text>
+  <rect width="1200" height="320" rx="18" fill="#202caa"/>
+  <g fill="#dbff6c" font-family="monospace" font-size="20">
+    <text x="56" y="69" letter-spacing="3">INDEPENDENT WEB DIRECTORY</text>
+    <text x="50" y="194" font-family="Arial,sans-serif" font-weight="bold" font-size="114" letter-spacing="-5">One Nomad</text>
+    <text x="56" y="264">3,593 LINKS</text>
+    <text x="240" y="264">93 CATEGORIES</text>
+    <text x="465" y="264">9 TOPIC GUIDES</text>
   </g>
-  <text x="64" y="136" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="60" font-weight="800" letter-spacing="-1.5">One Nomad</text>
-  <text x="64" y="182" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="22" font-weight="400">A curated field guide to the internet's best websites, tools, apps, and brands.</text>
-  <g transform="translate(64, 218)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600">
-    <rect x="0" y="0" width="144" height="36" rx="18" fill="#FFFFFF" stroke="#CBD5E1"/>
-    <text x="72" y="23" text-anchor="middle" fill="#0F766E">3,593 LINKS</text>
-    <rect x="158" y="0" width="156" height="36" rx="18" fill="#FFFFFF" stroke="#CBD5E1"/>
-    <text x="236" y="23" text-anchor="middle" fill="#0F172A">93 CATEGORIES</text>
-    <rect x="328" y="0" width="160" height="36" rx="18" fill="#FFFFFF" stroke="#CBD5E1"/>
-    <text x="408" y="23" text-anchor="middle" fill="#0F172A">9 TOPIC GUIDES</text>
-  </g>
+  <g transform="translate(700 12)"><g transform="translate(240,146) rotate(24)" stroke="#c4caff" fill="none" stroke-width="1.5">
+<circle r="125" fill="#303ee0"/><ellipse rx="22" ry="125"/><ellipse rx="51" ry="125"/><ellipse rx="79" ry="125"/><ellipse rx="103" ry="125"/><ellipse rx="119" ry="125"/><ellipse cy="-120" rx="35.0" ry="4.9"/><ellipse cy="-90" rx="86.7" ry="12.1"/><ellipse cy="-60" rx="109.7" ry="15.4"/><ellipse cy="-30" rx="121.3" ry="17.0"/><ellipse cy="0" rx="125.0" ry="17.5"/><ellipse cy="30" rx="121.3" ry="17.0"/><ellipse cy="60" rx="109.7" ry="15.4"/><ellipse cy="90" rx="86.7" ry="12.1"/><ellipse cy="120" rx="35.0" ry="4.9"/></g>
+<g transform="translate(240,146) rotate(-23)" fill="none" stroke="#dbff6c">
+<path d="M-116 -47C-264 -25 -257 57 0 57S265 -30 116 -47" stroke-width="4"/>
+<circle cx="-168" cy="33" r="10" fill="#dbff6c"/></g>
+<path fill="#dbff6c" d="M354 28Q357 78 402 79Q357 82 354 130Q351 82 306 79Q351 76 354 28M89 38Q90 61 112 62Q90 63 89 86Q88 63 66 62Q88 61 89 38"/></g>
 </svg>

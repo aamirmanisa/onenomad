@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build Swiss Curated v2 static web app for One Nomad from categories/*.md."""
+"""Build Directory static web app for One Nomad from categories/*.md."""
 from collections import Counter
 from datetime import datetime, timezone
 from email.utils import format_datetime
@@ -8,6 +8,7 @@ import hashlib
 import html
 import json
 import os
+from pathlib import Path
 import re
 import shutil
 import struct
@@ -1305,6 +1306,7 @@ HTML_TEMPLATE = r"""<!doctype html>
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
     }
+__DIRECTORY_CSS__
   </style>
 </head>
 <body>
@@ -1313,7 +1315,7 @@ HTML_TEMPLATE = r"""<!doctype html>
 
   <nav class="nav" aria-label="Primary">
     <div class="nav-left">
-      <img src="favicon.svg" alt="One Nomad" class="brand-mark" width="32" height="32">
+      <a class="wordmark" href="./">One Nomad</a>
       <button type="button" class="npill active" data-view-tab="directory">Directory</button>
       <button type="button" class="npill" data-view-tab="collections">Collections</button>
       <button type="button" class="npill" data-view-tab="saved" id="savedNav">Saved (0)</button>
@@ -1341,10 +1343,12 @@ HTML_TEMPLATE = r"""<!doctype html>
   </div>
 
   <section class="hero" id="heroSec">
-    <h1>What are you looking for?</h1>
+    <div class="intro">
+    <span class="edition">One Nomad   /   Web directory</span>
+    <h1>Explore the web.</h1>
     <p id="heroSub">Loading curated websites, open-source apps, AI tools, and brands…</p>
     <form class="prompt-bar" id="heroForm">
-      <input id="heroQ" type="search" placeholder="Search websites, tools, domains, or topics…" autocomplete="off" aria-label="Search directory">
+      <input id="heroQ" type="search" placeholder="Search sites or tools…" autocomplete="off" aria-label="Search directory">
       <button type="button" class="clear-x" id="clearQ" hidden aria-label="Clear search">✕</button>
       <button type="submit" class="submit-arrow" aria-label="Search">→</button>
     </form>
@@ -1355,6 +1359,13 @@ HTML_TEMPLATE = r"""<!doctype html>
       <button type="button" class="sug" data-q="open-source">Open source</button>
       <button type="button" class="sug" data-q="travel">Travel deals</button>
     </div>
+    </div>
+    <div class="illustration"><svg viewBox="0 0 470 290" aria-hidden="true"><g transform="translate(240,146) rotate(24)" stroke="#c4caff" fill="none" stroke-width="1.5">
+<circle r="125" fill="#303ee0"/><ellipse rx="22" ry="125"/><ellipse rx="51" ry="125"/><ellipse rx="79" ry="125"/><ellipse rx="103" ry="125"/><ellipse rx="119" ry="125"/><ellipse cy="-120" rx="35.0" ry="4.9"/><ellipse cy="-90" rx="86.7" ry="12.1"/><ellipse cy="-60" rx="109.7" ry="15.4"/><ellipse cy="-30" rx="121.3" ry="17.0"/><ellipse cy="0" rx="125.0" ry="17.5"/><ellipse cy="30" rx="121.3" ry="17.0"/><ellipse cy="60" rx="109.7" ry="15.4"/><ellipse cy="90" rx="86.7" ry="12.1"/><ellipse cy="120" rx="35.0" ry="4.9"/></g>
+<g transform="translate(240,146) rotate(-23)" fill="none" stroke="#dbff6c">
+<path d="M-116 -47C-264 -25 -257 57 0 57S265 -30 116 -47" stroke-width="4"/>
+<circle cx="-168" cy="33" r="10" fill="#dbff6c"/></g>
+<path fill="#dbff6c" d="M354 28Q357 78 402 79Q357 82 354 130Q351 82 306 79Q351 76 354 28M89 38Q90 61 112 62Q90 63 89 86Q88 63 66 62Q88 61 89 38"/></svg></div>
   </section>
 
   <section class="shell collections-sec" id="collectionsSec" hidden>
@@ -1364,10 +1375,11 @@ HTML_TEMPLATE = r"""<!doctype html>
   </section>
 
   <div id="dirWrap">
+    <aside class="rail"><h2>Topics</h2><div class="pills" id="topicPills" role="group" aria-label="Filter by topic"></div></aside>
+    <select id="jump" aria-label="Topics"></select>
     <div class="toolbar">
-      <div class="pills" id="topicPills" role="group" aria-label="Filter by topic"></div>
       <div class="bar-right">
-        <span id="countTxt">0 entries</span>
+        <span id="countTxt" aria-live="polite">0 entries</span>
         <div class="saved-tools" id="savedTools" hidden>
           <button type="button" class="npill" id="exportSavedBtn">Copy saved MD</button>
           <button type="button" class="npill" id="exportJsonBtn">Export JSON</button>
@@ -1375,11 +1387,19 @@ HTML_TEMPLATE = r"""<!doctype html>
           <input type="file" id="importJsonInput" accept="application/json,.json" hidden>
         </div>
         <div class="seg" role="group" aria-label="Grid density">
+          <button type="button" id="colCards" class="active">Cards</button>
           <button type="button" id="col2">2 col</button>
           <button type="button" id="col3" class="active">3 col</button>
           <button type="button" id="colList">List</button>
         </div>
-        <button type="button" class="npill" id="refineBtn">Filters</button>
+        <button type="button" class="npill" id="refineBtn" aria-expanded="false" aria-controls="refinePanel">Filters</button>
+        <div class="tools">
+          <button id="shuffle">Shuffle</button>
+          <button id="shareView">Copy view link</button>
+          <button id="pinSearch" hidden>Save search</button>
+          <button id="resetBtn" hidden>Reset filters</button>
+        </div>
+        <div class="tools" id="pins"></div>
       </div>
     </div>
 
@@ -1395,7 +1415,7 @@ HTML_TEMPLATE = r"""<!doctype html>
             <option value="cat">Category</option>
           </select>
         </label>
-        <button type="button" class="npill" id="resetBtn" hidden>Reset filters</button>
+
       </div>
     </div>
 
@@ -1650,7 +1670,7 @@ HTML_TEMPLATE = r"""<!doctype html>
     function renderTopics() {
       const counts = new Map();
       allItems.forEach(x => counts.set(x.tp, (counts.get(x.tp) || 0) + 1));
-      const el = document.getElementById("topicPills"); el.replaceChildren();
+      const el = document.getElementById("topicPills"); el.replaceChildren(); jump.replaceChildren();
       [["", allItems.length], ...topics.map(t => [t, counts.get(t) || 0])].forEach(([tp, cnt]) => {
         const b = document.createElement("button"); b.type = "button";
         b.className = "cpill" + (tp === activeTopic ? " active" : "");
@@ -1661,6 +1681,9 @@ HTML_TEMPLATE = r"""<!doctype html>
           activeTopic = tp; activeCat = ""; activeSub = "";
           renderTopics(); populateCats(); populateSubs(); apply();
         });
+        const selected = b.classList.contains("active");
+        b.setAttribute("aria-pressed", String(selected));
+        jump.add(new Option(n.textContent + " (" + c.textContent + ")", n.textContent, false, selected));
         el.appendChild(b);
       });
     }
@@ -1714,6 +1737,66 @@ HTML_TEMPLATE = r"""<!doctype html>
       });
     }
 
+    const jump = document.getElementById("jump");
+    const rail = document.querySelector(".pills");
+    jump.onchange = () => rail.children[jump.selectedIndex].click();
+
+    const pinKey = location.pathname + ":searches";
+    const pinButton = document.getElementById("pinSearch");
+    const shareButton = document.getElementById("shareView");
+    const shuffle = document.getElementById("shuffle");
+    let pins = [];
+    try {
+      const stored = JSON.parse(localStorage.getItem(pinKey));
+      if (Array.isArray(stored)) pins = stored.filter(x => typeof x === "string" && x.startsWith("?"));
+    } catch {}
+
+    function updateTools() {
+      const query = location.search;
+      const saved = viewTab === "saved";
+      shareButton.hidden = saved;
+      pinButton.hidden = saved || !query || pins.includes(query);
+      shuffle.hidden = filtered.length < 2;
+      const list = document.getElementById("pins");
+      list.replaceChildren();
+      for (const search of pins) {
+        const chip = document.createElement("span");
+        chip.className = "pin";
+        const link = document.createElement("a");
+        link.href = search;
+        link.textContent = [...new URLSearchParams(search).values()].join(" · ");
+        const remove = document.createElement("button");
+        remove.textContent = "×";
+        remove.setAttribute("aria-label", "Forget search " + link.textContent);
+        remove.onclick = () => storePins(pins.filter(x => x !== search));
+        chip.append(link, remove);
+        list.append(chip);
+      }
+    }
+
+    function storePins(next) {
+      try {
+        localStorage.setItem(pinKey, JSON.stringify(next));
+        pins = next;
+        updateTools();
+      } catch { toast("Browser storage unavailable"); }
+    }
+    pinButton.onclick = () => storePins([...pins, location.search]);
+    shareButton.onclick = async () => {
+      try {
+        await navigator.clipboard.writeText(location.href);
+        toast("View link copied");
+      } catch { toast("Copy the address from your browser"); }
+    };
+    shuffle.onclick = () => {
+      for (let i = filtered.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [filtered[i], filtered[j]] = [filtered[j], filtered[i]];
+      }
+      render(true);
+      toast("Shuffled this view once");
+    };
+
     function apply() {
       const terms = activeQ.toLowerCase().trim().split(/\s+/).filter(Boolean);
       const base = activeSort === "diverse" ? diverseItems : allItems;
@@ -1735,13 +1818,14 @@ HTML_TEMPLATE = r"""<!doctype html>
     }
 
     function render(reset = false) {
+      updateTools();
       if (reset) shown = PAGE_SIZE;
       const slice = filtered.slice(0, shown);
       const grid = document.getElementById("grid"); grid.replaceChildren();
       if (!slice.length) {
         const div = document.createElement("div"); div.className = "empty";
         div.textContent = viewTab === "saved" && !savedSet.size
-          ? "No saved links yet. Hover any card and click ☆ to save it."
+          ? "No saved links yet. Select ☆ to save it."
           : "No matching entries. Try a broader query or reset filters.";
         grid.appendChild(div);
       } else {
@@ -1790,7 +1874,7 @@ HTML_TEMPLATE = r"""<!doctype html>
 
           card.append(glow, head, body, metaEl);
           card.onclick = () => openDetail(idx);
-          card.onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openDetail(idx); } };
+          card.onkeydown = e => { if (e.target !== card) return; if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openDetail(idx); } };
           frag.appendChild(card);
         });
         grid.appendChild(frag);
@@ -1993,7 +2077,7 @@ HTML_TEMPLATE = r"""<!doctype html>
     document.getElementById("catSelect").onchange = e => withViewTransition(() => { activeCat = e.target.value; activeSub = ""; populateSubs(); apply(); });
     document.getElementById("subSelect").onchange = e => withViewTransition(() => { activeSub = e.target.value; apply(); });
     document.getElementById("sortSelect").onchange = e => withViewTransition(() => { activeSort = e.target.value; apply(); });
-    document.getElementById("refineBtn").onclick = () => { const p = document.getElementById("refinePanel"); p.hidden = !p.hidden; };
+    document.getElementById("refineBtn").onclick = () => { const p = document.getElementById("refinePanel"); p.hidden = !p.hidden; document.getElementById("refineBtn").setAttribute("aria-expanded", String(!p.hidden)); };
     document.getElementById("moreBtn").onclick = () => { shown += PAGE_SIZE; render(false); };
     document.getElementById("resetBtn").onclick = () => withViewTransition(() => {
       activeQ = ""; activeTopic = ""; activeCat = ""; activeSub = ""; activeSort = "diverse";
@@ -2045,9 +2129,11 @@ HTML_TEMPLATE = r"""<!doctype html>
       const g = document.getElementById("grid");
       g.classList.toggle("cols2", mode === "2");
       g.classList.toggle("list-view", mode === "list");
+      document.getElementById("colCards").classList.toggle("active", mode !== "list");
       ["col2","col3","colList"].forEach(id => document.getElementById(id).classList.remove("active"));
       document.getElementById(mode === "2" ? "col2" : mode === "list" ? "colList" : "col3").classList.add("active");
     });
+    document.getElementById("colCards").onclick = () => setDens("3");
     document.getElementById("col2").onclick = () => setDens("2");
     document.getElementById("col3").onclick = () => setDens("3");
     document.getElementById("colList").onclick = () => setDens("list");
@@ -2149,7 +2235,7 @@ HTML_TEMPLATE = r"""<!doctype html>
     fetch("data.json").then(r => r.json()).then(data => {
       topics = data.topics; allItems = data.items; diverseItems = roundRobin(allItems);
       const cats = new Set(allItems.map(x => x.c)).size;
-      document.getElementById("heroSub").textContent = `${allItems.length.toLocaleString()} curated websites, open-source apps, AI tools, and brands across ${cats} categories.`;
+      document.getElementById("heroSub").textContent = `${allItems.length.toLocaleString()} handpicked links across ${cats} categories.`;
       savePersist(); readURL(); renderTopics(); populateCats(); populateSubs(); renderCollections();
       setTab(viewTab);
     }).catch(() => { document.getElementById("heroSub").textContent = "Failed to load directory data."; });
@@ -2188,6 +2274,7 @@ HTML_TEMPLATE = r"""<!doctype html>
 
 
 def main():
+    css = (Path(ROOT) / "assets" / "directory.css").read_text(encoding="utf-8")
     topics, items, topic_files = parse_categories()
     assert len(items) > 3000, f"Unexpectedly few items: {len(items)}"
     assert all(x["u"].startswith("https://") for x in items), "Found non-HTTPS URL"
@@ -2198,10 +2285,10 @@ def main():
     cat_count = len(cat_counts)
 
     data_json = json.dumps({"topics": topics, "items": items}, ensure_ascii=False, separators=(",", ":"))
-    cache_ver = hashlib.sha256(data_json.encode("utf-8")).hexdigest()[:8]
+    cache_ver = hashlib.sha256((data_json + HTML_TEMPLATE + css).encode("utf-8")).hexdigest()[:8]
 
     rendered_html = (
-        HTML_TEMPLATE
+        HTML_TEMPLATE.replace("__DIRECTORY_CSS__", css)
         .replace("__ITEM_COUNT__", html.escape(f"{item_count:,}"))
         .replace("__CAT_COUNT__", html.escape(str(cat_count)))
         .replace("__JSON_LD__", build_json_ld(items, cat_counts))
@@ -2236,7 +2323,7 @@ def main():
         f.write(build_feed_xml(topics, items))
 
     print(
-        f"Built One Nomad Swiss Curated v2: {item_count} items across "
+        f"Built One Nomad Directory: {item_count} items across "
         f"{cat_count} categories / {len(topics)} topics (cache {cache_ver})"
     )
 

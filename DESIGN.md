@@ -1,46 +1,24 @@
-# One Nomad — Design System (`DESIGN.md`)
+# One Nomad design guide
 
-A **Swiss Curated v2** editorial directory design system built for instant scanning and zero visual clutter. Used across the GitHub Pages web app, social preview cards, and repository hero banners.
+The directory pairs cobalt (#202CAA) with lime (#DBFF6C), a wireframe globe and bold sans-serif titles. Each card groups a site’s initials and actions in a tinted strip. The README starts with common tasks and keeps a collapsible index for each topic. Category files remain the source of the listings.
 
-## 1. Visual Theme & Atmosphere
-High-contrast, calm, and unmistakably Swiss minimalist. **One Nomad** indexes 3,590+ websites, apps, tools, and brands—chrome recedes behind hairline rules, crisp typography, and subtle teal accents so links remain effortless to scan.
+## Finding entries
 
-## 2. Color Palette & Roles (`Swiss Curated v2`)
+The search box filters as visitors type. Desktop readers can scan the full index beside the results. At 960 px and below, a native selector replaces the index. At 760 px and below, cards stack and the navigation splits into two rows. Keep actions visible on touchscreens and reachable with a keyboard.
 
-### Light Mode
-- **Canvas** (`#FAFAFA`) — OG/editorial backdrop and light surface ground.
-- **Primary Background** (`#FFFFFF`) — Page background and elevated card surfaces.
-- **Surface** (`#F4F4F5`) / **Surface 2** (`#EAEAEF`) — Filter pills, search inputs, and subtle containers.
-- **Primary Ink** (`#0A0A0A`) — Headings, titles, and inverted primary buttons.
-- **Muted Ink** (`#64646D`) — Descriptions, domain labels, and metadata.
-- **Hairline Rule** (`#E5E5EA`) / **Strong Rule** (`#D1D1D8`) — 1px borders and dividers.
-- **Accent Teal** (`#0F766E`) — Active highlights, focus rings, and interactive callouts.
-- **Accent Soft** (`#CCFBF1`) — Tinted badge and chip backgrounds.
-- **Saved Rose** (`#BE123C`) / **Saved Soft** (`#FFE4E6`) — Bookmark/saved indicator states.
+**Save search** stores the current query parameters in this browser. Removing a saved search leaves starred entries intact. **Copy view link** includes the search and filters in the URL. Share it only when the query is suitable for sharing. Shuffle changes the current order temporarily. Starred entries stay local and have their own JSON export.
 
-### Dark Mode
-- **Primary Background** (`#0A0A0A`) — Deep obsidian canvas.
-- **Surface** (`#141416`) / **Surface 2** (`#1E1E22`) — Card surfaces, inputs, and secondary pills.
-- **Primary Ink** (`#FAFAFA`) — Headings, titles, and high-contrast text.
-- **Muted Ink** (`#9B9BA6`) — Descriptions, domains, and secondary labels.
-- **Hairline Rule** (`#242429`) / **Strong Rule** (`#35353C`) — 1px borders and dividers.
-- **Accent Teal** (`#2DD4BF`) / **Accent Soft** (`rgba(45, 212, 191, 0.14)`) — Dark-mode interactive accent.
-- **Saved Rose** (`#FB7185`) / **Saved Soft** (`rgba(251, 113, 133, 0.16)`) — Bookmark states.
+## Maintaining the design
 
-> Implementation uses native CSS `light-dark()` tokens in `scripts/build_site.py`, respecting both OS preference and explicit user toggle (`meta[name="color-scheme"]`).
+Edit [directory.css](assets/directory.css) for the layout and [build_site.py](scripts/build_site.py) for markup and behavior. The builder inlines the stylesheet and includes it in the offline cache version. Keep the light and dark README illustrations in sync with the site. Review the banner at narrow widths and check that long titles wrap.
 
-## 3. Typography Rules
-- **Display & Body:** `Inter`, `-apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif` — tight display tracking (`-0.045em` to `-0.03em`), weights `400 / 500 / 600 / 700`.
-- **Metadata / Counts / Shortcuts:** `JetBrains Mono`, `ui-monospace, SFMono-Regular, Menlo, monospace` — tabular numerals for entry counts, domain labels, and keyboard shortcut hints (`⌘K`, `/`, `R`).
+Run these checks from the repository root.
 
-## 4. Brand Mark & Visual Assets
-- **Favicon Mark (`site/favicon.svg` & `site/favicon.ico`):** Circular `#0A0A0A` badge enclosing a white compass ring (`#FFFFFF`, `stroke-width: 3.5`) with a centered teal dot (`#14B8A6`).
-- **Social Card (`site/og-image.png` / `assets/og-image.png`):** Crisp `1200×630` PNG rendered from `site/og-image.svg` using the `#FAFAFA` grid ground, white framed card, brand mark, Inter headline, and live JetBrains Mono count pills for reliable rendering across Slack, Discord, X, LinkedIn, and iMessage.
-- **Live App Previews (`assets/preview-light.png` & `assets/preview-dark.png`):** `1280×720` Retina screenshots rendered with Playwright and embedded in `README.md` via `<picture>`.
-- **README Hero Banners (`assets/hero-light.svg` & `assets/hero-dark.svg`):** Theme-aware SVG banners kept automatically in sync by `scripts/sync_stats.py`.
+```sh
+python3 scripts/sync_stats.py --check
+python3 scripts/validate.py
+python3 scripts/build_site.py
+python3 -m http.server 8000 --directory site
+```
 
-## 5. Layout Principles & Anti-Patterns
-- **Hairline borders over heavy shadows** for clean card separation.
-- **Pill-shaped controls** (`9999px`) for search, navigation, and topic filters.
-- **Instant local filtering** with zero backend calls, zero trackers, and offline PWA caching via `sw.js`.
-- **Avoid:** Purple gradients, noisy animations, stale hardcoded counts, or unescaped tracking parameters in curated URLs.
+Try a saved search after reloading, switch between list and cards, open an entry, and check the empty state. Test with a keyboard, reduced motion and both color schemes.
