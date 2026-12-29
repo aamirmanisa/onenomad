@@ -121,6 +121,7 @@
 - [Idea Browser](https://www.ideabrowser.com/) — Startup and business idea research platform.
 - [TrustMRR](https://trustmrr.com/) — Database of Stripe-verified startup revenues for indie hackers and SaaS buyers.
 - [Flourish](https://flourish.studio/) — Interactive data visualization and storytelling tool.
+- [BulkPublish](https://www.bulkpublish.com/) — Social media management tool to schedule posts, answer messages and comments, and track analytics across 15 networks.
 
 ### Finance, Legal, Compliance & Mailboxes
 - [Novo](https://www.novo.co/) — Free online business checking and banking for small businesses.
