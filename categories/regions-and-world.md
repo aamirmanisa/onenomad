@@ -444,6 +444,7 @@
 - [Alkaram Studio](https://us.alkaramstudio.com/) — Pakistani textile and ready-to-wear fashion brand.
 - [Bonanza Satrangi](https://bonanzasatrangi.com/) — Ready-to-wear, unstitched fabrics, and fragrances.
 - [Edenrobe](https://edenrobe.com/) — Family apparel brand offering ethnic and Western wear.
+- [LAAM](https://laam.com/) — Global online fashion marketplace carrying 1,000+ South Asian and Pakistani ethnic and western apparel, bridal, and jewelry brands.   
 - [Limelight](https://www.limelight.pk/) — Contemporary ready-to-wear women's clothing and accessories.
 - [Outfitters](https://outfitters.com.pk/) — Western casualwear, denim, and streetwear for men, women, and kids.
 - [Generation](https://generation.pk/) — Classic Pakistani women's ready-to-wear and heritage prints.
