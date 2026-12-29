@@ -174,6 +174,7 @@
 - [Notion](https://www.notion.com/) — All-in-one workspace for notes, wikis, databases, and project tracking.
 - [Flylighter](https://flylighter.com/) — Web clipper for capturing articles, highlights, and notes directly into Notion.
 - [Obsidian](https://obsidian.md/) — Local-first Markdown knowledge base and second brain with a massive community plugin ecosystem.
+- [Docmost](https://docmost.com/) — Open-source self-hostable collaborative wiki with real-time editing and built-in Draw.io, Excalidraw, and Mermaid diagrams. 
 - [Trilium Notes](https://triliumnotes.org/) — Hierarchical, self-hostable open-source note-taking app for building personal knowledge bases.
 - [Capacities](https://capacities.io/) — Object-based personal knowledge management studio built as a structured second brain.
 - [Anytype](https://anytype.io/) — Local-first, end-to-end encrypted, open-source Notion alternative.
@@ -228,6 +229,7 @@
 - [Kite](https://kite.video/) — Screen recorder built for polished product demo videos.
 - [Airpoint](https://www.airpoint.app/) — Presentation and meeting remote control app.
 - [Shottr](https://shottr.cc/) — Ultra-fast native macOS screenshot app with scrolling capture, pixel rulers, OCR, and instant redaction.
+- [TailRemote](https://github.com/LewisOrton/tailremote) — Tiny 0.5 MB native remote desktop host (macOS, Windows, Linux/Wayland) streaming up to 120fps P2P over Tailscale or LAN to any browser with drag-and-drop file transfer. 
 - [IINA](https://iina.io/) — Modern, open-source macOS media player built on mpv.
 - [AltTab](https://alt-tab-macos.netlify.app/) — Open-source Windows-style window switcher for macOS.
 - [Keka](https://www.keka.io/) — Clean, open-source file archiver and extractor for macOS.
