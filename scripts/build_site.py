@@ -11,7 +11,6 @@ import os
 from pathlib import Path
 import re
 import shutil
-import struct
 from urllib.parse import quote, urlparse
 from xml.sax.saxutils import escape as xml_escape
 
@@ -76,96 +75,23 @@ def parse_categories():
     return topics, items, topic_files
 
 
-FAVICON_SVG = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="32" fill="#0A0A0A"/>
-  <circle cx="32" cy="32" r="14" fill="none" stroke="#FFFFFF" stroke-width="3.5"/>
-  <circle cx="32" cy="32" r="4.5" fill="#14B8A6"/>
-</svg>"""
+BRAND_FILES = (
+    "favicon.svg", "favicon.ico", "apple-touch-icon.png",
+    "icon-192.png", "icon-512.png", "og-image.png",
+)
 
 
-def build_favicon_ico() -> bytes:
-    """Generate a valid 16x16 32-bit BGRA BMP-based .ico matching favicon.svg."""
-    w, h = 16, 16
-    pixels = bytearray()
-    cx, cy = 7.5, 7.5
-    # BMP pixel data is stored bottom-to-top
-    for y in range(h - 1, -1, -1):
-        for x in range(w):
-            dx, dy = x - cx, y - cy
-            dist = (dx * dx + dy * dy) ** 0.5
-            if dist <= 1.65:
-                # Teal dot #14B8A6 (BGRA)
-                pixels.extend((0xA6, 0xB8, 0x14, 0xFF))
-            elif 3.0 <= dist <= 4.3:
-                # White ring #FFFFFF
-                pixels.extend((0xFF, 0xFF, 0xFF, 0xFF))
-            elif dist <= 7.8:
-                # Dark badge #0A0A0A
-                pixels.extend((0x0A, 0x0A, 0x0A, 0xFF))
-            else:
-                pixels.extend((0x00, 0x00, 0x00, 0x00))
-    and_mask = bytes(4 * h)  # 16px row padded to 4 bytes
-    bmp_info = struct.pack(
-        "<IIIHHIIIIII",
-        40,  # biSize
-        w,
-        h * 2,  # biHeight (XOR + AND)
-        1,  # biPlanes
-        32,  # biBitCount
-        0,  # biCompression (BI_RGB)
-        len(pixels) + len(and_mask),
-        0,
-        0,
-        0,
-        0,
-    )
-    dib = bmp_info + bytes(pixels) + and_mask
-    ico_header = struct.pack("<HHH", 0, 1, 1)
-    ico_entry = struct.pack(
-        "<BBBBHHII",
-        w,
-        h,
-        0,  # colors
-        0,  # reserved
-        1,  # planes
-        32,  # bpp
-        len(dib),
-        6 + 16,  # offset to DIB
-    )
-    return ico_header + ico_entry + dib
+def publish_brand_assets() -> str:
+    """Version shared images and icons together so cached URLs follow artwork changes."""
+    digest = hashlib.sha256()
+    for name in BRAND_FILES:
+        source = Path(ROOT) / "assets" / name
+        digest.update(source.read_bytes())
+        shutil.copyfile(source, Path(OUT_DIR) / name)
+    return digest.hexdigest()[:12]
 
 
-def build_og_image_svg(item_count: int, cat_count: int, topic_count: int) -> str:
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
-  <defs>
-    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
-      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#E5E5EA" stroke-width="1"/>
-    </pattern>
-  </defs>
-  <rect width="1200" height="630" fill="#FAFAFA"/>
-  <rect width="1200" height="630" fill="url(#grid)" opacity="0.55"/>
-  <rect x="64" y="64" width="1072" height="502" rx="32" fill="#FFFFFF" stroke="#E5E5EA" stroke-width="2"/>
-  <g transform="translate(116, 120)">
-    <rect width="72" height="72" rx="36" fill="#0A0A0A"/>
-    <circle cx="36" cy="36" r="16" fill="none" stroke="#FFFFFF" stroke-width="4"/>
-    <circle cx="36" cy="36" r="5" fill="#14B8A6"/>
-  </g>
-  <text x="212" y="168" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="30" font-weight="600" letter-spacing="-0.03em" fill="#0A0A0A">One Nomad</text>
-  <text x="116" y="302" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="68" font-weight="700" letter-spacing="-0.045em" fill="#0A0A0A">Curated Websites,</text>
-  <text x="116" y="376" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="68" font-weight="700" letter-spacing="-0.045em" fill="#0F766E">Tools &amp; Apps.</text>
-  <text x="116" y="438" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="26" font-weight="400" fill="#64646D">Zero trackers · Instant local search · Swiss minimalist directory</text>
-  <g transform="translate(116, 480)">
-    <rect width="206" height="44" rx="22" fill="#0A0A0A"/>
-    <text x="103" y="29" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="18" font-weight="600" fill="#FFFFFF">{item_count:,} ENTRIES</text>
-    <rect x="222" width="214" height="44" rx="22" fill="#F4F4F5" stroke="#E5E5EA" stroke-width="1.5"/>
-    <text x="329" y="29" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="18" font-weight="600" fill="#0A0A0A">{cat_count} CATEGORIES</text>
-    <rect x="452" width="166" height="44" rx="22" fill="#CCFBF1"/>
-    <text x="535" y="29" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="18" font-weight="600" fill="#0F766E">{topic_count} TOPICS</text>
-  </g>
-</svg>"""
-
-
-def build_manifest(item_count: int, cat_count: int) -> str:
+def build_manifest(item_count: int, cat_count: int, brand_version: str) -> str:
     manifest = {
         "name": "One Nomad — Curated Directory",
         "short_name": "One Nomad",
@@ -178,12 +104,8 @@ def build_manifest(item_count: int, cat_count: int) -> str:
         "background_color": "#FAFAFA",
         "categories": ["productivity", "utilities", "reference"],
         "icons": [
-            {
-                "src": "favicon.svg",
-                "sizes": "any",
-                "type": "image/svg+xml",
-                "purpose": "any maskable",
-            }
+            {"src": f"icon-{size}.png?v={brand_version}", "sizes": f"{size}x{size}", "type": "image/png"}
+            for size in (192, 512)
         ],
         "shortcuts": [
             {
@@ -203,16 +125,18 @@ def build_manifest(item_count: int, cat_count: int) -> str:
     return json.dumps(manifest, indent=2, ensure_ascii=False) + "\n"
 
 
-def build_sw_js(cache_ver: str) -> str:
+def build_sw_js(cache_ver: str, brand_version: str) -> str:
     return f"""/* One Nomad Service Worker — Cache-first shell, stale-while-revalidate data.json */
 const CACHE_NAME = "onenomad-{cache_ver}";
 const SHELL_ASSETS = [
   "./",
   "./index.html",
-  "./favicon.svg",
-  "./favicon.ico",
+  "./favicon.svg?v={brand_version}",
+  "./favicon.ico?v={brand_version}",
+  "./apple-touch-icon.png?v={brand_version}",
+  "./icon-192.png?v={brand_version}",
+  "./icon-512.png?v={brand_version}",
   "./manifest.webmanifest",
-  "./og-image.svg",
 ];
 
 self.addEventListener("install", (event) => {{
@@ -451,12 +375,20 @@ HTML_TEMPLATE = r"""<!doctype html>
   <meta property="og:description" content="Discover __ITEM_COUNT__ curated websites, apps, AI tools, and privacy picks across __CAT_COUNT__ categories.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://aamirmanisa.github.io/onenomad/">
-  <meta property="og:image" content="https://aamirmanisa.github.io/onenomad/og-image.png">
+  <meta property="og:site_name" content="One Nomad">
+  <meta property="og:image" content="https://aamirmanisa.github.io/onenomad/og-image.png?v=__BRAND__">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="One Nomad — Curated websites, tools and apps. Four colorful geometric tiles.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="One Nomad — Curated Websites, Tools &amp; Apps">
   <meta name="twitter:description" content="Discover __ITEM_COUNT__ curated websites, apps, AI tools, and privacy picks.">
-  <meta name="twitter:image" content="https://aamirmanisa.github.io/onenomad/og-image.png">
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta name="twitter:image" content="https://aamirmanisa.github.io/onenomad/og-image.png?v=__BRAND__">
+  <meta name="twitter:image:alt" content="One Nomad — Curated websites, tools and apps. Four colorful geometric tiles.">
+  <link rel="icon" href="favicon.ico?v=__BRAND__" sizes="16x16 32x32 48x48">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=__BRAND__" sizes="any">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=__BRAND__">
   <script type="application/ld+json">__JSON_LD__</script>
   <script type="speculationrules">
     {
@@ -497,11 +429,13 @@ def main():
     item_count = len(items)
     cat_count = len(cat_counts)
 
+    brand_version = publish_brand_assets()
     data_json = json.dumps({"topics": topics, "items": items}, ensure_ascii=False, separators=(",", ":"))
-    cache_ver = hashlib.sha256((data_json + HTML_TEMPLATE + css + layout + app).encode("utf-8")).hexdigest()[:8]
+    cache_ver = hashlib.sha256((data_json + HTML_TEMPLATE + css + layout + app + brand_version).encode("utf-8")).hexdigest()[:8]
 
     rendered_html = (
         HTML_TEMPLATE.replace("__DIRECTORY_CSS__", css).replace("__LAYOUT__", layout).replace("__APP__", app)
+        .replace("__BRAND__", brand_version)
         .replace("__ITEM_COUNT__", html.escape(f"{item_count:,}"))
         .replace("__CAT_COUNT__", html.escape(str(cat_count)))
         .replace("__JSON_LD__", build_json_ld(items, cat_counts))
@@ -511,19 +445,10 @@ def main():
         f.write(data_json)
     with open(os.path.join(OUT_DIR, "index.html"), "w", encoding="utf-8") as f:
         f.write(rendered_html)
-    with open(os.path.join(OUT_DIR, "favicon.svg"), "w", encoding="utf-8") as f:
-        f.write(FAVICON_SVG)
-    with open(os.path.join(OUT_DIR, "favicon.ico"), "wb") as f:
-        f.write(build_favicon_ico())
-    with open(os.path.join(OUT_DIR, "og-image.svg"), "w", encoding="utf-8") as f:
-        f.write(build_og_image_svg(item_count, cat_count, len(topics)))
-    og_png_src = os.path.join(ROOT, "assets", "og-image.png")
-    if os.path.exists(og_png_src):
-        shutil.copy2(og_png_src, os.path.join(OUT_DIR, "og-image.png"))
     with open(os.path.join(OUT_DIR, "manifest.webmanifest"), "w", encoding="utf-8") as f:
-        f.write(build_manifest(item_count, cat_count))
+        f.write(build_manifest(item_count, cat_count, brand_version))
     with open(os.path.join(OUT_DIR, "sw.js"), "w", encoding="utf-8") as f:
-        f.write(build_sw_js(cache_ver))
+        f.write(build_sw_js(cache_ver, brand_version))
     with open(os.path.join(OUT_DIR, "llms.txt"), "w", encoding="utf-8") as f:
         f.write(build_llms_txt(topics, items, topic_counts, topic_files))
     with open(os.path.join(OUT_DIR, "llms-full.txt"), "w", encoding="utf-8") as f:
