@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img alt="One Nomad — Curated directory of 3,594 links across 93 categories" src="assets/hero-light.svg" width="100%">
+    <img alt="One Nomad — Curated directory of 3,595 links across 93 categories" src="assets/hero-light.svg" width="100%">
   </picture>
 </p>
 
@@ -27,7 +27,7 @@ Press **/** on the site to search. **Save search** remembers a filter in this br
 | [Money, Business & Careers](categories/money-and-business.md) | 9 | 331 |
 | [Shopping, Apparel & Gear](categories/shopping-and-gear.md) | 15 | 497 |
 | [Home, Food & Health](categories/home-food-and-health.md) | 13 | 382 |
-| [Media, Design & Reading](categories/media-design-and-reading.md) | 17 | 673 |
+| [Media, Design & Reading](categories/media-design-and-reading.md) | 17 | 674 |
 | [Productivity, Learning & Comms](categories/productivity-and-comms.md) | 7 | 214 |
 | [Travel, Transit & Weather](categories/travel-and-transit.md) | 5 | 167 |
 | [Regions, Countries & World Data](categories/regions-and-world.md) | 13 | 575 |
