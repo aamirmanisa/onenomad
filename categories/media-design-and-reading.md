@@ -352,6 +352,7 @@
 - [Backloggd](https://backloggd.com/) — Letterboxd-style social video game diary, review community, and backlog tracker.
 - [SteamDB](https://steamdb.info/) — Comprehensive database of Steam game price histories, live player counts, and hidden updates.
 - [ProtonDB](https://www.protondb.com/) — Crowdsourced compatibility database for running Windows Steam games on Linux and Steam Deck.
+- [SeeMeta](https://seemeta.com/en) — Tier lists, builds, and team comps for TFT, League of Legends, World of Warcraft, Brawl Stars, and seven more games.
 - [PCGamingWiki](https://www.pcgamingwiki.com/) — Community encyclopedia of fixes, widescreen patches, and performance tweaks for PC games.
 - [RetroAchievements](https://retroachievements.org/) — Adds community-created achievement sets and leaderboards to classic retro console emulators.
 - [Vimm's Lair](https://vimm.net/) — Long-running digital preservation archive for classic console manuals, box art, and emulation info.
